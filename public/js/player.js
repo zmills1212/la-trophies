@@ -10,8 +10,8 @@ const ERRORS = {
   2: 'YouTube did not recognize this video.',
   5: 'The player hit a problem with this video.',
   100: 'This video was removed or made private on YouTube.',
-  101: 'The owner turned off playback outside YouTube.',
-  150: 'The owner turned off playback outside YouTube.',
+  101: 'YouTube isn’t letting this song play here.',
+  150: 'YouTube isn’t letting this song play here.',
   153: 'YouTube could not verify this page, so it blocked playback.',
 };
 
@@ -21,7 +21,9 @@ let pending = null;
 let slot = null;
 let ticker = null;
 let lastSaved = 0;
-const hooks = { ended: () => {}, state: () => {} };
+let startAt = 0;
+let retried = false;
+const hooks = { ended: () => {}, failed: () => {}, state: () => {} };
 export const now = { id: null, playing: false };
 export const on = (name, fn) => { hooks[name] = fn; };
 
@@ -45,6 +47,19 @@ function showError(message) {
   ] : []));
 }
 
+/* YouTube sometimes refuses a song once and then plays it, so try again before giving up. */
+function failed(code) {
+  const id = now.id;
+  if (!id) return;
+  if (!retried) {
+    retried = true;
+    setTimeout(() => { if (now.id === id) yt.loadVideoById({ videoId: id, startSeconds: startAt }); }, 1500);
+    return;
+  }
+  showError(ERRORS[code] || 'This video could not be played.');
+  hooks.failed();
+}
+
 function savePosition(force) {
   if (!ready || !now.id || (!force && Date.now() - lastSaved < 10000)) return;
   const url = yt.getVideoUrl?.() || '';
@@ -58,6 +73,8 @@ export async function play(id, start) {
   if (now.id && now.id !== id) savePosition(true);
   const from = start ?? resumeAt(id);
   now.id = id;
+  startAt = from;
+  retried = false;
   lastSaved = 0;
   stage.hidden = false;
   showError(null);
@@ -97,7 +114,7 @@ export async function play(id, start) {
         }
         hooks.state();
       },
-      onError: ({ data }) => showError(ERRORS[data] || 'This video could not be played.'),
+      onError: ({ data }) => failed(data),
     },
   });
 }

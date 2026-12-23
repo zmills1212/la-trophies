@@ -178,6 +178,13 @@ player.on('ended', () => {
   if (!store.local('autoplay', true) && !act.queue.length) return;
   advance();
 });
+let skipped = 0; // in a row, so a lost connection can't race through the whole list
+player.on('state', () => { if (player.now.playing) skipped = 0; });
+player.on('failed', () => {
+  const { id } = player.now;
+  if (skipped >= 5 || (!store.local('autoplay', true) && !act.queue.length)) return;
+  setTimeout(() => { if (player.now.id === id && !player.now.playing) { skipped += 1; advance(); } }, 3000);
+});
 function advance() {
   if (page.slot) { page.next(); return; }
   // Playing in the mini player: load the next song without leaving this page.
