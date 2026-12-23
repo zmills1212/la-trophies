@@ -132,6 +132,11 @@ export function setLocal(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; /* storage blocked or full */ }
 }
 
+/* Phones play on YouTube itself: Premium members are signed in there and get no
+   ads, which phone browsers often block in a player on another site. */
+const isPhone = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 700;
+export const onYouTube = () => local('play-on-youtube', isPhone);
+
 const array = (x) => (Array.isArray(x) ? x : []);
 const known = (ids) => array(ids).filter((id) => byId.has(id));
 function readLibrary() {

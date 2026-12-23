@@ -6,6 +6,13 @@ import { now } from './player.js';
 
 /* ---------- pieces ---------- */
 const watchUrl = (id, list) => `/watch?v=${id}${list ? `&list=${encodeURIComponent(list)}` : ''}`;
+const youtubeUrl = (id) => `https://www.youtube.com/watch?v=${id}`;
+// YouTube takes up to 50 songs in a queue link. noapp=1 keeps it in the browser on
+// iPhones, because the YouTube app isn't documented to open this kind of link.
+const queueUrl = (ids) => (ids.length === 1 ? youtubeUrl(ids[0]) : `https://www.youtube.com/watch_videos?video_ids=${ids.slice(0, 50).join(',')}&noapp=1`);
+const playLink = (t, list) => (store.onYouTube()
+  ? { href: youtubeUrl(t.id), onclick: () => store.recordWatch(t.id, me.history.find((x) => x.id === t.id)?.position || 0) }
+  : { href: watchUrl(t.id, list) });
 const thumb = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 const names = (t) => t.artists.map((a) => artistById.get(a).name).join(' & ');
 const KINDS = { audio: 'Audio', visualizer: 'Visualizer', live: 'Live', mixtape: 'Mixtape' };
@@ -14,20 +21,21 @@ const stats = (t) => [plural(t.views, 'view'), t.date && ago(day(t.date))].filte
 
 function thumbLink(t, list, props = {}) {
   const seen = me.history.find((x) => x.id === t.id);
-  return h('a', { class: 'thumb', href: watchUrl(t.id, list), tabindex: '-1', 'aria-hidden': 'true', ...props },
+  return h('a', { class: 'thumb', ...playLink(t, list), tabindex: '-1', 'aria-hidden': 'true', ...props },
     h('img', { src: thumb(t.id), alt: '', loading: 'lazy', decoding: 'async', width: 480, height: 270 }),
     KINDS[t.kind] && h('span', { class: 'kind' }, KINDS[t.kind]),
     h('span', { class: 'time' }, duration(t.duration)),
     seen && seen.position > 0 && h('span', { class: 'progress' }, h('i', { style: `width:${Math.min(100, (seen.position / t.duration) * 100)}%` })));
 }
-const more = (t, extra) => iconButton('more', `More options for ${t.song}`, (e) => act.trackMenu(e.currentTarget, t.id, extra), { 'aria-haspopup': 'menu', 'aria-expanded': 'false' });
+const details = (t) => ({ icon: 'album', label: 'Song details', run: () => navigate(watchUrl(t.id)) });
+const more = (t, extra = []) => iconButton('more', `More options for ${t.song}`, (e) => act.trackMenu(e.currentTarget, t.id, [store.onYouTube() && details(t), ...extra]), { 'aria-haspopup': 'menu', 'aria-expanded': 'false' });
 
 function card(t, list) {
   return h('article', { class: 'card' }, thumbLink(t, list),
     h('div', { class: 'card-row' },
       h('a', { class: 'avatar', href: `/channel/${t.artists[0]}`, 'aria-label': artistById.get(t.artists[0]).name }, h('img', { src: artistById.get(t.artists[0]).avatar, alt: '', width: 36, height: 36 })),
       h('div', { class: 'card-text' },
-        h('h3', {}, h('a', { href: watchUrl(t.id, list), title: t.title }, t.title)),
+        h('h3', {}, h('a', { ...playLink(t, list), title: t.title }, t.title)),
         h('p', { class: 'muted' }, channelLine(t)),
         h('p', { class: 'muted' }, stats(t))),
       more(t)));
@@ -37,7 +45,7 @@ function row(t, { list, index, extra, big } = {}) {
     index != null && h('span', { class: 'index' }, now.id === t.id ? '▶' : index + 1),
     thumbLink(t, list),
     h('div', { class: 'card-text' },
-      h('h3', {}, h('a', { href: watchUrl(t.id, list), title: t.title }, t.title)),
+      h('h3', {}, h('a', { ...playLink(t, list), title: t.title }, t.title)),
       h('p', { class: 'muted' }, channelLine(t)),
       h('p', { class: 'muted' }, stats(t))),
     more(t, extra));
@@ -102,7 +110,7 @@ export function home(params, go) {
   return {
     title: '',
     node: [h('h1', { class: 'sr' }, 'Home'), chips(HOME, pick, (id) => go(id === 'all' ? '/' : `/?filter=${id}`), 'Filter songs'),
-      h('button', { type: 'button', class: 'btn primary shuffle-all', onclick: () => playShuffled(store.oneVersionEach(list), pick === 'all' ? 'All songs' : label, url) }, icon('shuffle'), pick === 'all' ? 'Shuffle all songs' : `Shuffle ${label}`),
+      shuffleButton('btn primary shuffle-all', store.oneVersionEach(list), pick === 'all' ? 'All songs' : label, url, pick === 'all' ? 'Shuffle all songs' : `Shuffle ${label}`),
       grid(list)],
   };
 }
@@ -216,8 +224,18 @@ let navigate = () => {};
 export const setNavigate = (fn) => { navigate = fn; };
 function playButtons(ids, list) {
   if (!ids.length) return null;
-  return [h('button', { type: 'button', class: 'btn primary', onclick: () => navigate(watchUrl(resolveList(list)?.ids[0] || ids[0], list)) }, icon('play', true), 'Play all'),
-    h('button', { type: 'button', class: 'btn', onclick: () => { const src = resolveList(list); playShuffled(ids, src?.title || 'Mix', src?.href || '/'); } }, icon('shuffle'), 'Shuffle')];
+  const src = resolveList(list);
+  const order = src?.ids.length ? src.ids : ids;
+  const play = store.onYouTube() ? { href: queueUrl(order) } : { href: watchUrl(order[0], list) };
+  return [h('a', { class: 'btn primary', ...play }, icon('play', true), 'Play all'),
+    shuffleButton('btn', ids, src?.title || 'Mix', src?.href || '/', 'Shuffle')];
+}
+function shuffleButton(className, ids, title, href, label) {
+  if (!store.onYouTube()) return h('button', { type: 'button', class: className, onclick: () => playShuffled(ids, title, href) }, icon('shuffle'), label);
+  const a = h('a', { class: className, onclick: () => setTimeout(deal, 500) }, icon('shuffle'), label);
+  const deal = () => { a.href = queueUrl(store.shuffled(ids)); }; // a new order for the next tap
+  deal();
+  return a;
 }
 function playShuffled(ids, title, href) {
   const mix = `mix-${Date.now().toString(36)}`;
@@ -322,19 +340,20 @@ export function watch(params, go, playNext) {
   const listId = params.get('list');
   const list = resolveList(listId);
   const inList = list?.ids.includes(t.id) ? list : null;
-  const slot = h('div', { class: 'slot' });
+  const away = store.onYouTube();
+  const slot = h('div', { class: 'slot' }, away && h('a', { class: 'poster', ...playLink(t), 'aria-label': `Play ${t.song} on YouTube` }, h('img', { src: thumb(t.id), alt: '' }), h('span', {}, icon('play', true))));
   const actions = h('div', { class: 'actions' });
   const owner = h('div', { class: 'owners' });
   const drawActions = () => {
     const mine = me.reactions.get(t.id);
     const likes = t.likes + (mine === 1 ? 1 : 0);
     const press = (value) => store.react(t.id, mine === value ? 0 : value);
-    actions.replaceChildren(
+    actions.replaceChildren(...[
       h('div', { class: 'split' }, h('button', { type: 'button', class: 'btn', 'aria-pressed': String(mine === 1), 'aria-label': `Like, ${likes} likes`, onclick: () => press(1) }, icon('like', mine === 1), number(likes)),
         h('button', { type: 'button', class: 'btn', 'aria-pressed': String(mine === -1), 'aria-label': 'Dislike', onclick: () => press(-1) }, icon('dislike', mine === -1))),
       h('button', { type: 'button', class: 'btn', onclick: () => act.shareDialog(t.id) }, icon('share'), 'Share'),
       h('button', { type: 'button', class: 'btn', onclick: () => act.saveDialog(t.id) }, icon('save'), 'Save'),
-      iconButton('theater', 'Theater mode (T)', () => document.dispatchEvent(new CustomEvent('theater')), { class: 'icon-btn round desktop' }));
+      !away && iconButton('theater', 'Theater mode (T)', () => document.dispatchEvent(new CustomEvent('theater')), { class: 'icon-btn round desktop' })].filter(Boolean));
     owner.replaceChildren(...t.artists.map((id) => {
       const a = artistById.get(id);
       return h('div', { class: 'owner' }, h('a', { href: `/channel/${id}`, tabindex: '-1', 'aria-hidden': 'true' }, h('img', { src: a.avatar, alt: '', width: 40, height: 40 })),
@@ -351,7 +370,7 @@ export function watch(params, go, playNext) {
     h('dl', {},
       fact('With', t.feat.length > 0 && t.feat.join(', ')),
       fact('Album', alb && h('a', { href: `/album/${alb.id}` }, alb.title)),
-      fact('Also here', versions.length > 0 && versions.map((v, i) => [i > 0 && ', ', h('a', { href: watchUrl(v.id) }, { video: 'music video', audio: 'audio', live: 'live version', visualizer: 'visualizer', mixtape: 'mixtape' }[v.kind])])),
+      fact('Also here', versions.length > 0 && versions.map((v, i) => [i > 0 && ', ', h('a', playLink(v), { video: 'music video', audio: 'audio', live: 'live version', visualizer: 'visualizer', mixtape: 'mixtape' }[v.kind])])),
       fact('Source', h('a', { href: `https://www.youtube.com/watch?v=${t.id}`, target: '_blank', rel: 'noopener' }, `${t.channel} on YouTube`))),
     h('p', { class: 'muted small' }, `View counts are from YouTube as of ${longDate(db.asOf)}.`));
 
@@ -365,12 +384,12 @@ export function watch(params, go, playNext) {
     requestAnimationFrame(() => { rows.scrollTop = Math.max(0, (rows.children[at]?.offsetTop || 0) - rows.offsetTop - 60); });
   }
   upNext.append(h('div', { class: 'shelf-head' }, h('h2', {}, inList ? 'More like this' : 'Up next'),
-    h('label', { class: 'switch' }, 'Autoplay', h('input', { type: 'checkbox', role: 'switch', checked: auto, onchange: (e) => store.setLocal('autoplay', e.target.checked) }), h('i'))),
+    !away && h('label', { class: 'switch' }, 'Autoplay', h('input', { type: 'checkbox', role: 'switch', checked: auto, onchange: (e) => store.setLocal('autoplay', e.target.checked) }), h('i'))),
   ...(next || store.related(t, 15)).slice(0, 20).map((x) => row(x)));
 
   return {
     title: t.title,
-    slot,
+    slot: away ? null : slot,
     track: t,
     refresh: drawActions,
     next: () => {

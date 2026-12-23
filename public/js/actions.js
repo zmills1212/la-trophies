@@ -57,7 +57,7 @@ export function shareDialog(id) {
 
 export function trackMenu(anchor, id, extra = []) {
   menu(anchor, [
-    { icon: 'next', label: 'Play next', run: () => { queue.push(id); toast('Added. It plays after the current song.'); } },
+    !store.onYouTube() && { icon: 'next', label: 'Play next', run: () => { queue.push(id); toast('Added. It plays after the current song.'); } },
     { icon: 'clock', label: store.me.watchLater.includes(id) ? 'Remove from Watch later' : 'Save to Watch later', run: () => toggleWatchLater(id) },
     { icon: 'save', label: 'Save to playlist', run: () => saveDialog(id) },
     { icon: 'share', label: 'Share', run: () => shareDialog(id) },

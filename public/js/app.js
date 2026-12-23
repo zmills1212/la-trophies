@@ -43,7 +43,7 @@ function render({ from, focus = false } = {}) {
   closeMenu();
   views.startWith(from?.items || 0);
   page = resolve();
-  document.body.classList.toggle('on-watch', !!page.slot);
+  document.body.classList.toggle('on-watch', !!page.track);
   document.body.classList.remove('drawer');
   $('view').replaceChildren(...[page.node].flat(Infinity).filter(Boolean));
   document.title = page.title ? `${page.title} - LA Trophies` : 'LA Trophies';
@@ -123,6 +123,7 @@ function drawTop() {
 
   const settings = iconButton('more', 'Settings', (e) => menu(e.currentTarget, [
     { icon: root.dataset.theme === 'dark' ? 'sun' : 'moon', label: root.dataset.theme === 'dark' ? 'Light theme' : 'Dark theme', run: toggleTheme },
+    { icon: store.onYouTube() ? 'play' : 'external', label: store.onYouTube() ? 'Play songs on this page' : 'Play songs on YouTube', run: togglePlace },
     { icon: 'keyboard', label: 'Keyboard shortcuts', run: act.shortcutsDialog },
   ]), { 'aria-haspopup': 'menu', 'aria-expanded': 'false' });
 
@@ -132,6 +133,12 @@ function drawTop() {
     h('form', { class: 'search', role: 'search', onsubmit: (e) => { e.preventDefault(); submit(); } },
       iconButton('back', 'Close search', () => $('top').classList.remove('searching'), { class: 'icon-btn search-back' }), h('div', { class: 'search-field' }, input, box), h('button', { type: 'submit', 'aria-label': 'Search' }, icon('search'))),
     h('div', { class: 'top-right' }, iconButton('search', 'Search', () => drawTop.focus(), { class: 'icon-btn search-open' }), settings));
+}
+function togglePlace() {
+  store.setLocal('play-on-youtube', !store.onYouTube());
+  player.stop();
+  miniTrack = null;
+  render({ from: place() });
 }
 function toggleTheme() {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -225,7 +232,7 @@ document.addEventListener('keydown', (e) => {
 /* ---------- start ---------- */
 store.listeners.add(() => {
   // The watch page updates in place so the player is left alone.
-  if (page.slot) { drawSide(); page.refresh(); } else if (page.live) render({ from: place() });
+  if (page.refresh) { drawSide(); page.refresh(); } else if (page.live) render({ from: place() });
   else if (page.node) drawSide();
 });
 async function start() {
