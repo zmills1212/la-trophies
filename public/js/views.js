@@ -1,4 +1,4 @@
-import { h, icon, iconButton, number, plural, duration, ago, day, longDate, toast, confirmDialog, dialog } from './ui.js';
+import { h, icon, iconButton, plural, duration, ago, day, longDate, toast, confirmDialog, dialog } from './ui.js';
 import * as store from './store.js';
 import { db, byId, artistById, albumById, albumOf, me } from './store.js';
 import * as act from './actions.js';
@@ -151,7 +151,7 @@ export function results(params, go) {
         chips([['all', 'All'], ['video', 'Music videos'], ['audio', 'Audio'], ['live', 'Live'], ['features', 'Features']], type, (id) => go(url({ type: id })), 'Filter results'),
         sortSelect([['relevance', 'Relevance'], ['popular', 'Most viewed'], ['newest', 'Newest'], ['oldest', 'Oldest']], sort, (id) => go(url({ sort: id })))),
       artist && h('div', { class: 'artist-hit' }, h('a', { href: `/channel/${artist.id}` }, h('img', { src: artist.avatar, alt: '', width: 96, height: 96 })),
-        h('div', {}, h('h2', {}, h('a', { href: `/channel/${artist.id}` }, artist.name)), h('p', { class: 'muted' }, `${artist.handle} • ${db.tracks.filter((t) => t.artists.includes(artist.id)).length} songs`)), act.subscribeButton(artist)),
+        h('div', {}, h('h2', {}, h('a', { href: `/channel/${artist.id}` }, artist.name)), h('p', { class: 'muted' }, `${artist.handle} • ${db.tracks.filter((t) => t.artists.includes(artist.id)).length} songs`))),
       albums.length > 0 && h('div', { class: 'shelf' }, albums.map(albumCard)),
       found.length ? lazy('rows', found, (t) => row(t, { big: true }))
         : !albums.length && empty('search', q ? `Nothing found for “${q}”` : 'Search the catalog', q ? 'Check the spelling, or search for a song, album or guest artist.' : 'Look up a song, an album or a guest artist.')),
@@ -194,13 +194,13 @@ export function channel(id, params, go) {
         h('div', {}, h('h1', {}, artist.name),
           h('p', { class: 'muted' }, `${artist.handle} • ${artist.aka} • ${artist.from}`),
           h('p', { class: 'muted' }, `${all.length} songs, ${sets.features.length} on other channels`),
-          h('div', { class: 'row' }, act.subscribeButton(artist), playButtons(all.map((t) => t.id), `songs-popular-${id}`), h('a', { class: 'btn', href: artist.url, target: '_blank', rel: 'noopener' }, icon('external'), 'YouTube channel')))),
+          h('div', { class: 'row' }, playButtons(all.map((t) => t.id), `songs-popular-${id}`), h('a', { class: 'btn', href: artist.url, target: '_blank', rel: 'noopener' }, icon('external'), 'YouTube channel')))),
       h('nav', { class: 'tabbar', 'aria-label': `${artist.name} sections` }, [['home', 'Home'], ['videos', 'Uploads'], ['features', 'Features'], ['albums', 'Albums'], ['songs', 'All songs']].map(([t, label]) => h('a', { href: t === 'home' ? `/channel/${id}` : url(t, 'newest'), 'aria-current': t === tab ? 'page' : null }, label))),
       body),
   };
 }
 
-/* ---------- lists: albums, playlists, liked, watch later ---------- */
+/* ---------- lists: albums, playlists, watch later ---------- */
 export function resolveList(id) {
   if (!id) return null;
   const [kind, ...rest] = id.split('-');
@@ -208,7 +208,6 @@ export function resolveList(id) {
   if (kind === 'album' && albumById.has(arg)) { const a = albumById.get(arg); return { title: a.title, href: `/album/${arg}`, ids: a.tracks }; }
   if (kind === 'pl') { const p = me.playlists.find((x) => x.id === arg); return p && { title: p.title, href: `/playlist/${arg}`, ids: p.items }; }
   if (id === 'later') return { title: 'Watch later', href: '/watch-later', ids: me.watchLater };
-  if (id === 'liked') return { title: 'Liked songs', href: '/liked', ids: liked() };
   if (kind === 'mix') { try { const m = JSON.parse(sessionStorage.getItem(id)); return m && { ...m, ids: m.ids.filter((x) => byId.has(x)) }; } catch { return null; } }
   if (['songs', 'videos', 'features'].includes(kind)) {
     const [sort, artist] = rest;
@@ -218,7 +217,6 @@ export function resolveList(id) {
   }
   return null;
 }
-const liked = () => [...me.reactions].filter(([id, v]) => v === 1 && byId.has(id)).map(([id]) => id);
 
 let navigate = () => {};
 export const setNavigate = (fn) => { navigate = fn; };
@@ -282,9 +280,6 @@ function nameDialog(title, value, label, run) {
 export function watchLaterPage() {
   return { live: true, title: 'Watch later', node: listPage({ title: 'Watch later', ids: me.watchLater, list: 'later', onRemove: (id) => store.watchLater(id, false), blank: empty('clock', 'Nothing saved yet', 'Open the menu on any song and choose “Save to Watch later”.', link('/', 'Find songs')) }) };
 }
-export function likedPage() {
-  return { live: true, title: 'Liked songs', node: listPage({ title: 'Liked songs', ids: liked(), list: 'liked', onRemove: (id) => store.react(id, 0), blank: empty('like', 'No liked songs yet', 'Songs you like show up here.', link('/', 'Find songs')) }) };
-}
 
 export function history() {
   const groups = new Map();
@@ -304,16 +299,6 @@ export function history() {
   };
 }
 
-export function subscriptions() {
-  const on = db.artists.filter((a) => me.subscriptions.has(a.id));
-  const list = db.tracks.filter((t) => t.artists.some((a) => me.subscriptions.has(a))).sort(newest);
-  return {
-    live: true,
-    title: 'Subscriptions',
-    node: [h('h1', {}, 'Subscriptions'), on.length ? grid(list) : h('div', {}, h('p', { class: 'muted' }, 'Subscribe to an artist and their newest songs show up here.'), db.artists.map((a) => h('div', { class: 'artist-hit' }, h('a', { href: `/channel/${a.id}` }, h('img', { src: a.avatar, alt: '', width: 96, height: 96 })), h('div', {}, h('h2', {}, h('a', { href: `/channel/${a.id}` }, a.name)), h('p', { class: 'muted' }, a.handle)), act.subscribeButton(a))))],
-  };
-}
-
 export function library() {
   const shelf = (title, href, ids, list) => h('section', {}, h('div', { class: 'shelf-head' }, h('h2', {}, title), h('a', { class: 'link', href }, 'View all')),
     ids.length ? h('div', { class: 'grid one-line' }, ids.slice(0, 5).map((id) => card(byId.get(id), list))) : h('p', { class: 'muted' }, 'Nothing here yet.'));
@@ -321,11 +306,11 @@ export function library() {
     live: true,
     title: 'You',
     node: h('div', { class: 'library' }, h('h1', {}, 'You'),
-      h('p', { class: 'muted' }, 'Your likes, playlists and history are saved in this browser.'),
+      h('p', { class: 'muted' }, 'Your playlists and history are saved in this browser.'),
       shelf('History', '/history', me.history.map((x) => x.id)),
       h('section', {}, h('div', { class: 'shelf-head' }, h('h2', {}, 'Playlists'), h('button', { type: 'button', class: 'btn', onclick: () => nameDialog('New playlist', '', 'Create', (t) => navigate(`/playlist/${store.createPlaylist(t)}`)) }, icon('plus'), 'New playlist')),
         me.playlists.length ? h('div', { class: 'shelf' }, me.playlists.map((p) => h('article', { class: 'album-card' }, h('a', { class: 'cover wide', href: `/playlist/${p.id}`, tabindex: '-1', 'aria-hidden': 'true' }, p.items[0] ? h('img', { src: thumb(p.items[0]), alt: '' }) : icon('playlist'), h('span', { class: 'count' }, icon('playlist'), p.items.length)), h('h3', {}, h('a', { href: `/playlist/${p.id}` }, p.title))))) : h('p', { class: 'muted' }, 'You have no playlists yet.')),
-      shelf('Watch later', '/watch-later', me.watchLater, 'later'), shelf('Liked songs', '/liked', liked(), 'liked')),
+      shelf('Watch later', '/watch-later', me.watchLater, 'later')),
   };
 }
 
@@ -342,25 +327,14 @@ export function watch(params, go, playNext) {
   const inList = list?.ids.includes(t.id) ? list : null;
   const away = store.onYouTube();
   const slot = h('div', { class: 'slot' }, away && h('a', { class: 'poster', ...playLink(t), 'aria-label': `Play ${t.song} on YouTube` }, h('img', { src: thumb(t.id), alt: '' }), h('span', {}, icon('play', true))));
-  const actions = h('div', { class: 'actions' });
-  const owner = h('div', { class: 'owners' });
-  const drawActions = () => {
-    const mine = me.reactions.get(t.id);
-    const likes = t.likes + (mine === 1 ? 1 : 0);
-    const press = (value) => store.react(t.id, mine === value ? 0 : value);
-    actions.replaceChildren(...[
-      h('div', { class: 'split' }, h('button', { type: 'button', class: 'btn', 'aria-pressed': String(mine === 1), 'aria-label': `Like, ${likes} likes`, onclick: () => press(1) }, icon('like', mine === 1), number(likes)),
-        h('button', { type: 'button', class: 'btn', 'aria-pressed': String(mine === -1), 'aria-label': 'Dislike', onclick: () => press(-1) }, icon('dislike', mine === -1))),
-      h('button', { type: 'button', class: 'btn', onclick: () => act.shareDialog(t.id) }, icon('share'), 'Share'),
-      h('button', { type: 'button', class: 'btn', onclick: () => act.saveDialog(t.id) }, icon('save'), 'Save'),
-      !away && iconButton('theater', 'Theater mode (T)', () => document.dispatchEvent(new CustomEvent('theater')), { class: 'icon-btn round desktop' })].filter(Boolean));
-    owner.replaceChildren(...t.artists.map((id) => {
-      const a = artistById.get(id);
-      return h('div', { class: 'owner' }, h('a', { href: `/channel/${id}`, tabindex: '-1', 'aria-hidden': 'true' }, h('img', { src: a.avatar, alt: '', width: 40, height: 40 })),
-        h('div', {}, h('a', { class: 'owner-name', href: `/channel/${id}` }, a.name), h('p', { class: 'muted small' }, t.source === 'feature' ? `Uploaded by ${t.channel}` : t.source === 'release' ? 'Official release' : a.handle)), act.subscribeButton(a));
-    }));
-  };
-  drawActions();
+  const actions = h('div', { class: 'actions' },
+    h('button', { type: 'button', class: 'btn', onclick: () => act.saveDialog(t.id) }, icon('save'), 'Save'),
+    !away && iconButton('theater', 'Theater mode (T)', () => document.dispatchEvent(new CustomEvent('theater')), { class: 'icon-btn round desktop' }));
+  const owner = h('div', { class: 'owners' }, t.artists.map((id) => {
+    const a = artistById.get(id);
+    return h('div', { class: 'owner' }, h('a', { href: `/channel/${id}`, tabindex: '-1', 'aria-hidden': 'true' }, h('img', { src: a.avatar, alt: '', width: 40, height: 40 })),
+      h('div', {}, h('a', { class: 'owner-name', href: `/channel/${id}` }, a.name), h('p', { class: 'muted small' }, t.source === 'feature' ? `Uploaded by ${t.channel}` : t.source === 'release' ? 'Official release' : a.handle)));
+  }));
 
   const alb = albumOf.get(t.id);
   const versions = db.tracks.filter((x) => x.id !== t.id && x.key === t.key && x.artists.some((a) => t.artists.includes(a)));
@@ -391,7 +365,6 @@ export function watch(params, go, playNext) {
     title: t.title,
     slot: away ? null : slot,
     track: t,
-    refresh: drawActions,
     next: () => {
       if (act.queue.length) return playNext(watchUrl(act.queue.shift()));
       if (inList) {

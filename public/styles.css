@@ -34,8 +34,6 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .btn:hover, .chip:hover { background: var(--raised-2); }
 .btn.primary { background: var(--gold); color: var(--on-gold); }
 .btn.primary:hover { background: #ffc44d; }
-.btn.invert { background: var(--text); color: var(--bg); }
-.btn.invert:hover { opacity: .88; }
 .btn.danger { background: var(--danger); color: #1a0402; }
 [data-theme=light] .btn.danger { color: #fff; }
 .btn:disabled { opacity: .45; cursor: default; }
@@ -189,7 +187,6 @@ body.on-watch:not(.drawer) #side { transform: translateX(-100%); visibility: hid
 .owners, .actions { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
 .owner { display: flex; align-items: center; gap: 12px; } .owner img { border-radius: 50%; } .owner .btn { margin-left: 12px; }
 .owner-name { font-size: 16px; font-weight: 500; }
-.split { display: flex; } .split .btn:first-child { border-radius: 18px 0 0 18px; border-right: 1px solid var(--raised-2); } .split .btn:last-child { border-radius: 0 18px 18px 0; padding: 0 14px; }
 .info { margin-top: 12px; padding: 12px; border-radius: 12px; background: var(--raised); display: grid; gap: 8px; }
 .info-top { font-weight: 500; } .info dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; } .info dt { color: var(--muted); } .info dd { overflow-wrap: anywhere; } .info a { color: var(--gold-text); } .info a:hover { text-decoration: underline; }
 .queue { margin-bottom: 20px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
@@ -214,6 +211,26 @@ body.on-watch:not(.drawer) #side { transform: translateX(-100%); visibility: hid
 /* player */
 #stage { position: absolute; z-index: 5; background: #000; border-radius: 12px; overflow: hidden; }
 #frame, #frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+#frame { position: relative; overflow: hidden; container-type: size; }
+#hud { display: none; }
+#frame.ours iframe { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(100cqw, 100cqh * 16 / 9); height: 100cqh; pointer-events: none; }
+#frame.cropped iframe { height: calc(100cqh + 320px); }
+#frame.ours #hud { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; opacity: 0; color: #fff; background: linear-gradient(#000a, #0000 30%, #0000 60%, #000b); }
+#frame.ours:hover:not(.idle) #hud, #frame.ours:has(:focus-visible) #hud { opacity: 1; }
+#frame.ours.idle:hover { cursor: none; }
+.hud-top { position: relative; display: flex; gap: 12px; padding: 10px 10px 0 16px; }
+.hud-title { flex: 1; min-width: 0; padding-top: 6px; } .hud-title b, .hud-title span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .hud-title b { font-size: 16px; }
+.hud-bottom { padding: 0 10px 6px; } .hud-row { display: flex; align-items: center; } .hud-row i { flex: 1; } .hud-time { padding-left: 6px; font-variant-numeric: tabular-nums; }
+#hud .icon-btn:hover { background: #fff3; } #hud [aria-pressed=true] { color: var(--gold); }
+#hud input[type=range] { appearance: none; height: 16px; margin: 0; padding: 0; border: 0; background: none; cursor: pointer; }
+#hud input::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--gold) var(--at, 0%), #fff6 0); }
+#hud input::-moz-range-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--gold) var(--at, 0%), #fff6 0); }
+#hud input::-webkit-slider-thumb { appearance: none; width: 14px; height: 14px; margin-top: -5px; border-radius: 50%; background: var(--gold); }
+#hud input::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: var(--gold); }
+#hud .hud-seek { display: block; width: calc(100% - 12px); margin: 0 6px; } #hud .hud-volume { width: 80px; margin-right: 6px; }
+.hud-menu { position: absolute; z-index: 1; right: 10px; top: 54px; display: grid; min-width: 130px; padding: 6px 0; border-radius: 10px; background: #1c1c1cf2; }
+.hud-menu p { padding: 4px 16px; color: #aaa; font-size: 12px; } .hud-menu button { padding: 6px 16px; text-align: left; } .hud-menu button:hover { background: #fff2; }
+@container (max-width: 480px) { .hud-volume, .hud-title span { display: none !important; } .hud-title b { font-size: 14px; } }
 #mini-bar { display: none; }
 #stage-error { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; padding: 16px; text-align: center; background: #111; color: #f1f1f1; font-size: 16px; }
 #stage-error .btn { background: #333; }

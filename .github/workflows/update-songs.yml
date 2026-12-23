@@ -1,0 +1,30 @@
+name: Update songs
+on:
+  schedule:
+    - cron: '17 17 * * 2,5' # Tuesdays and Fridays, about 9:17 in the morning in Los Angeles (10:17 in summer)
+  workflow_dispatch:
+permissions:
+  contents: write # save the new song list
+  actions: write # start "Publish site"
+concurrency:
+  group: update-songs
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - id: songs
+        run: python3 updater/update.py
+      - name: Save and publish
+        env:
+          MESSAGE: ${{ steps.songs.outputs.message }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/catalog.json updater/state.json
+          git commit -m "$MESSAGE"
+          git pull --rebase
+          git push
+          gh workflow run pages.yml --ref main

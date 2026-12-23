@@ -1,7 +1,6 @@
-/* Things a person does from more than one page: save, share, subscribe. */
+/* Things a person does from more than one page. */
 import { h, icon, dialog, menu, toast } from './ui.js';
 import * as store from './store.js';
-import { controls, now } from './player.js';
 
 export const queue = []; // "Play next" picks, first in line
 
@@ -34,50 +33,13 @@ export function saveDialog(id) {
   });
 }
 
-export function shareDialog(id) {
-  const at = now.id === id ? controls.time() : 0;
-  dialog('Share', () => {
-    const field = h('input', { readOnly: true, 'aria-label': 'Link', onfocus: (e) => e.target.select() });
-    const stamp = h('input', { type: 'checkbox', onchange: () => update() });
-    const update = () => { field.value = `https://www.youtube.com/watch?v=${id}${stamp.checked ? `&t=${at}s` : ''}`; };
-    update();
-    return [
-      h('p', { class: 'muted' }, 'This is the YouTube link, so it works for anyone you send it to.'),
-      h('div', { class: 'row' }, field, h('button', {
-        type: 'button',
-        class: 'btn primary',
-        onclick: async () => {
-          try { await navigator.clipboard.writeText(field.value); toast('Link copied.'); } catch { field.focus(); toast('Press ⌘C or Ctrl+C to copy the selected link.'); }
-        },
-      }, 'Copy')),
-      at > 0 && h('label', { class: 'check' }, stamp, `Start at ${Math.floor(at / 60)}:${String(at % 60).padStart(2, '0')}`),
-    ];
-  });
-}
-
 export function trackMenu(anchor, id, extra = []) {
   menu(anchor, [
     !store.onYouTube() && { icon: 'next', label: 'Play next', run: () => { queue.push(id); toast('Added. It plays after the current song.'); } },
     { icon: 'clock', label: store.me.watchLater.includes(id) ? 'Remove from Watch later' : 'Save to Watch later', run: () => toggleWatchLater(id) },
     { icon: 'save', label: 'Save to playlist', run: () => saveDialog(id) },
-    { icon: 'share', label: 'Share', run: () => shareDialog(id) },
     ...extra,
   ]);
-}
-
-export function subscribeButton(artist) {
-  const on = store.me.subscriptions.has(artist.id);
-  return h('button', {
-    type: 'button',
-    class: on ? 'btn subscribed' : 'btn invert',
-    'aria-pressed': String(on),
-    'aria-label': on ? `Unsubscribe from ${artist.name}` : `Subscribe to ${artist.name}`,
-    onclick: () => {
-      const next = !store.me.subscriptions.has(artist.id);
-      store.subscribe(artist.id, next);
-      toast(next ? `Subscribed to ${artist.name}.` : `Unsubscribed from ${artist.name}.`);
-    },
-  }, on && icon('check'), on ? 'Subscribed' : 'Subscribe');
 }
 
 export function shortcutsDialog() {

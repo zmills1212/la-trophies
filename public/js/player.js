@@ -5,6 +5,7 @@ import { byId, recordWatch, resumeAt } from './store.js';
 import { h } from './ui.js';
 
 const stage = document.getElementById('stage');
+const frame = document.getElementById('frame');
 const errorBox = document.getElementById('stage-error');
 const ERRORS = {
   2: 'YouTube did not recognize this video.',
@@ -20,12 +21,18 @@ let ready = false;
 let pending = null;
 let slot = null;
 let ticker = null;
+let lastTime = 0;
+let lastMoved = 0;
+let captionsOn = false;
+let startedAt = 0;
 let lastSaved = 0;
 let startAt = 0;
 let retried = false;
-const hooks = { ended: () => {}, failed: () => {}, state: () => {} };
+const hooks = { ended: () => {}, failed: () => {}, state: () => {}, tick: () => {} };
 export const now = { id: null, playing: false };
 export const on = (name, fn) => { hooks[name] = fn; };
+/* With a mouse, YouTube's controls are off and hud.js draws ours. Touch screens keep YouTube's. */
+export const ownControls = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
 let apiPromise = null;
 function loadApi() {
@@ -60,6 +67,26 @@ function failed(code) {
   hooks.failed();
 }
 
+/* Runs four times a second. Our controls step aside ("ours" comes off) whenever the
+   song isn't moving, because that is when YouTube may be showing an ad with a Skip
+   button, or waiting for a click before it is allowed to play. */
+function tick() {
+  if (!ready || !now.id) return;
+  const at = yt.getCurrentTime() || 0;
+  const length = yt.getDuration() || 0;
+  const state = yt.getPlayerState();
+  const isAd = length > 0 && length < 95 && Math.abs(length - (byId.get(now.id)?.duration || length)) > 5;
+  if ((state === 1 && at !== lastTime && !isAd) || state === 2 || state === 0) lastMoved = Date.now();
+  lastTime = at;
+  const ours = ownControls && Date.now() - lastMoved < 1500;
+  frame.classList.toggle('ours', ours);
+  // YouTube shows its title for a few seconds whenever a song starts, so its edges are cut off.
+  // Captions sit on the bottom edge, so with captions on that only lasts as long as the title does.
+  frame.classList.toggle('cropped', ours && (!captionsOn || Date.now() - startedAt < 5000));
+  if (now.playing) savePosition();
+  hooks.tick();
+}
+
 function savePosition(force) {
   if (!ready || !now.id || (!force && Date.now() - lastSaved < 10000)) return;
   const url = yt.getVideoUrl?.() || '';
@@ -76,6 +103,9 @@ export async function play(id, start) {
   startAt = from;
   retried = false;
   lastSaved = 0;
+  lastMoved = Date.now();
+  clearInterval(ticker);
+  ticker = setInterval(tick, 250);
   stage.hidden = false;
   showError(null);
   if (ready) { yt.loadVideoById({ videoId: id, startSeconds: from }); return; }
@@ -91,7 +121,10 @@ export async function play(id, start) {
     width: '100%',
     height: '100%',
     videoId: first.id,
-    playerVars: { autoplay: 1, playsinline: 1, rel: 0, start: first.from, origin: location.origin },
+    playerVars: {
+      autoplay: 1, playsinline: 1, rel: 0, start: first.from, origin: location.origin,
+      ...(ownControls ? { controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3 } : {}),
+    },
     events: {
       onReady: () => {
         ready = true;
@@ -101,11 +134,10 @@ export async function play(id, start) {
       },
       onStateChange: ({ data }) => {
         now.playing = data === 1;
-        clearInterval(ticker);
         if (data === 1) {
+          startedAt = Date.now();
           showError(null);
           savePosition(true);
-          ticker = setInterval(savePosition, 2000);
         }
         if (data === 2) savePosition(true);
         if (data === 0 && now.id) {
@@ -113,7 +145,9 @@ export async function play(id, start) {
           hooks.ended();
         }
         hooks.state();
+        tick();
       },
+      onApiChange: () => { if (ownControls) showCaptions(); }, // captions just became available for this song
       onError: ({ data }) => failed(data),
     },
   });
@@ -149,7 +183,9 @@ function place() {
 const observer = new ResizeObserver(place);
 addEventListener('resize', place);
 
-/* ---------- controls for keyboard shortcuts ---------- */
+const showCaptions = () => yt.setOption('captions', 'track', captionsOn ? { languageCode: 'en' } : {});
+
+/* ---------- controls for hud.js and keyboard shortcuts ---------- */
 export const controls = {
   toggle() { if (ready) (now.playing ? yt.pauseVideo() : yt.playVideo()); },
   seek(by) { if (ready) yt.seekTo(Math.max(0, yt.getCurrentTime() + by), true); },
@@ -158,8 +194,17 @@ export const controls = {
   volume(by) { if (ready) yt.setVolume(Math.max(0, Math.min(100, yt.getVolume() + by))); },
   fullscreen() {
     if (document.fullscreenElement) document.exitFullscreen();
-    else document.getElementById('frame').requestFullscreen?.();
+    else frame.requestFullscreen?.();
   },
-  time: () => (ready && now.id ? Math.floor(yt.getCurrentTime() || 0) : 0),
+  time: () => (ready ? yt.getCurrentTime() || 0 : 0),
+  length: () => (ready && yt.getDuration()) || byId.get(now.id)?.duration || 0,
+  muted: () => ready && yt.isMuted(),
+  volumeNow: () => (ready ? yt.getVolume() : 100),
+  setVolume(to) { if (!ready) return; yt.unMute(); yt.setVolume(to); },
+  speed: () => (ready ? yt.getPlaybackRate() : 1),
+  setSpeed(to) { if (ready) yt.setPlaybackRate(to); },
+  hasCaptions: () => ready && yt.getOptions().includes('captions'),
+  captionsOn: () => captionsOn,
+  captions() { captionsOn = !captionsOn; showCaptions(); },
 };
 addEventListener('pagehide', () => savePosition(true));

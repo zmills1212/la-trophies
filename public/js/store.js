@@ -120,8 +120,8 @@ export function shuffled(ids) {
   return a;
 }
 
-/* ---------- likes, lists and history, kept in this browser ---------- */
-export const me = { reactions: new Map(), subscriptions: new Set(), watchLater: [], playlists: [], history: [] };
+/* ---------- lists and history, kept in this browser ---------- */
+export const me = { watchLater: [], playlists: [], history: [] };
 export const listeners = new Set();
 const changed = () => listeners.forEach((fn) => fn());
 
@@ -142,8 +142,6 @@ const known = (ids) => array(ids).filter((id) => byId.has(id));
 function readLibrary() {
   const saved = local('library', null);
   if (!saved) return; // nothing stored, or storage is blocked: keep what is in memory
-  me.reactions = new Map(array(saved.reactions).filter((r) => byId.has(r?.[0])));
-  me.subscriptions = new Set(array(saved.subscriptions).filter((id) => artistById.has(id)));
   me.watchLater = known(saved.watchLater);
   me.playlists = array(saved.playlists).filter((p) => p?.id).map((p) => ({ id: p.id, title: String(p.title), items: known(p.items) }));
 }
@@ -160,22 +158,13 @@ function update(change) {
   readLibrary();
   change();
   const saved = setLocal('library', {
-    reactions: [...me.reactions], subscriptions: [...me.subscriptions], watchLater: me.watchLater, playlists: me.playlists,
+    watchLater: me.watchLater, playlists: me.playlists,
   });
   if (!saved) toast('Not saved. This browser’s storage is full or blocked.');
   changed();
 }
 addEventListener('storage', (e) => { if (e.key === 'library') { readLibrary(); changed(); } });
 
-export function react(id, value) {
-  update(() => {
-    me.reactions.delete(id);
-    if (value) me.reactions = new Map([[id, value], ...me.reactions]);
-  });
-}
-export function subscribe(artist, on) {
-  update(() => (on ? me.subscriptions.add(artist) : me.subscriptions.delete(artist)));
-}
 export function watchLater(id, on) {
   update(() => { me.watchLater = [...(on ? [id] : []), ...me.watchLater.filter((x) => x !== id)]; });
 }

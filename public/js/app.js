@@ -4,6 +4,7 @@ import { db, me } from './store.js';
 import * as views from './views.js';
 import * as player from './player.js';
 import * as act from './actions.js';
+import * as hud from './hud.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
@@ -29,10 +30,8 @@ function resolve() {
     case 'channel': return views.channel(arg, params, go);
     case 'album': return views.album(arg);
     case 'playlist': return views.playlist(arg);
-    case 'subscriptions': return views.subscriptions();
     case 'history': return views.history();
     case 'watch-later': return views.watchLaterPage();
-    case 'liked': return views.likedPage();
     case 'library': return views.library();
     default: return views.notFound();
   }
@@ -152,12 +151,12 @@ const at = (path) => herePath() === path;
 const navLink = (href, name, label) => h('a', { href, 'aria-current': at(href) ? 'page' : null }, icon(name, at(href) && name === 'home'), h('span', {}, label));
 function drawSide() {
   $('side').replaceChildren(
-    h('div', { class: 'group' }, navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/subscriptions', 'subs', 'Subscriptions'), h('span', { class: 'only-mini' }, navLink('/library', 'you', 'You'))),
-    h('div', { class: 'group wide' }, h('a', { class: 'heading', href: '/library' }, 'You'), navLink('/history', 'history', 'History'), navLink('/watch-later', 'clock', 'Watch later'), navLink('/liked', 'like', 'Liked songs'), me.playlists.map((p) => navLink(`/playlist/${p.id}`, 'playlist', p.title))),
+    h('div', { class: 'group' }, navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), h('span', { class: 'only-mini' }, navLink('/library', 'you', 'You'))),
+    h('div', { class: 'group wide' }, h('a', { class: 'heading', href: '/library' }, 'You'), navLink('/history', 'history', 'History'), navLink('/watch-later', 'clock', 'Watch later'), me.playlists.map((p) => navLink(`/playlist/${p.id}`, 'playlist', p.title))),
     h('div', { class: 'group wide' }, h('p', { class: 'heading' }, 'Artists'), db.artists.map((a) => h('a', { href: `/channel/${a.id}`, 'aria-current': at(`/channel/${a.id}`) ? 'page' : null }, h('img', { src: a.avatar, alt: '', width: 24, height: 24 }), h('span', {}, a.name)))),
     h('div', { class: 'group wide' }, h('p', { class: 'heading' }, 'Latest albums'), [...db.albums].sort((a, b) => b.year - a.year).slice(0, 5).map((a) => navLink(`/album/${a.id}`, 'album', a.title))),
     h('p', { class: 'fine wide' }, 'A fan-made player. All songs stream from YouTube and belong to their owners.'));
-  $('tabs').replaceChildren(navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/subscriptions', 'subs', 'Subscriptions'), navLink('/library', 'you', 'You'));
+  $('tabs').replaceChildren(navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/library', 'you', 'You'));
 }
 function toggleSide() {
   if (page.slot || innerWidth < 1200) document.body.classList.toggle('drawer');
@@ -231,11 +230,11 @@ document.addEventListener('keydown', (e) => {
 
 /* ---------- start ---------- */
 store.listeners.add(() => {
-  // The watch page updates in place so the player is left alone.
-  if (page.refresh) { drawSide(); page.refresh(); } else if (page.live) render({ from: place() });
+  if (page.live) render({ from: place() });
   else if (page.node) drawSide();
 });
 async function start() {
+  if (player.ownControls) hud.start();
   if (store.local('side-mini', false)) document.body.classList.add('side-mini');
   if (store.local('theater', false)) document.body.classList.add('theater');
   paintChrome();
