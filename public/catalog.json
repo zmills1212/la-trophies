@@ -1,0 +1,7987 @@
+{
+ "asOf": "2026-12-23",
+ "artists": [
+  {
+   "id": "stoneda5th",
+   "name": "Stoneda5th",
+   "aka": "S5",
+   "handle": "@stoneda5th",
+   "url": "https://www.youtube.com/@stoneda5th",
+   "avatar": "https://yt3.googleusercontent.com/FdYQV2gGFJZt1nrgxrZRq3yEJkreoHOZ-3x34iPlFvhKxM2iQAV8DRpeVfY9HE4x5Czrc20oQQ=s240-c-k-c0x00ffffff-no-rj",
+   "banner": "https://yt3.googleusercontent.com/4BTpC0xp-gIjLSyySbshNowGlShvoar1_ujBm_CXzxJuhXw4RBnChWmOnnyXeJvydwS4W5PRbA=w1707-fcrop64=1",
+   "from": "Moreno Valley, California"
+  },
+  {
+   "id": "day3",
+   "name": "Day3",
+   "aka": "Stinc Team",
+   "handle": "@alloffdachincs",
+   "url": "https://www.youtube.com/@alloffdachincs",
+   "avatar": "https://yt3.googleusercontent.com/zVBecbZabUCp97Hshne1L7yCL_mQyiTOZYeF25KazualWgLOPMvJdH2-H_XyfHrfEm_oiHNPHQ=s240-c-k-c0x00ffffff-no-rj",
+   "banner": "https://yt3.googleusercontent.com/0_3Xf1Xn2BblLsqge6SZwgZpQwxGIT_7bGhLQtLs1LRbC-fVmt42oQgrTDZxB5R5r4hPYX89FQ=w1707-fcrop64=1",
+   "from": "Los Angeles, California"
+  }
+ ],
+ "albums": [
+  {
+   "id": "hoodfamous",
+   "title": "Hood Famous",
+   "artist": "day3",
+   "type": "Album",
+   "year": 2026,
+   "cover": "https://yt3.googleusercontent.com/QSDixW25dZhwm4E6VSlxK8JjhzavajQiKQzIJM549ZlGI5Y60VNCJ-6tmb9Jy7HFHgjfDAnE0PQY76w_=w544-h544-l90-rj",
+   "tracks": [
+    "JGA9aoQTy2g",
+    "cqOPxtS6GEw",
+    "r612rcCPJJQ",
+    "A_7pAoACFKY",
+    "BpUF5ntRA7k",
+    "M4x4LVqvH1o",
+    "FbcuR3TiTZA",
+    "kEPNMmFVQHc",
+    "mEtXoI-XGpM",
+    "1qbIR4qEjL8",
+    "v_XMyAQgNZ8",
+    "RBzZIi6jllw",
+    "85dsS7VTQQE",
+    "rPWPMvOirJg",
+    "5ZCUYlVDKJE",
+    "bLozYHlWTpA",
+    "5WDKFRAPvj0",
+    "zJCJX0d-vaI",
+    "nHj2_vhI3gk"
+   ]
+  },
+  {
+   "id": "keepitlit",
+   "title": "Keep It Lit",
+   "artist": "day3",
+   "type": "Album",
+   "year": 2025,
+   "cover": "https://yt3.googleusercontent.com/2frpL1k5FXYRX3d8pJFrFQzYy0j8dAacY5HkysDgKLN30qnFTYBI_5rJ3yMmi7Iva0Wk1BGVdEXUcIH3=w544-h544-l90-rj",
+   "tracks": [
+    "LZL2uGz7XPI",
+    "JveoH2nPvrU",
+    "eA7lhGODFsU",
+    "aML1LSrVBUc",
+    "y5pPGGcMrLw",
+    "W4I3byh_Vfw",
+    "P_9GjrvKRSo",
+    "_AYI6JGa-as",
+    "h8HD9SMUGNs",
+    "Z_4iU1oYAOg",
+    "zwgFwL65JcE",
+    "ig8P8T_I5P8",
+    "HkRRrE_y834",
+    "VQ1GeJL1Z8s",
+    "mAmmEtcVEII",
+    "bKnW5uNSRg8",
+    "gJUnw_qapyI",
+    "FfDpTa98zrY"
+   ]
+  },
+  {
+   "id": "productofthetrenches",
+   "title": "Product Of The Trenches",
+   "artist": "day3",
+   "type": "Album",
+   "year": 2025,
+   "cover": "https://yt3.googleusercontent.com/YUr_I2CJIlN69nX-Ax904nlHDq-RwTOqcEx5IQj0_YQcK83GLjuivB2YDV-8waIEm4Hut268JnTPAJkj=w544-h544-l90-rj",
+   "tracks": [
+    "Z3YYz2Fb_es",
+    "iuyHC5cil98",
+    "jIixlwa6ql4",
+    "4QRJzArUne8",
+    "jWiujkshDhI",
+    "JLdkuRp8tLk",
+    "V49u4o1B2wg",
+    "90BHWSfyKJU",
+    "2DaRFUvFPKE",
+    "9UwXXvp25Ug",
+    "KSYcRuqAUZw",
+    "PYK577_lJy8"
+   ]
+  },
+  {
+   "id": "lifebeforeneimans",
+   "title": "Life Before Neimans",
+   "artist": "day3",
+   "type": "Album",
+   "year": 2024,
+   "cover": "https://yt3.googleusercontent.com/Kug1nRpCDav6EGQ_51C3GCZ0qqXhAfhccayngPTrh_9Tke4Kc6VTLZze-dXRZyU1MyrS8oS9zVPYK8gh=w544-h544-l90-rj",
+   "tracks": [
+    "2DHoNLWbs6c",
+    "nRNpYkwFgIs",
+    "azzUKh0B_OU",
+    "D4V8M5mYq8A",
+    "uctgaLQfhj8",
+    "Rjo5rNEZbOo",
+    "1MCg36qA5Zc",
+    "_Hujvidv49A",
+    "yyk50_rYD-8",
+    "zrC_pYNx0Vs"
+   ]
+  },
+  {
+   "id": "therewardfromrisk",
+   "title": "The Reward From Risk",
+   "artist": "day3",
+   "type": "Album",
+   "year": 2023,
+   "cover": "https://yt3.googleusercontent.com/zo5z7vKwaR107EhvJKFQ3ADgp00TxSO1AGjC_JpVJopEcOw91EM8Go7CJGOOjYO1-_6Rqn245q4bTwYD=w544-h544-l90-rj",
+   "tracks": [
+    "Bku--7l_ago",
+    "j8E8_q8aAec",
+    "-QvPvgOmNnE",
+    "9tXC9ebZmqQ",
+    "pHhR6YRn3gc",
+    "1hwmyT7ugyc",
+    "zDo_k-m81bk",
+    "O5KxPEB4IcY",
+    "0iEqeEYf3hI",
+    "WHahPrI_8Do"
+   ]
+  },
+  {
+   "id": "norisknoreward",
+   "title": "No Risk No Reward",
+   "artist": "day3",
+   "type": "EP",
+   "year": 2022,
+   "cover": "https://yt3.googleusercontent.com/27JR9IZSD43UFb05Qt5vq90pWhAvsrhZeqKJ8R1fdeTC0ZUQH97Q6cYVJYXoIXdOYKXCOFf5dPpYj9o=w544-h544-l90-rj",
+   "tracks": [
+    "apTL45xy-Pg",
+    "UhIuCydFEx4",
+    "mO-AjHOUvcQ",
+    "9YEJ8vutHCw",
+    "tgnY4jCfQBk",
+    "S3292Kon7VI"
+   ]
+  },
+  {
+   "id": "gmembers",
+   "title": "GMEMBERS",
+   "artist": "stoneda5th",
+   "type": "EP",
+   "year": 2025,
+   "cover": "https://yt3.googleusercontent.com/8ZaYStvmy0fUxjvK2Fbg8tEq-XRxFEvx7yCbUq9iMSIjzr3aUKcUjmKrINuMJwg7aDUDc4Cz1GoujCFr=w544-h544-l90-rj",
+   "tracks": [
+    "GRckmL4lUQ8",
+    "Fgv6X_6YWrI",
+    "9Fl1w-njCjU",
+    "dCFm5qyxyJs",
+    "dYkN26JfWyo"
+   ]
+  },
+  {
+   "id": "da5thshooter",
+   "title": "Da 5th Shooter",
+   "artist": "stoneda5th",
+   "type": "Album",
+   "year": 2025,
+   "cover": "https://i.ytimg.com/vi/UbXF2-faIgY/hqdefault.jpg",
+   "tracks": [
+    "UbXF2-faIgY",
+    "ZpEBv-rLkZQ",
+    "VV08ZMjTIvQ",
+    "JXl6JZSvEf0",
+    "nSv0hitJp1k",
+    "El2aSqKxsh8",
+    "MY1hF94sMhU",
+    "OapsfQU2P3k",
+    "daiAlN6tNUE",
+    "ssQ80uV1Pxg",
+    "flv7O1oZ-Wk",
+    "prbeM1b0sz8",
+    "cSMIDO5ZEd8",
+    "gxAslz9ix3M",
+    "eVeQpz_gyX4",
+    "ppQUGlAMtlk",
+    "No324mSxClY",
+    "vS92MxcEmxg",
+    "mhCp1EuRIbg",
+    "7qyhnLVTujo",
+    "JE16zX6_dgU",
+    "jR2C1aCyVXY",
+    "DISUyuasVsY",
+    "MVuDI1SyTV4",
+    "8mlfFgSu8dQ",
+    "rxpWPOJXOMM",
+    "C5HtIL6OHJE"
+   ]
+  },
+  {
+   "id": "forever21",
+   "title": "Forever 21",
+   "artist": "stoneda5th",
+   "type": "Album",
+   "year": 2025,
+   "cover": "https://i.ytimg.com/vi/iuwgkjfwQ6I/hqdefault.jpg",
+   "tracks": [
+    "iuwgkjfwQ6I",
+    "BhVtzXO_zEY",
+    "LensS5KpjD4",
+    "6B74qm4rHEI",
+    "DNwoHNXAtP4",
+    "YnjTXWQCQmU",
+    "N962ZYZ9z0Q",
+    "yFxTVdIJFdU"
+   ]
+  },
+  {
+   "id": "spiritualwar",
+   "title": "Spiritual War",
+   "artist": "stoneda5th",
+   "type": "EP",
+   "year": 2025,
+   "cover": "https://i.ytimg.com/vi/sdHp6Xtba28/hqdefault.jpg",
+   "tracks": [
+    "sdHp6Xtba28",
+    "ll-pI8XDJa0"
+   ]
+  },
+  {
+   "id": "fuckallmyopps",
+   "title": "Fuck All My Opps",
+   "artist": "stoneda5th",
+   "type": "Album",
+   "year": 2024,
+   "cover": "https://yt3.googleusercontent.com/dbLpcBxW47Rl9X2M8mqTCHUHTvSO1sTHsN0IQZhP9F2gQdBpg6JV_pkfEg6g-aOfUN9ewiRu10IWRtcp=w544-h544-l90-rj",
+   "tracks": [
+    "Tcws6effwOI",
+    "OgVPdDt5JHU",
+    "RKvvsq78lvo",
+    "kUW6VD9CUhM",
+    "Om744el-C2A",
+    "eX74fQYOmWU",
+    "tnz2aZfgcvA",
+    "KTjbCGPWMWw",
+    "BmmBAiD6raE",
+    "y8QXvq1I9PE",
+    "UWvsqJiFgeI"
+   ]
+  },
+  {
+   "id": "road2riches",
+   "title": "Road 2 Riches",
+   "artist": "stoneda5th",
+   "type": "Album",
+   "year": 2024,
+   "cover": "https://i.ytimg.com/vi/Zr8eBSQUkdo/hqdefault.jpg",
+   "tracks": [
+    "Zr8eBSQUkdo",
+    "ygalvcCfTWo",
+    "WJwFg_cs-ck",
+    "OubU6nFgLpk",
+    "wuOXKu-UrFU",
+    "PqUXVWkRiaQ",
+    "MfKDJqduybA",
+    "IFuqxkk9D2Q",
+    "5Hwu3t3r5aM",
+    "tO-8Xu3AUnc",
+    "TAToHtqkAx4",
+    "8yx9ogNtq1k",
+    "2fobkOuYaBo",
+    "czjlEO0z-oo",
+    "4iZikZvkBLU",
+    "IzcRhx7Xgm8"
+   ]
+  },
+  {
+   "id": "lifeofajoint",
+   "title": "Life of a Joint",
+   "artist": "stoneda5th",
+   "type": "Album",
+   "year": 2023,
+   "cover": "https://yt3.googleusercontent.com/gFlakqFjLitfGUnvo2CPp8c3cUPGi_Hemf7WbO_pX8z-DdNN7jS-HteRmPXj6VJeezZPUOJt8LLmlIXU=w544-h544-l90-rj",
+   "tracks": [
+    "VON9n3ib9nM",
+    "RMcM23U_z0E",
+    "2ul5ilKKcuM",
+    "Hd7RLtVAIWo",
+    "98roQqryevs",
+    "Qn_IQSkxoM4",
+    "voaml0NDNt4",
+    "JQIOkMNt17M",
+    "bpDq7oqhhnc",
+    "D_Ut5rELVKU",
+    "eldtKGAY-ZA",
+    "iKFyia7XkuI"
+   ]
+  },
+  {
+   "id": "beforethefame",
+   "title": "Before the Fame",
+   "artist": "stoneda5th",
+   "type": "EP",
+   "year": 2022,
+   "cover": "https://yt3.googleusercontent.com/70uStH7spBOdrpLb6n5J1w3xbIjPDTjieANbIZedBwpk3Jj-7z67U7t2pvcZ7wv_Q7dscgTJISrherg=w544-h544-l90-rj",
+   "tracks": [
+    "MUfPpHjpG10",
+    "tTx-9hVqQy8",
+    "ybdRsphELlo",
+    "n8TIscgKP-Y",
+    "19-43H2xppI",
+    "YcD4deg0sgg"
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "id": "OPvejBa7GUU",
+   "title": "Day3 - Safe Craccers (Official Music Video) || Dir. @IMNOTEVOL",
+   "song": "Safe Craccers",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 96,
+   "views": 3938,
+   "likes": 181,
+   "date": "2026-12-21",
+   "source": "channel"
+  },
+  {
+   "id": "PXE9NH5Z38Q",
+   "title": "JetBkeezy - \"Did Dat\" Feat. Day3 (Official Music Video) Dir. @IMNOTEVOL",
+   "song": "Did Dat",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 109,
+   "views": 8705,
+   "likes": 307,
+   "date": "2026-12-17",
+   "source": "feature"
+  },
+  {
+   "id": "OwOgIQTkNlU",
+   "title": "Day3 - HawkDowns (ft. JetBkeezy , TC4 & TC3 ) Official Music Video",
+   "song": "HawkDowns",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy",
+    "TC4",
+    "TC3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 242,
+   "views": 20350,
+   "likes": 545,
+   "date": "2026-12-15",
+   "source": "channel"
+  },
+  {
+   "id": "Ed1UvIVMELE",
+   "title": "Day3 - Sent A Blitz Ft. JetBkeezy (Official Audio)",
+   "song": "Sent A Blitz",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 130,
+   "views": 3254,
+   "likes": 99,
+   "date": "2026-12-11",
+   "source": "channel"
+  },
+  {
+   "id": "M5R7ydDN7gs",
+   "title": "Day3 - Approach With Caution ( Ft. Txny4 & JetBkeezy ) Official Music Video",
+   "song": "Approach With Caution",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Txny4",
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 140,
+   "views": 32733,
+   "likes": 697,
+   "date": "2026-12-10",
+   "source": "channel"
+  },
+  {
+   "id": "6ogoH6DCKMY",
+   "title": "Day3 - Had The Lo (Official Audio)",
+   "song": "Had The Lo",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 95,
+   "views": 2919,
+   "likes": 106,
+   "date": "2026-12-04",
+   "source": "channel"
+  },
+  {
+   "id": "3RbUXNz8-7s",
+   "title": "Day3 - I Need You (Feat. 1TakeJay) || Official Music Video",
+   "song": "I Need You",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "1TakeJay"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 87,
+   "views": 31732,
+   "likes": 773,
+   "date": "2026-12-03",
+   "source": "channel"
+  },
+  {
+   "id": "crOIhLXksvg",
+   "title": "Day3 - Made A Way (Official Audio)",
+   "song": "Made A Way",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 79,
+   "views": 1340,
+   "likes": 47,
+   "date": "2026-11-27",
+   "source": "channel"
+  },
+  {
+   "id": "SseQK32rxHQ",
+   "title": "Day3 - Lean Junky (Official Music Video)",
+   "song": "Lean Junky",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 90,
+   "views": 6686,
+   "likes": 178,
+   "date": "2026-11-24",
+   "source": "channel"
+  },
+  {
+   "id": "zdtd8Vn3hXY",
+   "title": "Day3 - Out The Way ( Official Music Video )",
+   "song": "Out The Way",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 107,
+   "views": 16399,
+   "likes": 374,
+   "date": "2026-11-21",
+   "source": "channel"
+  },
+  {
+   "id": "XyH5ApUg_s0",
+   "title": "Jetbkeezy - All Day (feat. Blanco15, Day3, Teefase & Dj Flippp)",
+   "song": "All Day",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Blanco15",
+    "Day3",
+    "Teefase",
+    "Dj Flippp"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCCulp3BuFP7OSjF-B76Hnbg",
+   "kind": "audio",
+   "duration": 165,
+   "views": 745,
+   "likes": 17,
+   "date": "2026-11-20",
+   "source": "feature"
+  },
+  {
+   "id": "SmFVJUhCK20",
+   "title": "Day3 - Want Me Ft. UchieBoy (Official Audio)",
+   "song": "Want Me",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 133,
+   "views": 2570,
+   "likes": 92,
+   "date": "2026-11-20",
+   "source": "channel"
+  },
+  {
+   "id": "BMuAFvlqIVo",
+   "title": "JetBkeezy - \"Same Time\" Ft. Day3 & Lxl BD (Official Music Video)",
+   "song": "Same Time",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "Lxl BD"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 193,
+   "views": 35238,
+   "likes": 628,
+   "date": "2026-11-19",
+   "source": "feature"
+  },
+  {
+   "id": "OJs0kNsANJk",
+   "title": "Day3 - Lean Junky (Official Audio)",
+   "song": "Lean Junky",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 85,
+   "views": 621,
+   "likes": 33,
+   "date": "2026-11-13",
+   "source": "channel"
+  },
+  {
+   "id": "KX_45o9xXdU",
+   "title": "Day3 - Artillery (Official Audio)",
+   "song": "Artillery",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 83,
+   "views": 911,
+   "likes": 43,
+   "date": "2026-11-13",
+   "source": "channel"
+  },
+  {
+   "id": "L3GADh-P-6k",
+   "title": "PlayerrWays - Over 250k (Feat. Day3 & JetBkeezy) [Official Audio]",
+   "song": "Over 250k",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "JetBkeezy"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "audio",
+   "duration": 129,
+   "views": 1366,
+   "likes": 42,
+   "date": "2026-10-25",
+   "source": "feature"
+  },
+  {
+   "id": "SsPrdBBOro0",
+   "title": "Day3 - Artillery ( Official Music Video ) Dir @magma.real_",
+   "song": "Artillery",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 89,
+   "views": 16778,
+   "likes": 424,
+   "date": "2026-10-09",
+   "source": "channel"
+  },
+  {
+   "id": "UR98A_NKAyQ",
+   "title": "UchieBoy - E'z Up (Feat. JetBkeezy & Day3) [Official Audio]",
+   "song": "E'z Up",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy",
+    "Day3"
+   ],
+   "channel": "UchieBoy",
+   "channelUrl": "https://www.youtube.com/channel/UCSuZhYr8cGBND1XU_xhpg4w",
+   "kind": "audio",
+   "duration": 106,
+   "views": 1175,
+   "likes": 40,
+   "date": "2026-10-08",
+   "source": "feature"
+  },
+  {
+   "id": "RRHKggydaeU",
+   "title": "Ruffwayyjaay - Im on that (feat. Stoneda5th)",
+   "song": "Im on that",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Ruffwayyjaay",
+   "channelUrl": "https://www.youtube.com/channel/UC0ZJadt8CWXl5p2R6N0f2tA",
+   "kind": "audio",
+   "duration": 72,
+   "views": 0,
+   "likes": 0,
+   "date": "2026-10-03",
+   "source": "feature"
+  },
+  {
+   "id": "JGA9aoQTy2g",
+   "title": "Day3 - Free Smoke (Official Music Video) || Dir. @IMNOTEVOL",
+   "song": "Free Smoke",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 83,
+   "views": 19014,
+   "likes": 347,
+   "date": "2026-09-03",
+   "source": "channel"
+  },
+  {
+   "id": "fd1PYca2gu4",
+   "title": "Jetbkeezy - Road Runnin (feat. Day3)",
+   "song": "Road Runnin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 120,
+   "views": 1628,
+   "likes": 40,
+   "date": "2026-08-26",
+   "source": "feature"
+  },
+  {
+   "id": "GCdVCX_mz24",
+   "title": "Jetbkeezy - Yellow Tape Boys (feat. Lxl Bd, Day3 & Ptv3)",
+   "song": "Yellow Tape Boys",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl Bd",
+    "Day3",
+    "Ptv3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 155,
+   "views": 3757,
+   "likes": 58,
+   "date": "2026-08-26",
+   "source": "feature"
+  },
+  {
+   "id": "wahTrcN5a0o",
+   "title": "Lxl BD - \"Horn\" feat. JetBkeezy, PTV3 & Day3 (Official Music Video)",
+   "song": "Horn",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy",
+    "PTV3",
+    "Day3"
+   ],
+   "channel": "Lxl BD",
+   "channelUrl": "https://www.youtube.com/channel/UCH-hT3-px9DZV_zqCjzUVZw",
+   "kind": "video",
+   "duration": 166,
+   "views": 46277,
+   "likes": 694,
+   "date": "2026-08-25",
+   "source": "feature"
+  },
+  {
+   "id": "1ie9chLjalQ",
+   "title": "PlayerrWays & Day3 - Dead Seats (Official Music Video)",
+   "song": "Dead Seats",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 122,
+   "views": 32378,
+   "likes": 769,
+   "date": "2026-08-17",
+   "source": "feature"
+  },
+  {
+   "id": "r612rcCPJJQ",
+   "title": "Day3 - PSA ( Official Music Video ) || Dir. @IMNOTEVOL",
+   "song": "PSA",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 90,
+   "views": 98734,
+   "likes": 1142,
+   "date": "2026-08-06",
+   "source": "channel"
+  },
+  {
+   "id": "zJCJX0d-vaI",
+   "title": "Day3 - Diss Songs (feat. Dee2)",
+   "song": "Diss Songs",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Dee2"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 147,
+   "views": 829,
+   "likes": 11,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "v_XMyAQgNZ8",
+   "title": "Day3 - Free The PTVz (feat. PTV3)",
+   "song": "Free The PTVz",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PTV3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 197,
+   "views": 1291,
+   "likes": 25,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "rPWPMvOirJg",
+   "title": "Day3 - Gang Slide (feat. Lxl BD, PTV3 & JetBkeezy)",
+   "song": "Gang Slide",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl BD",
+    "PTV3",
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 135,
+   "views": 1890,
+   "likes": 31,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "nHj2_vhI3gk",
+   "title": "Day3 - Butt Water",
+   "song": "Butt Water",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 94,
+   "views": 1440,
+   "likes": 18,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "mEtXoI-XGpM",
+   "title": "Day3 - Tagged Toes Ft. JetBkeezy (Official Music Video)",
+   "song": "Tagged Toes",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 111,
+   "views": 49772,
+   "likes": 773,
+   "date": "2026-07-24",
+   "source": "channel"
+  },
+  {
+   "id": "kEPNMmFVQHc",
+   "title": "Day3 - Internet Beef (feat. RxchBeeezy)",
+   "song": "Internet Beef",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "RxchBeeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 126,
+   "views": 3011,
+   "likes": 54,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "bLozYHlWTpA",
+   "title": "Day3 - Known 2 Tucc",
+   "song": "Known 2 Tucc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 81,
+   "views": 583,
+   "likes": 7,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "RBzZIi6jllw",
+   "title": "Day3 - Fall Artist (feat. Ralfy The Plug)",
+   "song": "Fall Artist",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Ralfy The Plug"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 111,
+   "views": 724,
+   "likes": 12,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "M4x4LVqvH1o",
+   "title": "Day3 - Bad Lucc (feat. 1kay)",
+   "song": "Bad Lucc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "1kay"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 99,
+   "views": 10445,
+   "likes": 170,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "A_7pAoACFKY",
+   "title": "Day3 - Buss A Banc",
+   "song": "Buss A Banc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 105,
+   "views": 1235,
+   "likes": 17,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "5ZCUYlVDKJE",
+   "title": "Day3 - Keep It Lit (feat. GMoneyDT)",
+   "song": "Keep It Lit",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "GMoneyDT"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 113,
+   "views": 929,
+   "likes": 19,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "5WDKFRAPvj0",
+   "title": "Day3 - Promote The Beef (feat. 7BabyBleed)",
+   "song": "Promote The Beef",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "7BabyBleed"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 125,
+   "views": 1197,
+   "likes": 20,
+   "date": "2026-07-24",
+   "source": "release"
+  },
+  {
+   "id": "KaL-mBXNyrg",
+   "title": "Day3 - Face Shots",
+   "song": "Face Shots",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 93,
+   "views": 14816,
+   "likes": 268,
+   "date": "2026-07-16",
+   "source": "release"
+  },
+  {
+   "id": "3gzKbw6HmiQ",
+   "title": "Lxl BD - \"PTYssDL Anthem\" Ft. JetBkeezy, Day3, & PTV3 (Official Music Video)",
+   "song": "PTYssDL Anthem",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy",
+    "Day3",
+    "PTV3"
+   ],
+   "channel": "Lxl BD",
+   "channelUrl": "https://www.youtube.com/channel/UCH-hT3-px9DZV_zqCjzUVZw",
+   "kind": "video",
+   "duration": 155,
+   "views": 50012,
+   "likes": 612,
+   "date": "2026-07-04",
+   "source": "feature"
+  },
+  {
+   "id": "rSbtRqhiq6A",
+   "title": "Jdawgk, Stoneda5th & Baby Dubb - Vultures",
+   "song": "Vultures",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Jdawgk",
+   "channelUrl": "https://www.youtube.com/channel/UCGAubYWHgUlBvX1dFPFYMAw",
+   "kind": "audio",
+   "duration": 99,
+   "views": 324,
+   "likes": 8,
+   "date": "2026-07-01",
+   "source": "feature"
+  },
+  {
+   "id": "CO8-7ewEZJQ",
+   "title": "EB3 - NHBzzz (feat. Jetbkeezy & Day3)",
+   "song": "NHBzzz",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Jetbkeezy",
+    "Day3"
+   ],
+   "channel": "EB3",
+   "channelUrl": "https://www.youtube.com/channel/UCXPRWWjfiKmDFTbRE0s6cYg",
+   "kind": "audio",
+   "duration": 125,
+   "views": 1213,
+   "likes": 20,
+   "date": "2026-06-20",
+   "source": "feature"
+  },
+  {
+   "id": "_paX8qbrrG0",
+   "title": "JetBkeezy & Day3 - I Gang Bang (feat. Lxl BD)",
+   "song": "I Gang Bang",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl BD"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 244,
+   "views": 5965,
+   "likes": 143,
+   "date": "2026-06-12",
+   "source": "feature"
+  },
+  {
+   "id": "HtUWiU5_irA",
+   "title": "Jetbkeezy - Do It Up (feat. Day3)",
+   "song": "Do It Up",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 131,
+   "views": 4281,
+   "likes": 70,
+   "date": "2026-06-12",
+   "source": "feature"
+  },
+  {
+   "id": "dD-5m0EMDao",
+   "title": "JetBkeezy - \"Got Bacc\" Ft. Lxl BD & Day3 (Official Music Video)",
+   "song": "Got Bacc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl BD",
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 199,
+   "views": 111455,
+   "likes": 1290,
+   "date": "2026-06-11",
+   "source": "feature"
+  },
+  {
+   "id": "l-8nBSa9T2A",
+   "title": "Day3 & UchieBoy - No Jumper (Official Music Video) || Dir. @raresmoke",
+   "song": "No Jumper",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 111,
+   "views": 25855,
+   "likes": 587,
+   "date": "2026-05-27",
+   "source": "channel"
+  },
+  {
+   "id": "cqOPxtS6GEw",
+   "title": "Day3 - Duece Freestyle ( Ft. PlayerrWays & UchieBoy )",
+   "song": "Duece Freestyle",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PlayerrWays",
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 156,
+   "views": 59343,
+   "likes": 1132,
+   "date": "2026-05-13",
+   "source": "channel"
+  },
+  {
+   "id": "1qbIR4qEjL8",
+   "title": "Day3 - Cappin Ona Gram ( Official Music Video )",
+   "song": "Cappin Ona Gram",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 88,
+   "views": 17310,
+   "likes": 482,
+   "date": "2026-05-07",
+   "source": "channel"
+  },
+  {
+   "id": "c_wiHhYg8gU",
+   "title": "Dee2 - Greasy Talk Ft. Day3 , Uchieboy & ATPRJ (Official Music Video)",
+   "song": "Greasy Talk",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "Uchieboy",
+    "ATPRJ"
+   ],
+   "channel": "Dee2",
+   "channelUrl": "https://www.youtube.com/channel/UClJlFLuNGA-O3Nj1iwy7-kg",
+   "kind": "video",
+   "duration": 120,
+   "views": 3419,
+   "likes": 128,
+   "date": "2026-04-30",
+   "source": "feature"
+  },
+  {
+   "id": "-ZYr5SMC4jo",
+   "title": "FatJahk TheGrimeyLoxc - Shots Fired (feat. Playerrways, Day3 & 9Extrazz)",
+   "song": "Shots Fired",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Playerrways",
+    "Day3",
+    "9Extrazz"
+   ],
+   "channel": "FatJahk TheGrimeyLoxc",
+   "channelUrl": "https://www.youtube.com/channel/UCEazsnfmlbcmVplS3hHVMWA",
+   "kind": "audio",
+   "duration": 133,
+   "views": 4469,
+   "likes": 95,
+   "date": "2026-04-27",
+   "source": "feature"
+  },
+  {
+   "id": "BpUF5ntRA7k",
+   "title": "Day3 - Marni Ft. FlocDaMVP (Official Music Video)",
+   "song": "Marni",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "FlocDaMVP"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 151,
+   "views": 89854,
+   "likes": 1246,
+   "date": "2026-04-20",
+   "source": "channel"
+  },
+  {
+   "id": "cryBMjqKeKI",
+   "title": "Stoneda5th - Risky (feat. HBK Jachi)",
+   "song": "Risky",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "HBK Jachi"
+   ],
+   "channel": "Music - Topic86",
+   "channelUrl": "https://www.youtube.com/channel/UCXxQWThk5dvOSZyUYISXCZg",
+   "kind": "audio",
+   "duration": 163,
+   "views": 52,
+   "likes": 1,
+   "date": "2026-04-06",
+   "source": "feature"
+  },
+  {
+   "id": "EdVhUuty698",
+   "title": "Day3 - Knucc If You Bucc (Official Music Video) || Dir. @raresmoke",
+   "song": "Knucc If You Bucc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 138,
+   "views": 39470,
+   "likes": 815,
+   "date": "2026-03-17",
+   "source": "channel"
+  },
+  {
+   "id": "Y19PqP45XGg",
+   "title": "PlayerrWays - GRIMEY GANG Ft NinoBlue3k , ShkowTime9 , Smacc#1 , GmoneyDt , Day3 & UchieBoy",
+   "song": "GRIMEY GANG",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "NinoBlue3k",
+    "ShkowTime9",
+    "Smacc#1",
+    "GmoneyDt",
+    "Day3",
+    "UchieBoy"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 148,
+   "views": 106721,
+   "likes": 1675,
+   "date": "2026-03-06",
+   "source": "feature"
+  },
+  {
+   "id": "85dsS7VTQQE",
+   "title": "Day3 - We The Ones (Official Music Video) || Dir. @raresmoke",
+   "song": "We The Ones",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 93,
+   "views": 54457,
+   "likes": 937,
+   "date": "2026-03-03",
+   "source": "channel"
+  },
+  {
+   "id": "F3SaEI1ErZc",
+   "title": "Day3 & PlayerrWays - Take Risk (Official Music Video) || Dir. @IMNOTEVOL",
+   "song": "Take Risk",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 126,
+   "views": 144663,
+   "likes": 1820,
+   "date": "2026-02-06",
+   "source": "channel"
+  },
+  {
+   "id": "crDJQDyQ8cI",
+   "title": "Day3 - In These Streets (feat. UchieBoy)",
+   "song": "In These Streets",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 173,
+   "views": 164,
+   "likes": 4,
+   "date": "2026-02-01",
+   "source": "release"
+  },
+  {
+   "id": "LZL2uGz7XPI",
+   "title": "Day3 - Poke & Fall In (Official Music Video) || Dir. @IMNOTEVOL",
+   "song": "Poke & Fall In",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 106,
+   "views": 30879,
+   "likes": 827,
+   "date": "2026-01-18",
+   "source": "channel"
+  },
+  {
+   "id": "iqjjv9Wldok",
+   "title": "On Tour Freestyle (feat. K7TheFinesser, ItsManMan, PlayerrWays & Day3)",
+   "song": "On Tour Freestyle",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "K7TheFinesser",
+    "ItsManMan",
+    "PlayerrWays",
+    "Day3"
+   ],
+   "channel": "GroovesByMarsh",
+   "channelUrl": "https://www.youtube.com/channel/UCNzK2bnYr2POGwwSEtx8S6g",
+   "kind": "audio",
+   "duration": 155,
+   "views": 45,
+   "likes": 0,
+   "date": "2026-01-07",
+   "source": "feature"
+  },
+  {
+   "id": "y2LauWLw7MI",
+   "title": "Tinydown - Double F Elites (feat. stoneda5th & JBI Records)",
+   "song": "Double F Elites",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th",
+    "JBI Records"
+   ],
+   "channel": "Tinydown",
+   "channelUrl": "https://www.youtube.com/channel/UC8Sf9ZsolodO0I6xV3i41ag",
+   "kind": "audio",
+   "duration": 120,
+   "views": 10625,
+   "likes": 172,
+   "date": "2025-12-30",
+   "source": "feature"
+  },
+  {
+   "id": "qqP0JvnVobs",
+   "title": "Lxl BD - PTV, Pt. 2 (feat. MoneyMel, BD3, Bkam3 & Day3)",
+   "song": "PTV, Pt. 2",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "MoneyMel",
+    "BD3",
+    "Bkam3",
+    "Day3"
+   ],
+   "channel": "Lxl BD",
+   "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
+   "kind": "audio",
+   "duration": 127,
+   "views": 16825,
+   "likes": 227,
+   "date": "2025-12-27",
+   "source": "feature"
+  },
+  {
+   "id": "qO6prxHnLuU",
+   "title": "Lxl BD - LongLiveYC (feat. PTV3 & Day3)",
+   "song": "LongLiveYC",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PTV3",
+    "Day3"
+   ],
+   "channel": "Lxl BD",
+   "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
+   "kind": "audio",
+   "duration": 171,
+   "views": 2807,
+   "likes": 51,
+   "date": "2025-12-27",
+   "source": "feature"
+  },
+  {
+   "id": "FbcuR3TiTZA",
+   "title": "Day3 - Safe Craccers (Official Audio)",
+   "song": "Safe Craccers",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "audio",
+   "duration": 131,
+   "views": 7660,
+   "likes": 257,
+   "date": "2025-12-21",
+   "source": "channel"
+  },
+  {
+   "id": "r73duc5hdnU",
+   "title": "RTBWEST - Ready Or Not (feat. stoneda5th)",
+   "song": "Ready Or Not",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 142,
+   "views": 480,
+   "likes": 16,
+   "date": "2025-12-12",
+   "source": "feature"
+  },
+  {
+   "id": "ZHtLpDMFVw4",
+   "title": "Stoneda5th - Jacg Boyz (Official Music Video)",
+   "song": "Jacg Boyz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "The Life of Buzz",
+   "channelUrl": "https://www.youtube.com/channel/UC8a1PBdTYVUmVdc5y7zo_eQ",
+   "kind": "video",
+   "duration": 100,
+   "views": 8245,
+   "likes": 220,
+   "date": "2025-12-03",
+   "source": "feature"
+  },
+  {
+   "id": "M27quKrxZis",
+   "title": "Sky Hendrix - Iz U Gon Slide? (feat. S5)",
+   "song": "Iz U Gon Slide?",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "Sky Hendrix",
+   "channelUrl": "https://www.youtube.com/channel/UCsslpCdHrXygrV1bHyW1g-g",
+   "kind": "audio",
+   "duration": 132,
+   "views": 285,
+   "likes": 4,
+   "date": "2025-11-24",
+   "source": "feature"
+  },
+  {
+   "id": "MpeHrzvfNX0",
+   "title": "Stoneda5th - Reincarnated [Official Video]",
+   "song": "Reincarnated",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 88,
+   "views": 18758,
+   "likes": 545,
+   "date": "2025-11-10",
+   "source": "channel"
+  },
+  {
+   "id": "h5XDl3O6FCA",
+   "title": "Stoneda1st - Type Of Timing (feat. Stoneda5th & Beniji)",
+   "song": "Type Of Timing",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th",
+    "Beniji"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
+   "kind": "audio",
+   "duration": 137,
+   "views": 214,
+   "likes": 7,
+   "date": "2025-11-06",
+   "source": "feature"
+  },
+  {
+   "id": "h8HD9SMUGNs",
+   "title": "Day3 - Mama Ima Criminal Ft. FlocDaMVP ( Official Music Video )",
+   "song": "Mama Ima Criminal",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "FlocDaMVP"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 139,
+   "views": 83443,
+   "likes": 1202,
+   "date": "2025-10-29",
+   "source": "channel"
+  },
+  {
+   "id": "vWnoXBwGDmI",
+   "title": "Day3 - Signed To The Streets",
+   "song": "Signed To The Streets",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 80,
+   "views": 712,
+   "likes": 9,
+   "date": "2025-10-28",
+   "source": "release"
+  },
+  {
+   "id": "y5pPGGcMrLw",
+   "title": "Day3 - Stretch Gang Ft. B4 (Official Music Video)",
+   "song": "Stretch Gang",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "B4"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 114,
+   "views": 110086,
+   "likes": 1252,
+   "date": "2025-10-16",
+   "source": "channel"
+  },
+  {
+   "id": "sdHp6Xtba28",
+   "title": "Stoneda5th - Spiritual War [Official Video]",
+   "song": "Spiritual War",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 116,
+   "views": 32412,
+   "likes": 860,
+   "date": "2025-10-11",
+   "source": "channel"
+  },
+  {
+   "id": "zwgFwL65JcE",
+   "title": "Day3 - Let Me Out (feat. UchieBoy)",
+   "song": "Let Me Out",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 108,
+   "views": 196,
+   "likes": 1,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "ig8P8T_I5P8",
+   "title": "Day3 - Free Night (feat. BamThkree & Nitemeez)",
+   "song": "Free Night",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "BamThkree",
+    "Nitemeez"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 134,
+   "views": 414,
+   "likes": 4,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "eA7lhGODFsU",
+   "title": "Day3 - GLE (feat. Lxl Bd & Moneymel)",
+   "song": "GLE",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl Bd",
+    "Moneymel"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 165,
+   "views": 1794,
+   "likes": 20,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "bKnW5uNSRg8",
+   "title": "Day3 - Stop Gassin",
+   "song": "Stop Gassin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 78,
+   "views": 252,
+   "likes": 3,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "_AYI6JGa-as",
+   "title": "Day3 - Fucc A Job (feat. UchieBoy, BlueStripChaserr & PLAYERRWAYS)",
+   "song": "Fucc A Job",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy",
+    "BlueStripChaserr",
+    "PLAYERRWAYS"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 210,
+   "views": 234,
+   "likes": 5,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "Z_4iU1oYAOg",
+   "title": "Day3 - Grab Da Safe",
+   "song": "Grab Da Safe",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 77,
+   "views": 260,
+   "likes": 1,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "VQ1GeJL1Z8s",
+   "title": "Day3 - 4YC (REMIX) (feat. Jetbkeezy)",
+   "song": "4YC (REMIX)",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Jetbkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 81,
+   "views": 554,
+   "likes": 14,
+   "date": "2025-10-10",
+   "source": "release"
+  },
+  {
+   "id": "JveoH2nPvrU",
+   "title": "Day3 - East 2 Da West Ft. Txny4 (Official Music Video)",
+   "song": "East 2 Da West",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Txny4"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 155,
+   "views": 154887,
+   "likes": 1977,
+   "date": "2025-10-09",
+   "source": "channel"
+  },
+  {
+   "id": "ll-pI8XDJa0",
+   "title": "Stoneda5th - Believe In Jesus [Official Video]",
+   "song": "Believe In Jesus",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 125,
+   "views": 64544,
+   "likes": 1679,
+   "date": "2025-09-19",
+   "source": "channel"
+  },
+  {
+   "id": "Tpy6tNKnW1U",
+   "title": "BabyFkaceSkhottA - Free Ocho",
+   "song": "Free Ocho",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 160,
+   "views": 4891,
+   "likes": 130,
+   "date": "2025-09-17",
+   "source": "channel"
+  },
+  {
+   "id": "dYkN26JfWyo",
+   "title": "KT Foreign & Stoneda5th - Fast Summer",
+   "song": "Fast Summer",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "KT FOREIGN",
+   "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
+   "kind": "audio",
+   "duration": 153,
+   "views": 19648,
+   "likes": 414,
+   "date": "2025-09-09",
+   "source": "feature"
+  },
+  {
+   "id": "dCFm5qyxyJs",
+   "title": "KT Foreign & Stoneda5th - Stand Over",
+   "song": "Stand Over",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "KT FOREIGN",
+   "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
+   "kind": "audio",
+   "duration": 148,
+   "views": 21046,
+   "likes": 429,
+   "date": "2025-09-09",
+   "source": "feature"
+  },
+  {
+   "id": "GRckmL4lUQ8",
+   "title": "KT Foreign & Stoneda5th - Pimpaticin",
+   "song": "Pimpaticin",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "KT FOREIGN",
+   "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
+   "kind": "audio",
+   "duration": 150,
+   "views": 17112,
+   "likes": 468,
+   "date": "2025-09-09",
+   "source": "feature"
+  },
+  {
+   "id": "Fgv6X_6YWrI",
+   "title": "KT Foreign & Stoneda5th - Fa Fa",
+   "song": "Fa Fa",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "KT FOREIGN",
+   "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
+   "kind": "audio",
+   "duration": 179,
+   "views": 27116,
+   "likes": 644,
+   "date": "2025-09-09",
+   "source": "feature"
+  },
+  {
+   "id": "9Fl1w-njCjU",
+   "title": "KT Foreign & Stoneda5th - G Memberz",
+   "song": "G Memberz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "KT FOREIGN",
+   "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
+   "kind": "audio",
+   "duration": 116,
+   "views": 23076,
+   "likes": 470,
+   "date": "2025-09-09",
+   "source": "feature"
+  },
+  {
+   "id": "aML1LSrVBUc",
+   "title": "Day3 - Up Da Score ( Official Music Video )",
+   "song": "Up Da Score",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 106,
+   "views": 36718,
+   "likes": 664,
+   "date": "2025-09-05",
+   "source": "channel"
+  },
+  {
+   "id": "yFxTVdIJFdU",
+   "title": "Stoneda5th - Mind Gone Ft. Baby Dubb [Official Audio]",
+   "song": "Mind Gone",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Baby Dubb"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 95,
+   "views": 1483,
+   "likes": 50,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "YnjTXWQCQmU",
+   "title": "Stoneda5th - Voice of Da' Mont [Official Audio]",
+   "song": "Voice of Da' Mont",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 117,
+   "views": 3149,
+   "likes": 105,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "N962ZYZ9z0Q",
+   "title": "Stoneda5th - News or Something [Official Audio]",
+   "song": "News or Something",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 133,
+   "views": 2912,
+   "likes": 84,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "LensS5KpjD4",
+   "title": "Stoneda5th - Pray 4k Me Ft. Trifling [Official Audio]",
+   "song": "Pray 4k Me",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Trifling"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 154,
+   "views": 3705,
+   "likes": 109,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "DNwoHNXAtP4",
+   "title": "Stoneda5th - Boogieworldk [Official Audio]",
+   "song": "Boogieworldk",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 95,
+   "views": 1117,
+   "likes": 26,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "BhVtzXO_zEY",
+   "title": "Stoneda5th - DBOYZ Ft. SieteGang Yabbie [Official Audio]",
+   "song": "DBOYZ",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "SieteGang Yabbie"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 175,
+   "views": 1533,
+   "likes": 69,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "6B74qm4rHEI",
+   "title": "Stoneda5th - Life After Death [Official Audio]",
+   "song": "Life After Death",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 100,
+   "views": 2098,
+   "likes": 77,
+   "date": "2025-08-21",
+   "source": "channel"
+  },
+  {
+   "id": "iuwgkjfwQ6I",
+   "title": "Stoneda5th - Dreams & Nightmares [Official Audio]",
+   "song": "Dreams & Nightmares",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 136,
+   "views": 2342,
+   "likes": 62,
+   "date": "2025-08-20",
+   "source": "channel"
+  },
+  {
+   "id": "P_9GjrvKRSo",
+   "title": "Day3 - Keep Blicc (Official Music Video)",
+   "song": "Keep Blicc",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 120,
+   "views": 104577,
+   "likes": 1085,
+   "date": "2025-08-08",
+   "source": "channel"
+  },
+  {
+   "id": "yCrYGLdjLiA",
+   "title": "Stoneda5th x SieteGang Yabbie - DBOYZ (Official Video) (ShotBy @IMGFilms )",
+   "song": "DBOYZ",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "SieteGang Yabbie (JANK BABY TV)",
+   "channelUrl": "https://www.youtube.com/channel/UCBq0oFHVzEzlbc04NdGsNVg",
+   "kind": "video",
+   "duration": 163,
+   "views": 73540,
+   "likes": 1783,
+   "date": "2025-08-07",
+   "source": "feature"
+  },
+  {
+   "id": "IhTPFKRUync",
+   "title": "Stoneda5th - Revenge (Acoustic Freestyle Performance) || Vibes Unplugged",
+   "song": "Revenge",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Thizzler On The Roof",
+   "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
+   "kind": "live",
+   "duration": 72,
+   "views": 3156,
+   "likes": 80,
+   "date": "2025-07-28",
+   "source": "feature"
+  },
+  {
+   "id": "hGoCia75-i0",
+   "title": "Day3 - GrandPedro Gang Ft. B4PTV (Official Music Video) || Shot By @upgoodent",
+   "song": "GrandPedro Gang",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "B4PTV"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 118,
+   "views": 38596,
+   "likes": 594,
+   "date": "2025-07-18",
+   "source": "channel"
+  },
+  {
+   "id": "gCMZ_3_Qwto",
+   "title": "stoneda5th - BoogieWorldK [Official Video]",
+   "song": "BoogieWorldK",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 79,
+   "views": 41574,
+   "likes": 923,
+   "date": "2025-07-07",
+   "source": "channel"
+  },
+  {
+   "id": "tI278JJugwM",
+   "title": "RTBWEST - RPs (feat. stoneda5th & R3 Da Chilliman)",
+   "song": "RPs",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th",
+    "R3 Da Chilliman"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 129,
+   "views": 1602,
+   "likes": 34,
+   "date": "2025-07-04",
+   "source": "feature"
+  },
+  {
+   "id": "U79mvWR9zq0",
+   "title": "RTBWEST - MURDA GANG (feat. stoneda5th & R3 Da Chilliman)",
+   "song": "MURDA GANG",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th",
+    "R3 Da Chilliman"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 109,
+   "views": 4612,
+   "likes": 76,
+   "date": "2025-07-04",
+   "source": "feature"
+  },
+  {
+   "id": "MG79gfRFqm0",
+   "title": "RTBWEST - PLANET OF THE APES (feat. stoneda5th & R3 Da Chilliman)",
+   "song": "PLANET OF THE APES",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th",
+    "R3 Da Chilliman"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 154,
+   "views": 2104,
+   "likes": 51,
+   "date": "2025-07-04",
+   "source": "feature"
+  },
+  {
+   "id": "0XQ4fqawyXg",
+   "title": "stoneda5th - Dreams & Nightmares [Official Video]",
+   "song": "Dreams & Nightmares",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 138,
+   "views": 27749,
+   "likes": 594,
+   "date": "2025-07-04",
+   "source": "channel"
+  },
+  {
+   "id": "H_6G6IYHgoU",
+   "title": "RTBWEST - Made Man (feat. stoneda5th & Coot Corleone)",
+   "song": "Made Man",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "stoneda5th",
+    "Coot Corleone"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 170,
+   "views": 1608,
+   "likes": 40,
+   "date": "2025-06-27",
+   "source": "feature"
+  },
+  {
+   "id": "NEuAEFyo_Yg",
+   "title": "Day3 - sDL FreeStyle (Feat. YungkChill) || Dir. @IMNOTEVOL",
+   "song": "sDL FreeStyle",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "YungkChill"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 86,
+   "views": 72861,
+   "likes": 825,
+   "date": "2025-06-10",
+   "source": "channel"
+  },
+  {
+   "id": "q-7SYteBiFA",
+   "title": "Jetbkeezy - Glocc party (feat. Day3)",
+   "song": "Glocc party",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 128,
+   "views": 11085,
+   "likes": 177,
+   "date": "2025-06-08",
+   "source": "feature"
+  },
+  {
+   "id": "xcC_jgFGGS8",
+   "title": "Lxl BD - Red Guys (feat. Day3 & Thkump)",
+   "song": "Red Guys",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "Thkump"
+   ],
+   "channel": "Lxl BD",
+   "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
+   "kind": "audio",
+   "duration": 119,
+   "views": 8640,
+   "likes": 121,
+   "date": "2025-05-25",
+   "source": "feature"
+  },
+  {
+   "id": "mAmmEtcVEII",
+   "title": "Day3 - Running Man ( Ft. AOF NIINO ) Official Music Video",
+   "song": "Running Man",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "AOF NIINO"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 141,
+   "views": 155253,
+   "likes": 1796,
+   "date": "2025-05-12",
+   "source": "channel"
+  },
+  {
+   "id": "u6CuzYSBcGw",
+   "title": "PlayerrWays - Diamonds On San Judas (Official Music Video) (feat. GmoneyDt, Jetbkeezy & Day3)",
+   "song": "Diamonds On San Judas",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "GmoneyDt",
+    "Jetbkeezy",
+    "Day3"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 148,
+   "views": 107005,
+   "likes": 1597,
+   "date": "2025-05-10",
+   "source": "feature"
+  },
+  {
+   "id": "PB8e3K4ac5w",
+   "title": "EBK LulMaxx - Lemme Try Dat (feat. StoneDa5th)",
+   "song": "Lemme Try Dat",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "StoneDa5th"
+   ],
+   "channel": "EBK LulMaxx",
+   "channelUrl": "https://www.youtube.com/channel/UCTxVJp09AT5r3RddPFeFP1A",
+   "kind": "audio",
+   "duration": 179,
+   "views": 383,
+   "likes": 14,
+   "date": "2025-05-07",
+   "source": "feature"
+  },
+  {
+   "id": "t0qnYZyhETA",
+   "title": "PlayerrWays - 98662 (Ft. GmoneyDT, Day3, & JetBkeezy )",
+   "song": "98662",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "GmoneyDT",
+    "Day3",
+    "JetBkeezy"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 239,
+   "views": 339220,
+   "likes": 4358,
+   "date": "2025-04-28",
+   "source": "feature"
+  },
+  {
+   "id": "W4I3byh_Vfw",
+   "title": "Day3 x JetBkeezy - Wrong Call ( Official Music Video )",
+   "song": "Wrong Call",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 111,
+   "views": 61754,
+   "likes": 926,
+   "date": "2025-04-17",
+   "source": "channel"
+  },
+  {
+   "id": "gJUnw_qapyI",
+   "title": "Day3 - Hopped Out (Official Music Video)",
+   "song": "Hopped Out",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 95,
+   "views": 301305,
+   "likes": 2419,
+   "date": "2025-04-14",
+   "source": "channel"
+  },
+  {
+   "id": "q8xpauBfCd4",
+   "title": "Jetbkeezy - Top hats (feat. PTV3 & Day3)",
+   "song": "Top hats",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PTV3",
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
+   "kind": "audio",
+   "duration": 152,
+   "views": 25879,
+   "likes": 365,
+   "date": "2025-04-11",
+   "source": "feature"
+  },
+  {
+   "id": "gpXRItqAGJY",
+   "title": "Stoneda5th - Old Man [Official Video] (Dir.@shotbywyatt )",
+   "song": "Old Man",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 129,
+   "views": 75741,
+   "likes": 1142,
+   "date": "2025-03-29",
+   "source": "channel"
+  },
+  {
+   "id": "iW2pgt1JGg4",
+   "title": "JetBkeezy - “How We Do Remix” ft. Day3 (Official Music Video)",
+   "song": "How We Do Remix",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 167,
+   "views": 157352,
+   "likes": 1366,
+   "date": "2025-03-28",
+   "source": "feature"
+  },
+  {
+   "id": "HkRRrE_y834",
+   "title": "Day3 - VICTIM Pt.2 || Dir. @DTboy201",
+   "song": "VICTIM Pt.2",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 100,
+   "views": 28310,
+   "likes": 598,
+   "date": "2025-03-25",
+   "source": "channel"
+  },
+  {
+   "id": "ps1TQLzjVBs",
+   "title": "Stoneda5th - Dying to Live (Live with akaBeto)",
+   "song": "Dying to Live",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "akaBeto",
+   "channelUrl": "https://www.youtube.com/channel/UCuoAu1ww_6T9w314zzanx7A",
+   "kind": "live",
+   "duration": 97,
+   "views": 3725,
+   "likes": 149,
+   "date": "2025-03-22",
+   "source": "feature"
+  },
+  {
+   "id": "NvRLAiBZscQ",
+   "title": "Stoneda5th - The Art Of War Ft. Meridian TB [Official Video]",
+   "song": "The Art Of War",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Meridian TB"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 122,
+   "views": 37168,
+   "likes": 641,
+   "date": "2025-03-21",
+   "source": "channel"
+  },
+  {
+   "id": "9bLuPw17xr0",
+   "title": "Stoneda5th \"Famous Shooter\" (Live Performance) Open Mic",
+   "song": "Famous Shooter",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "live",
+   "duration": 84,
+   "views": 10826,
+   "likes": 261,
+   "date": "2025-03-21",
+   "source": "channel"
+  },
+  {
+   "id": "qKGkd7t40tI",
+   "title": "Stoneda5th \"Think I'm Trippin\" (Live Performance) Open Mic",
+   "song": "Think I'm Trippin",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "live",
+   "duration": 122,
+   "views": 9631,
+   "likes": 255,
+   "date": "2025-03-20",
+   "source": "channel"
+  },
+  {
+   "id": "bLsIDoLbg-0",
+   "title": "Stoneda5th \"Backwood Full of Noey\" (Live Performance) Open Mic",
+   "song": "Backwood Full of Noey",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "live",
+   "duration": 85,
+   "views": 9513,
+   "likes": 209,
+   "date": "2025-03-20",
+   "source": "channel"
+  },
+  {
+   "id": "PXuCLy6fouk",
+   "title": "StoneDa5th - Shit Got Weird (Suaz Sessions)",
+   "song": "Shit Got Weird",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "akaSuaz",
+   "channelUrl": "https://www.youtube.com/channel/UCuJwaFzRD0IsLqsBrGJs4ag",
+   "kind": "live",
+   "duration": 117,
+   "views": 507,
+   "likes": 24,
+   "date": "2025-03-17",
+   "source": "feature"
+  },
+  {
+   "id": "pCLyIr5rIUM",
+   "title": "Stoneda5th \"Old Man\" (Live Performance) Open Mic",
+   "song": "Old Man",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "live",
+   "duration": 133,
+   "views": 14432,
+   "likes": 415,
+   "date": "2025-03-15",
+   "source": "channel"
+  },
+  {
+   "id": "UzxVBmFUbc4",
+   "title": "Stoneda5th \"Creepers\" (Live Performance) Open Mic",
+   "song": "Creepers",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "live",
+   "duration": 65,
+   "views": 13249,
+   "likes": 406,
+   "date": "2025-03-15",
+   "source": "channel"
+  },
+  {
+   "id": "n64sQM7f4Fk",
+   "title": "Ruffwayyjaay - Broad Day (feat. Stoneda5th & FMG Lil Flashy)",
+   "song": "Broad Day",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th",
+    "FMG Lil Flashy"
+   ],
+   "channel": "Ruffwayyjaay",
+   "channelUrl": "https://www.youtube.com/channel/UC0ZJadt8CWXl5p2R6N0f2tA",
+   "kind": "audio",
+   "duration": 112,
+   "views": 606,
+   "likes": 13,
+   "date": "2025-03-14",
+   "source": "feature"
+  },
+  {
+   "id": "0Wkrir7TAEo",
+   "title": "Day3 - EBK (Shot by: @DTboy201)",
+   "song": "EBK",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Raps & Hustles West",
+   "channelUrl": "https://www.youtube.com/channel/UCao9VpX76fttX3hNEQPpa5Q",
+   "kind": "video",
+   "duration": 84,
+   "views": 20776,
+   "likes": 409,
+   "date": "2025-03-02",
+   "source": "feature"
+  },
+  {
+   "id": "1MCg36qA5Zc",
+   "title": "Day3 - Fucc Of It (Prod. GroovesByMarsh)",
+   "song": "Fucc Of It",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "GroovesByMarsh",
+   "channelUrl": "https://www.youtube.com/channel/UCNzK2bnYr2POGwwSEtx8S6g",
+   "kind": "audio",
+   "duration": 84,
+   "views": 75,
+   "likes": 2,
+   "date": "2025-03-01",
+   "source": "feature"
+  },
+  {
+   "id": "UbXF2-faIgY",
+   "title": "Stoneda5th - H8 Broke Nicgaz Ft Kai Bandz [Official Audio]",
+   "song": "H8 Broke Nicgaz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Kai Bandz"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 152,
+   "views": 14123,
+   "likes": 304,
+   "date": "2025-02-21",
+   "source": "channel"
+  },
+  {
+   "id": "vS92MxcEmxg",
+   "title": "Stoneda5th - The Exorcist [Official Audio]",
+   "song": "The Exorcist",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 145,
+   "views": 1378,
+   "likes": 42,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "ssQ80uV1Pxg",
+   "title": "Stoneda5th - John Wall [Official Audio]",
+   "song": "John Wall",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 168,
+   "views": 2735,
+   "likes": 63,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "rxpWPOJXOMM",
+   "title": "Stoneda5th - Cuban Link [Official Audio]",
+   "song": "Cuban Link",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 79,
+   "views": 1538,
+   "likes": 61,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "prbeM1b0sz8",
+   "title": "Stoneda5th - Almost Popped Brody Ft. TwinNumberTwoo, FMG Lil Flashy [Official Audio]",
+   "song": "Almost Popped Brody",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "TwinNumberTwoo",
+    "FMG Lil Flashy"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 151,
+   "views": 2384,
+   "likes": 51,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "ppQUGlAMtlk",
+   "title": "Stoneda5th - Old Man [Official Audio]",
+   "song": "Old Man",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 133,
+   "views": 2194,
+   "likes": 57,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "nSv0hitJp1k",
+   "title": "Stoneda5th - Backwood Full of Noey Ft. EBK Lik [Official Audio]",
+   "song": "Backwood Full of Noey",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "EBK Lik"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 157,
+   "views": 4982,
+   "likes": 108,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "mhCp1EuRIbg",
+   "title": "Stoneda5th - 6 Summers [Official Audio]",
+   "song": "6 Summers",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 135,
+   "views": 5369,
+   "likes": 135,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "jR2C1aCyVXY",
+   "title": "Stoneda5th - 2019 Murda Musik [Official Audio]",
+   "song": "2019 Murda Musik",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 143,
+   "views": 2605,
+   "likes": 64,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "gxAslz9ix3M",
+   "title": "Stoneda5th - 2025 [Official Audio]",
+   "song": "2025",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 139,
+   "views": 1575,
+   "likes": 51,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "flv7O1oZ-Wk",
+   "title": "Stoneda5th - Through Da Cottonwoods [Official Audio]",
+   "song": "Through Da Cottonwoods",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 126,
+   "views": 3838,
+   "likes": 65,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "eVeQpz_gyX4",
+   "title": "stoneda5th - Palm Angels [Official Audio]",
+   "song": "Palm Angels",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 152,
+   "views": 2712,
+   "likes": 59,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "daiAlN6tNUE",
+   "title": "Stoneda5th - Belt2Ass Ft. Meridian TB [Official Audio]",
+   "song": "Belt2Ass",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Meridian TB"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 123,
+   "views": 3936,
+   "likes": 46,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "cSMIDO5ZEd8",
+   "title": "Stoneda5th - Da 5th Shooter Ft. BenjiBape [Official Audio]",
+   "song": "Da 5th Shooter",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "BenjiBape"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 103,
+   "views": 1380,
+   "likes": 48,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "VV08ZMjTIvQ",
+   "title": "Stoneda5th - The Art of War Ft. Meridian TB [Official Audio]",
+   "song": "The Art of War",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Meridian TB"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 126,
+   "views": 4868,
+   "likes": 108,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "OapsfQU2P3k",
+   "title": "Stoneda5th - Lost My Smith [Official Audio]",
+   "song": "Lost My Smith",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 223,
+   "views": 2074,
+   "likes": 36,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "No324mSxClY",
+   "title": "Stoneda5th - Trophy Szn [Official Audio]",
+   "song": "Trophy Szn",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 171,
+   "views": 2204,
+   "likes": 69,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "MY1hF94sMhU",
+   "title": "Stoneda5th - Out On Bail ft BabyDub [Official Remix]",
+   "song": "Out On Bail (Remix)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "BabyDub"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 99,
+   "views": 1271,
+   "likes": 29,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "MVuDI1SyTV4",
+   "title": "Stoneda5th - Randy Orton Ft. FMG Kouraus, FMG TJay [Official Audio]",
+   "song": "Randy Orton",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "FMG Kouraus",
+    "FMG TJay"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 122,
+   "views": 2147,
+   "likes": 53,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "JXl6JZSvEf0",
+   "title": "Stoneda5th - Dead Man Walking [Official Audio]",
+   "song": "Dead Man Walking",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 144,
+   "views": 4542,
+   "likes": 103,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "JE16zX6_dgU",
+   "title": "Stoneda5th - Nervous [Official Audio]",
+   "song": "Nervous",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 121,
+   "views": 7410,
+   "likes": 177,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "El2aSqKxsh8",
+   "title": "Stoneda5th - Think I'm Trippin Ft EBK Leebo [Official Audio]",
+   "song": "Think I'm Trippin",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "EBK Leebo"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 125,
+   "views": 6217,
+   "likes": 158,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "DISUyuasVsY",
+   "title": "Stoneda5th - Shit Got Weird [Official Audio]",
+   "song": "Shit Got Weird",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 118,
+   "views": 4429,
+   "likes": 122,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "C5HtIL6OHJE",
+   "title": "Stoneda5th - Out On Bail Ft Lil Bean [Official Audio]",
+   "song": "Out On Bail",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Bean"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 108,
+   "views": 1833,
+   "likes": 64,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "8mlfFgSu8dQ",
+   "title": "Stoneda5th - Shootout Inna Parkin Lot [Official Audio]",
+   "song": "Shootout Inna Parkin Lot",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 98,
+   "views": 3065,
+   "likes": 104,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "7qyhnLVTujo",
+   "title": "Stoneda5th - Gangster Fever [Official Audio]",
+   "song": "Gangster Fever",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 123,
+   "views": 6998,
+   "likes": 143,
+   "date": "2025-02-17",
+   "source": "channel"
+  },
+  {
+   "id": "ZpEBv-rLkZQ",
+   "title": "Stoneda5th - Reincarnated [Official Audio]",
+   "song": "Reincarnated",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 88,
+   "views": 2794,
+   "likes": 112,
+   "date": "2025-02-16",
+   "source": "channel"
+  },
+  {
+   "id": "jWiujkshDhI",
+   "title": "Day3 - Throw It (feat. Moneymel & Jetbkeezy)",
+   "song": "Throw It",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Moneymel",
+    "Jetbkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 115,
+   "views": 267,
+   "likes": 5,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "iuyHC5cil98",
+   "title": "Day3 - Blacc Benz (feat. Shotta4oe)",
+   "song": "Blacc Benz",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Shotta4oe"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 136,
+   "views": 906,
+   "likes": 11,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "V49u4o1B2wg",
+   "title": "Day3 - Out The Cut (feat. Lxl Bd)",
+   "song": "Out The Cut",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl Bd"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 83,
+   "views": 597,
+   "likes": 3,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "JLdkuRp8tLk",
+   "title": "Day3 - Free Da Homies",
+   "song": "Free Da Homies",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 120,
+   "views": 903,
+   "likes": 7,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "9UwXXvp25Ug",
+   "title": "Day3 - 4YC",
+   "song": "4YC",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 81,
+   "views": 2816,
+   "likes": 22,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "90BHWSfyKJU",
+   "title": "Day3 - To The Party (feat. FatJahk TGL)",
+   "song": "To The Party",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "FatJahk TGL"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 86,
+   "views": 268,
+   "likes": 5,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "4QRJzArUne8",
+   "title": "Day3 - GrandPedro Gang (REMIX) (feat. B4)",
+   "song": "GrandPedro Gang (REMIX)",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "B4"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 86,
+   "views": 115,
+   "likes": 0,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "2DaRFUvFPKE",
+   "title": "Day3 - No Ski (feat. BamThkree & Lxl Bd)",
+   "song": "No Ski",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "BamThkree",
+    "Lxl Bd"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 137,
+   "views": 344,
+   "likes": 6,
+   "date": "2025-02-14",
+   "source": "release"
+  },
+  {
+   "id": "uA7Jwj3AEXA",
+   "title": "Jdawgk - No Remorse (feat. Stoneda5th)",
+   "song": "No Remorse",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Jdawgk",
+   "channelUrl": "https://www.youtube.com/channel/UCGAubYWHgUlBvX1dFPFYMAw",
+   "kind": "audio",
+   "duration": 99,
+   "views": 2353,
+   "likes": 41,
+   "date": "2025-02-12",
+   "source": "feature"
+  },
+  {
+   "id": "FfDpTa98zrY",
+   "title": "Day3 - \"Never Giving Passes\" Ft Lxl BD & JetBkeezy (Official Music Video)",
+   "song": "Never Giving Passes",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl BD",
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 128,
+   "views": 676165,
+   "likes": 4284,
+   "date": "2025-02-12",
+   "source": "channel"
+  },
+  {
+   "id": "y8QXvq1I9PE",
+   "title": "Stoneda5th - Do Or Die Ft. JayR30lling [Official Audio]",
+   "song": "Do Or Die",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "JayR30lling"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 282,
+   "views": 1962,
+   "likes": 68,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "tnz2aZfgcvA",
+   "title": "Stoneda5th - Gzz Ft. Lil Flashy, Baby Dub [Official Audio]",
+   "song": "Gzz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Flashy",
+    "Baby Dub"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 161,
+   "views": 2176,
+   "likes": 50,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "kUW6VD9CUhM",
+   "title": "Stoneda5th - FFreeJDawgk [Official Audio]",
+   "song": "FFreeJDawgk",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 105,
+   "views": 1268,
+   "likes": 52,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "eX74fQYOmWU",
+   "title": "Stoneda5th - Call Me Crazy Ft. Lil Flashy, Baby Dub, JDawgk228 [Official Audio]",
+   "song": "Call Me Crazy",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Flashy",
+    "Baby Dub",
+    "JDawgk228"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 193,
+   "views": 1330,
+   "likes": 35,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "UWvsqJiFgeI",
+   "title": "Stoneda5th - UPTK DA SCKORE Ft. Lil Flashy, Baby Dub [Official Audio]",
+   "song": "UPTK DA SCKORE",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Flashy",
+    "Baby Dub"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 182,
+   "views": 3471,
+   "likes": 89,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "Tcws6effwOI",
+   "title": "Stoneda5th - Dawn of the Dead [Official Audio]",
+   "song": "Dawn of the Dead",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 194,
+   "views": 5747,
+   "likes": 74,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "RKvvsq78lvo",
+   "title": "Stoneda5th - 5k in the Morning [Official Audio]",
+   "song": "5k in the Morning",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 202,
+   "views": 3285,
+   "likes": 91,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "Om744el-C2A",
+   "title": "Stoneda5th - Ritchy Rich Ft. Lil Flashy, Baby Dub [Official Audio]",
+   "song": "Ritchy Rich",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Flashy",
+    "Baby Dub"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 161,
+   "views": 1312,
+   "likes": 40,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "OgVPdDt5JHU",
+   "title": "Stoneda5th - Dorner St [Official Audio]",
+   "song": "Dorner St",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 206,
+   "views": 1272,
+   "likes": 44,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "KTjbCGPWMWw",
+   "title": "Stoneda5th - Reaper Ft. Lil Flashy, Baby Dub, JDawgk228 [Official Audio]",
+   "song": "Reaper",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lil Flashy",
+    "Baby Dub",
+    "JDawgk228"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 150,
+   "views": 1290,
+   "likes": 41,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "BmmBAiD6raE",
+   "title": "Stoneda5th - Who You Rocking With Ft. JDawgk228 [Official Audio]",
+   "song": "Who You Rocking With",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "JDawgk228"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 213,
+   "views": 2230,
+   "likes": 59,
+   "date": "2025-02-10",
+   "source": "channel"
+  },
+  {
+   "id": "OSNsCISvsn0",
+   "title": "Lxl BD - \"Crash Out\" Ft. Day3 & JetBkeezy",
+   "song": "Crash Out",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "JetBkeezy"
+   ],
+   "channel": "AyeVizionz",
+   "channelUrl": "https://www.youtube.com/channel/UCtcVa6w923FKikvJ_Nz43Vg",
+   "kind": "video",
+   "duration": 100,
+   "views": 5076,
+   "likes": 178,
+   "date": "2025-02-05",
+   "source": "feature"
+  },
+  {
+   "id": "LxWsa1cWv-k",
+   "title": "Day3 - Aint Out Ft. JetBkeezy & Shotta4oe ( Official Music Video )",
+   "song": "Aint Out",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy",
+    "Shotta4oe"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 136,
+   "views": 238939,
+   "likes": 2048,
+   "date": "2025-02-01",
+   "source": "channel"
+  },
+  {
+   "id": "jIixlwa6ql4",
+   "title": "Day3 - Main Topics ( Official Music Video )",
+   "song": "Main Topics",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 79,
+   "views": 45885,
+   "likes": 772,
+   "date": "2025-01-18",
+   "source": "channel"
+  },
+  {
+   "id": "-vV_8BGy_UM",
+   "title": "Ebk Leebo - STEP (feat. S5)",
+   "song": "STEP",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "Ebk Leebo",
+   "channelUrl": "https://www.youtube.com/channel/UCGM9mYj1x8j1zHLzP8mfMpQ",
+   "kind": "audio",
+   "duration": 120,
+   "views": 47245,
+   "likes": 1044,
+   "date": "2025-01-17",
+   "source": "feature"
+  },
+  {
+   "id": "XetARdiTjYc",
+   "title": "Stoneda5th & Jackboy K3 - Okey",
+   "song": "Okey",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "garyfranklinbasemontagegod",
+   "channelUrl": "https://www.youtube.com/channel/UC40DygND5on6avKCmj8n8Ew",
+   "kind": "audio",
+   "duration": 169,
+   "views": 297,
+   "likes": 6,
+   "date": "2025-01-15",
+   "source": "feature"
+  },
+  {
+   "id": "Z3YYz2Fb_es",
+   "title": "Day3 - Royalty Market ( Official Music Video )",
+   "song": "Royalty Market",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 89,
+   "views": 73239,
+   "likes": 1188,
+   "date": "2025-01-10",
+   "source": "channel"
+  },
+  {
+   "id": "IcdllmhCQgs",
+   "title": "stoneda5th - Dawn of the Dead [Official Video]",
+   "song": "Dawn of the Dead",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 165,
+   "views": 19898,
+   "likes": 396,
+   "date": "2025-01-05",
+   "source": "channel"
+  },
+  {
+   "id": "KSYcRuqAUZw",
+   "title": "Day3 - VICTIM || Dir. @IMNOTEVOL",
+   "song": "VICTIM",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 88,
+   "views": 181051,
+   "likes": 2990,
+   "date": "2025-01-04",
+   "source": "channel"
+  },
+  {
+   "id": "E4daU8eXEaU",
+   "title": "Day3 - Knocc Em Down Remix Ft. FatJahk TGL ( Official Music Video )",
+   "song": "Knocc Em Down Remix",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "FatJahk TGL"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 158,
+   "views": 39515,
+   "likes": 650,
+   "date": "2024-12-29",
+   "source": "channel"
+  },
+  {
+   "id": "Mr3o8rffdnU",
+   "title": "Stoneda5th - 2:28 AM [Official Video]",
+   "song": "2:28 AM",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 148,
+   "views": 40567,
+   "likes": 935,
+   "date": "2024-12-27",
+   "source": "channel"
+  },
+  {
+   "id": "0PmRTgjP1v8",
+   "title": "EZ Flockin - NERVOUS (feat. Stoneda5th)",
+   "song": "NERVOUS",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "EZ Flockin",
+   "channelUrl": "https://www.youtube.com/channel/UCr1KTHCn1mX29SB11b9N07w",
+   "kind": "audio",
+   "duration": 149,
+   "views": 728,
+   "likes": 9,
+   "date": "2024-12-27",
+   "source": "feature"
+  },
+  {
+   "id": "F912GeUAqZ0",
+   "title": "Stoneda5th - Dorner Street [Official Video]",
+   "song": "Dorner Street",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 157,
+   "views": 106107,
+   "likes": 1796,
+   "date": "2024-12-26",
+   "source": "channel"
+  },
+  {
+   "id": "PlYLjeZx-b8",
+   "title": "Stoneda5th - Ritchy Rich [Official Video]",
+   "song": "Ritchy Rich",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 161,
+   "views": 61938,
+   "likes": 1178,
+   "date": "2024-12-24",
+   "source": "channel"
+  },
+  {
+   "id": "a4A_U-M1uPo",
+   "title": "Day3 - Top Shotta Ft. JetBkeezy ( Official Music Video )",
+   "song": "Top Shotta",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 132,
+   "views": 212908,
+   "likes": 2027,
+   "date": "2024-12-22",
+   "source": "channel"
+  },
+  {
+   "id": "pOBB22Eo7sw",
+   "title": "Day3 - \" Blacc Out \" Ft. Lxl BD x JetBkeezy (Official Music Video)",
+   "song": "Blacc Out",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Lxl BD",
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 155,
+   "views": 63777,
+   "likes": 797,
+   "date": "2024-11-29",
+   "source": "channel"
+  },
+  {
+   "id": "UYj4KBvM--8",
+   "title": "Stoneda5th - Call Me Crazy [Official Video]",
+   "song": "Call Me Crazy",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 220,
+   "views": 92597,
+   "likes": 1628,
+   "date": "2024-11-24",
+   "source": "channel"
+  },
+  {
+   "id": "lbXRDG_pQes",
+   "title": "Day3 - Duece To The SiX Ft. MoneyMel || Dir. @IMNOTEVOL",
+   "song": "Duece To The SiX",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "MoneyMel"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 125,
+   "views": 119089,
+   "likes": 1287,
+   "date": "2024-11-22",
+   "source": "channel"
+  },
+  {
+   "id": "kIxzjEQvPk0",
+   "title": "JetBkeezy - \"Cranc Dat Remix\" Ft. Day3",
+   "song": "Cranc Dat Remix",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 117,
+   "views": 81959,
+   "likes": 866,
+   "date": "2024-11-12",
+   "source": "feature"
+  },
+  {
+   "id": "DPGErFhVhJg",
+   "title": "Stoneda5th - The Exorcist[Official Video]",
+   "song": "The Exorcist",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 145,
+   "views": 124158,
+   "likes": 2147,
+   "date": "2024-11-12",
+   "source": "channel"
+  },
+  {
+   "id": "7Bj1Hqx67oE",
+   "title": "Day3 - HeadTaps (feat. Jetbkeezy)",
+   "song": "HeadTaps",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Jetbkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 160,
+   "views": 1699,
+   "likes": 21,
+   "date": "2024-10-30",
+   "source": "release"
+  },
+  {
+   "id": "HMEWfbqS1bI",
+   "title": "Day3 - Tell You The Truth || Dir. @IMNOTEVOL",
+   "song": "Tell You The Truth",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 122,
+   "views": 25574,
+   "likes": 528,
+   "date": "2024-10-26",
+   "source": "channel"
+  },
+  {
+   "id": "DAVLeW11DEk",
+   "title": "cokeboi - We Gonna Spray Em (feat. Stoneda5th)",
+   "song": "We Gonna Spray Em",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "cokeboi",
+   "channelUrl": "https://www.youtube.com/channel/UCzu8EJ61upgBHcIipmIOEqQ",
+   "kind": "audio",
+   "duration": 140,
+   "views": 1528,
+   "likes": 35,
+   "date": "2024-10-26",
+   "source": "feature"
+  },
+  {
+   "id": "wXqbMNc7FAo",
+   "title": "StoneDa5th (S5) - Trophy SZN || Bar Wars LA Takeover",
+   "song": "Trophy SZN",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Thizzler On The Roof",
+   "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
+   "kind": "live",
+   "duration": 79,
+   "views": 7019,
+   "likes": 190,
+   "date": "2024-10-25",
+   "source": "feature"
+  },
+  {
+   "id": "zd-9BYW1L9w",
+   "title": "Stoneda1st - Willing to Score (feat. Stoneda5th)",
+   "song": "Willing to Score",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
+   "kind": "audio",
+   "duration": 81,
+   "views": 219,
+   "likes": 7,
+   "date": "2024-10-14",
+   "source": "feature"
+  },
+  {
+   "id": "XdzNjuj_3S8",
+   "title": "Stoneda1st - I got Em (feat. Stoneda5th)",
+   "song": "I got Em",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
+   "kind": "audio",
+   "duration": 169,
+   "views": 278,
+   "likes": 13,
+   "date": "2024-10-14",
+   "source": "feature"
+  },
+  {
+   "id": "RhFJ92GmRLg",
+   "title": "Stoneda1st - She Throwing It (feat. Stoneda5th)",
+   "song": "She Throwing It",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
+   "kind": "audio",
+   "duration": 54,
+   "views": 117,
+   "likes": 4,
+   "date": "2024-10-14",
+   "source": "feature"
+  },
+  {
+   "id": "LCZLtlzl1OA",
+   "title": "Stoneda1st - Got em Scared (feat. Stoneda5th)",
+   "song": "Got em Scared",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
+   "kind": "audio",
+   "duration": 53,
+   "views": 113,
+   "likes": 7,
+   "date": "2024-10-14",
+   "source": "feature"
+  },
+  {
+   "id": "XzVfRS7vgZI",
+   "title": "Stoneda1st - Troopz (Remix) feat. Stoneda5th [Official Music Video]",
+   "song": "Troopz (Remix)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "Stoneda1st",
+   "channelUrl": "https://www.youtube.com/channel/UCC7XMl1iqXLbX5K2dwaeavA",
+   "kind": "video",
+   "duration": 124,
+   "views": 5502,
+   "likes": 142,
+   "date": "2024-10-08",
+   "source": "feature"
+  },
+  {
+   "id": "ygalvcCfTWo",
+   "title": "stoneda5th - Unbothered [Official Audio]",
+   "song": "Unbothered",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 115,
+   "views": 3032,
+   "likes": 77,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "wuOXKu-UrFU",
+   "title": "stoneda5th - 2:28 AM [Official Audio]",
+   "song": "2:28 AM",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 183,
+   "views": 7484,
+   "likes": 180,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "tO-8Xu3AUnc",
+   "title": "stoneda5th - Money Root of All Evil Ft. OTM [Official Audio]",
+   "song": "Money Root of All Evil",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "OTM"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 113,
+   "views": 3398,
+   "likes": 118,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "czjlEO0z-oo",
+   "title": "stoneda5th - Investigation [Official Audio]",
+   "song": "Investigation",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 120,
+   "views": 7652,
+   "likes": 177,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "Zr8eBSQUkdo",
+   "title": "stoneda5th - Troopz [Official Audio]",
+   "song": "Troopz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 157,
+   "views": 8005,
+   "likes": 166,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "WJwFg_cs-ck",
+   "title": "stoneda5th - better move cordial [Official Audio]",
+   "song": "better move cordial",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 147,
+   "views": 9115,
+   "likes": 230,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "TAToHtqkAx4",
+   "title": "stoneda5th - Backdoor [Official Audio]",
+   "song": "Backdoor",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 177,
+   "views": 32033,
+   "likes": 596,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "PqUXVWkRiaQ",
+   "title": "stoneda5th - GM6 Ft. GMoneyDT [Official Audio]",
+   "song": "GM6",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "GMoneyDT"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 167,
+   "views": 18060,
+   "likes": 317,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "OubU6nFgLpk",
+   "title": "stoneda5th - War Ft. Remble [Official Audio]",
+   "song": "War",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Remble"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 183,
+   "views": 17453,
+   "likes": 311,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "MfKDJqduybA",
+   "title": "stoneda5th - If It Goes West [Official Audio]",
+   "song": "If It Goes West",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 147,
+   "views": 4369,
+   "likes": 78,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "IzcRhx7Xgm8",
+   "title": "stoneda5th - Nightmare On Allies [Official Audio]",
+   "song": "Nightmare On Allies",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 130,
+   "views": 9816,
+   "likes": 289,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "IFuqxkk9D2Q",
+   "title": "stoneda5th - Just Wanna Ball Ft. P4K [Official Audio]",
+   "song": "Just Wanna Ball",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "P4K"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 110,
+   "views": 3738,
+   "likes": 141,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "8yx9ogNtq1k",
+   "title": "stoneda5th - Dying A Legend [Official Audio]",
+   "song": "Dying A Legend",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 124,
+   "views": 8272,
+   "likes": 191,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "5Hwu3t3r5aM",
+   "title": "stoneda5th - 2022 Flow Ft. Lambo4oe [Official Audio]",
+   "song": "2022 Flow",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Lambo4oe"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 144,
+   "views": 8524,
+   "likes": 159,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "4iZikZvkBLU",
+   "title": "stoneda5th - Rambo [Official Audio]",
+   "song": "Rambo",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 110,
+   "views": 5917,
+   "likes": 167,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "2fobkOuYaBo",
+   "title": "stoneda5th - Another Day Ft. RJmrLA [Official Audio]",
+   "song": "Another Day",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "RJmrLA"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 119,
+   "views": 3463,
+   "likes": 84,
+   "date": "2024-09-24",
+   "source": "channel"
+  },
+  {
+   "id": "I_h2DcXj-aM",
+   "title": "Stoneda5th - Unbothered (Official Music Video) Dir. @shotbywyatt",
+   "song": "Unbothered",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "ShotByWyatt",
+   "channelUrl": "https://www.youtube.com/channel/UCPd0qe1UyY2uQPgH9KVp4vw",
+   "kind": "video",
+   "duration": 108,
+   "views": 15847,
+   "likes": 433,
+   "date": "2024-09-20",
+   "source": "feature"
+  },
+  {
+   "id": "jlZytpYSj80",
+   "title": "StoneDa5th (S5) ft. Ochoo - Troopz (Exclusive Music Video) || Dir. ShotByWyatt",
+   "song": "Troopz",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Ochoo"
+   ],
+   "channel": "Thizzler On The Roof",
+   "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
+   "kind": "video",
+   "duration": 137,
+   "views": 18434,
+   "likes": 450,
+   "date": "2024-09-15",
+   "source": "feature"
+  },
+  {
+   "id": "OlBrS8OY7kg",
+   "title": "Jdawgk & Stoneda5th - H8te Love",
+   "song": "H8te Love",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Jdawgk",
+   "channelUrl": "https://www.youtube.com/channel/UCGAubYWHgUlBvX1dFPFYMAw",
+   "kind": "audio",
+   "duration": 126,
+   "views": 10599,
+   "likes": 120,
+   "date": "2024-08-27",
+   "source": "feature"
+  },
+  {
+   "id": "PYK577_lJy8",
+   "title": "Day3 - War Demon || Dir. @IMNOTEVOL",
+   "song": "War Demon",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 102,
+   "views": 71461,
+   "likes": 1034,
+   "date": "2024-08-23",
+   "source": "channel"
+  },
+  {
+   "id": "nQuGW3BI04w",
+   "title": "Day3 - Internet Sliding (Feat. BanditDaMack) || Dir. @IMNOTEVOL",
+   "song": "Internet Sliding",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "BanditDaMack"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 169,
+   "views": 42198,
+   "likes": 722,
+   "date": "2024-07-29",
+   "source": "channel"
+  },
+  {
+   "id": "8uoGOaqpWnk",
+   "title": "Stoneda5th - A Trip To The Corner Store (Freestyle)",
+   "song": "A Trip To The Corner Store",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "The Corner Store Network",
+   "channelUrl": "https://www.youtube.com/channel/UC5NXxVSRW5JSZDSDh2-BVkg",
+   "kind": "live",
+   "duration": 94,
+   "views": 8273,
+   "likes": 212,
+   "date": "2024-07-24",
+   "source": "feature"
+  },
+  {
+   "id": "Z4dZo9wKLOI",
+   "title": "Stoneda5th - Suicide [Official Video] Dir. akaBeto",
+   "song": "Suicide",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 135,
+   "views": 59296,
+   "likes": 1182,
+   "date": "2024-07-13",
+   "source": "channel"
+  },
+  {
+   "id": "erPzuRtb_N4",
+   "title": "stoneda5th - 6 Summers [Official Video] Dir. @shotbywyatt",
+   "song": "6 Summers",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 109,
+   "views": 32498,
+   "likes": 950,
+   "date": "2024-07-10",
+   "source": "channel"
+  },
+  {
+   "id": "tV7i3NkD9vM",
+   "title": "Stoneda5th X Tony Romo X GodB9by - ALG Freestyle",
+   "song": "ALG Freestyle",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "ALG",
+   "channelUrl": "https://www.youtube.com/channel/UCrkklp33kT490oVcKcSlUyQ",
+   "kind": "video",
+   "duration": 116,
+   "views": 9255,
+   "likes": 207,
+   "date": "2024-07-09",
+   "source": "feature"
+  },
+  {
+   "id": "ii9lUNqIIG8",
+   "title": "Stoneda5th - Trophy Szn [Official Video] Dir. akaBeto",
+   "song": "Trophy Szn",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 169,
+   "views": 117045,
+   "likes": 2004,
+   "date": "2024-07-02",
+   "source": "channel"
+  },
+  {
+   "id": "ycbANX49VaA",
+   "title": "Stoneda5th - John Wall",
+   "song": "John Wall",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "ALG",
+   "channelUrl": "https://www.youtube.com/channel/UCrkklp33kT490oVcKcSlUyQ",
+   "kind": "video",
+   "duration": 145,
+   "views": 17533,
+   "likes": 430,
+   "date": "2024-06-29",
+   "source": "feature"
+  },
+  {
+   "id": "KF-3AU9g9xg",
+   "title": "Remble - Colors (ft. Mozzy & Stoneda5th) [Official Music Video]",
+   "song": "Colors",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Mozzy",
+    "Stoneda5th"
+   ],
+   "channel": "Remble",
+   "channelUrl": "https://www.youtube.com/channel/UC4GphXkpNHUd0mhZ7Jfkeww",
+   "kind": "video",
+   "duration": 255,
+   "views": 3354048,
+   "likes": 64219,
+   "date": "2024-06-25",
+   "source": "feature"
+  },
+  {
+   "id": "aMchbTpgm3c",
+   "title": "Day3 - iM Heem (feat. JuneBoy3K & UchieBoy)",
+   "song": "iM Heem",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JuneBoy3K",
+    "UchieBoy"
+   ],
+   "channel": "bigteam4k",
+   "channelUrl": "https://www.youtube.com/channel/UCcgiBPXE1THGvcktSc08X7Q",
+   "kind": "audio",
+   "duration": 166,
+   "views": 489,
+   "likes": 5,
+   "date": "2024-06-16",
+   "source": "feature"
+  },
+  {
+   "id": "MSV4dlEzFd4",
+   "title": "Stoneda5th - Chris Rock / GTA [Official Video] Dir. @Shotbylate",
+   "song": "Chris Rock / GTA",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 222,
+   "views": 115627,
+   "likes": 2296,
+   "date": "2024-06-16",
+   "source": "channel"
+  },
+  {
+   "id": "2koewDNpGb4",
+   "title": "Day3 - Keep Yo Dribble ( Ft. Loff5 & Jetbkeezy )",
+   "song": "Keep Yo Dribble",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Loff5",
+    "Jetbkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 163,
+   "views": 42458,
+   "likes": 506,
+   "date": "2024-06-15",
+   "source": "channel"
+  },
+  {
+   "id": "uJ3BsTTNOCY",
+   "title": "Day3 - 662 Freestyle Pt.2 Ft. B4 x Lxl BD & JetBkeezy",
+   "song": "662 Freestyle Pt.2",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "B4",
+    "Lxl BD",
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 180,
+   "views": 232943,
+   "likes": 1797,
+   "date": "2024-06-11",
+   "source": "channel"
+  },
+  {
+   "id": "bJEKiRsF-jc",
+   "title": "Stoneda5th - Save Myself [Official Video]",
+   "song": "Save Myself",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 139,
+   "views": 96330,
+   "likes": 1624,
+   "date": "2024-05-31",
+   "source": "channel"
+  },
+  {
+   "id": "UJmhqrXNq2g",
+   "title": "Stoneda5th - Spiritual [Official Video]",
+   "song": "Spiritual",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 158,
+   "views": 93896,
+   "likes": 1597,
+   "date": "2024-05-24",
+   "source": "channel"
+  },
+  {
+   "id": "5tE0Q6q5PzM",
+   "title": "Stoneda5th - Therapy [Official Video] Dir. @Shotbylate",
+   "song": "Therapy",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 137,
+   "views": 110749,
+   "likes": 2040,
+   "date": "2024-05-17",
+   "source": "channel"
+  },
+  {
+   "id": "hqWAkU99onU",
+   "title": "Stoneda5th -Think Straight [Official Video]",
+   "song": "Think Straight",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 106,
+   "views": 161953,
+   "likes": 2491,
+   "date": "2024-05-10",
+   "source": "channel"
+  },
+  {
+   "id": "1XIwdfyg_L4",
+   "title": "Day3 - Hulk Hogan || Dir. @IMNOTEVOL",
+   "song": "Hulk Hogan",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 74,
+   "views": 6316,
+   "likes": 195,
+   "date": "2024-04-26",
+   "source": "channel"
+  },
+  {
+   "id": "7Zn_9fWRhrE",
+   "title": "Kingplayprodit - SO WHAT (feat. Day3, Brynhurst Baby, K7thefinesser & Denerodadoughhunter)",
+   "song": "SO WHAT",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "Brynhurst Baby",
+    "K7thefinesser",
+    "Denerodadoughhunter"
+   ],
+   "channel": "Kingplayprodit",
+   "channelUrl": "https://www.youtube.com/channel/UCyDmLH-qao1AEVwBrIaYykQ",
+   "kind": "audio",
+   "duration": 178,
+   "views": 6992,
+   "likes": 38,
+   "date": "2024-03-29",
+   "source": "feature"
+  },
+  {
+   "id": "zrC_pYNx0Vs",
+   "title": "Day3 - 5 Star Shooter (feat. PLAYERRWAYS & ItsManMan)",
+   "song": "5 Star Shooter",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PLAYERRWAYS",
+    "ItsManMan"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 147,
+   "views": 349,
+   "likes": 5,
+   "date": "2024-03-15",
+   "source": "release"
+  },
+  {
+   "id": "yyk50_rYD-8",
+   "title": "Day3 - Emoni Bates (feat. FlocDaMvp)",
+   "song": "Emoni Bates",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "FlocDaMvp"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 120,
+   "views": 565,
+   "likes": 11,
+   "date": "2024-03-15",
+   "source": "release"
+  },
+  {
+   "id": "uctgaLQfhj8",
+   "title": "Day3 - Safe Crack General (feat. PLAYERRWAYS & Ralfy the Plug)",
+   "song": "Safe Crack General",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PLAYERRWAYS",
+    "Ralfy the Plug"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 231,
+   "views": 301,
+   "likes": 11,
+   "date": "2024-03-15",
+   "source": "release"
+  },
+  {
+   "id": "kzxm4VDGzR8",
+   "title": "Tokeboy - Shu Shing (feat. Day3 & Playerrways)",
+   "song": "Shu Shing",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "Playerrways"
+   ],
+   "channel": "Tokeboy",
+   "channelUrl": "https://www.youtube.com/channel/UCDxdmT8obyqw5X_XCRU_Wng",
+   "kind": "audio",
+   "duration": 125,
+   "views": 175,
+   "likes": 13,
+   "date": "2024-03-15",
+   "source": "feature"
+  },
+  {
+   "id": "_Hujvidv49A",
+   "title": "Day3 - Second Chance (feat. GrandMoney)",
+   "song": "Second Chance",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "GrandMoney"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 162,
+   "views": 203,
+   "likes": 2,
+   "date": "2024-03-15",
+   "source": "release"
+  },
+  {
+   "id": "Rjo5rNEZbOo",
+   "title": "Day3 - Fucc It Up (feat. Jackboy K3)",
+   "song": "Fucc It Up",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Jackboy K3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 152,
+   "views": 52,
+   "likes": 0,
+   "date": "2024-03-15",
+   "source": "release"
+  },
+  {
+   "id": "jwL-UMoQ2YM",
+   "title": "JetBkeezy - \"Shots Fired\" Ft Day3, EB3 & Playerrways",
+   "song": "Shots Fired",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "EB3",
+    "Playerrways"
+   ],
+   "channel": "Jetbkeezy",
+   "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
+   "kind": "video",
+   "duration": 194,
+   "views": 197419,
+   "likes": 1809,
+   "date": "2024-03-04",
+   "source": "feature"
+  },
+  {
+   "id": "D4V8M5mYq8A",
+   "title": "Day3 & JetBkeezy - Hood Story || Dir. @IMNOTEVOL",
+   "song": "Hood Story",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 125,
+   "views": 41908,
+   "likes": 591,
+   "date": "2024-02-29",
+   "source": "channel"
+  },
+  {
+   "id": "_gDOZQt14CI",
+   "title": "Day3 - 662 Fresstyle (Feat. B4) Official Music Video",
+   "song": "662 Fresstyle",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "B4"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 98,
+   "views": 139060,
+   "likes": 1190,
+   "date": "2024-02-09",
+   "source": "channel"
+  },
+  {
+   "id": "2DHoNLWbs6c",
+   "title": "Day3 - In Da Field (Official Music Video)",
+   "song": "In Da Field",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 137,
+   "views": 133273,
+   "likes": 1353,
+   "date": "2024-01-16",
+   "source": "channel"
+  },
+  {
+   "id": "azzUKh0B_OU",
+   "title": "Day3 - Got It On Me ( Shot By @officialshotbyuzi )",
+   "song": "Got It On Me",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 147,
+   "views": 25041,
+   "likes": 555,
+   "date": "2024-01-08",
+   "source": "channel"
+  },
+  {
+   "id": "Fy-BaNpRInc",
+   "title": "Stoneda5th - Scandalous",
+   "song": "Scandalous",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "James",
+   "channelUrl": "https://www.youtube.com/channel/UCpttmBXLMGw2DQ2jgjg9O-Q",
+   "kind": "audio",
+   "duration": 91,
+   "views": 7429,
+   "likes": 101,
+   "date": "2023-12-29",
+   "source": "feature"
+  },
+  {
+   "id": "OgCmNf1xxsU",
+   "title": "Ralfy The Plug, PlayerrWays, & Day3 - Baller Alert [Official Audio]",
+   "song": "Baller Alert",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Ralfy The Plug",
+   "channelUrl": "https://www.youtube.com/channel/UCRrEjqGT4yHdr6d8grPfzCQ",
+   "kind": "audio",
+   "duration": 160,
+   "views": 13564,
+   "likes": 369,
+   "date": "2023-12-24",
+   "source": "feature"
+  },
+  {
+   "id": "nRNpYkwFgIs",
+   "title": "Day3 - Country World Ft. JetBkeezy || Dir. @IMNOTEVOL",
+   "song": "Country World",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JetBkeezy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 159,
+   "views": 213186,
+   "likes": 2504,
+   "date": "2023-12-04",
+   "source": "channel"
+  },
+  {
+   "id": "VINMw1pqRe4",
+   "title": "Tokeboy - Kept Talking (feat. Day3)",
+   "song": "Kept Talking",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Tokeboy",
+   "channelUrl": "https://www.youtube.com/channel/UCDxdmT8obyqw5X_XCRU_Wng",
+   "kind": "audio",
+   "duration": 106,
+   "views": 654,
+   "likes": 11,
+   "date": "2023-11-18",
+   "source": "feature"
+  },
+  {
+   "id": "s2NVUYQFScE",
+   "title": "RTBWEST - Hit They Blocc (feat. R3 Da Chilliman & Stoneda5th)",
+   "song": "Hit They Blocc",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da Chilliman",
+    "Stoneda5th"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 104,
+   "views": 68964,
+   "likes": 999,
+   "date": "2023-10-30",
+   "source": "feature"
+  },
+  {
+   "id": "1QWboqdVYd4",
+   "title": "RTBWEST - 2 Many Shots (feat. Stoneda5th)",
+   "song": "2 Many Shots",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Stoneda5th"
+   ],
+   "channel": "RTBWEST",
+   "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
+   "kind": "audio",
+   "duration": 111,
+   "views": 7218,
+   "likes": 186,
+   "date": "2023-10-30",
+   "source": "feature"
+  },
+  {
+   "id": "zOwxYt_i8Z8",
+   "title": "Stoneda5th - Swervin Thru Tha Murda [Official Video] Dir. @shotbywyatt",
+   "song": "Swervin Thru Tha Murda",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 124,
+   "views": 88770,
+   "likes": 1863,
+   "date": "2023-10-23",
+   "source": "channel"
+  },
+  {
+   "id": "m51XMJ2Fk2Y",
+   "title": "ItsManMan, PlayerrWays, & Day3 - Untouched || Dir. @IMNOTEVOL",
+   "song": "Untouched",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "ItsManMan",
+   "channelUrl": "https://www.youtube.com/channel/UCif6FJjCHoIGCiV4qCayEJg",
+   "kind": "video",
+   "duration": 139,
+   "views": 15661,
+   "likes": 547,
+   "date": "2023-10-20",
+   "source": "feature"
+  },
+  {
+   "id": "uNU949HxRAE",
+   "title": "PlayerrWays, ItsManMan, & Day3 - Take A Trip (Feat. K7 TheFinesser) [Official Audio]",
+   "song": "Take A Trip",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "K7 TheFinesser"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "audio",
+   "duration": 164,
+   "views": 2096,
+   "likes": 90,
+   "date": "2023-10-18",
+   "source": "feature"
+  },
+  {
+   "id": "g6_U_-bZP-8",
+   "title": "Stoneda5th - Fear of God [Official Video]",
+   "song": "Fear of God",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 120,
+   "views": 131989,
+   "likes": 2543,
+   "date": "2023-10-16",
+   "source": "channel"
+  },
+  {
+   "id": "1hwmyT7ugyc",
+   "title": "Day3 - Extravagant || Dir. @IMNOTEVOL",
+   "song": "Extravagant",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 95,
+   "views": 11078,
+   "likes": 374,
+   "date": "2023-10-14",
+   "source": "channel"
+  },
+  {
+   "id": "0DuoI7W-ugk",
+   "title": "Day3 - Driver & Shooter (feat. EB3)",
+   "song": "Driver & Shooter",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "EB3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 198,
+   "views": 342,
+   "likes": 5,
+   "date": "2023-10-08",
+   "source": "release"
+  },
+  {
+   "id": "nBPlD_8QkoM",
+   "title": "Stoneda5th - Pledge Allegiance [Official Video]",
+   "song": "Pledge Allegiance",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 136,
+   "views": 411148,
+   "likes": 5500,
+   "date": "2023-10-04",
+   "source": "channel"
+  },
+  {
+   "id": "WRbH4cY4U-s",
+   "title": "Stoneda5th - Truth [Official Video] Dir. @shotbywyatt",
+   "song": "Truth",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 124,
+   "views": 197372,
+   "likes": 3352,
+   "date": "2023-09-25",
+   "source": "channel"
+  },
+  {
+   "id": "o7ry3OgLhoU",
+   "title": "Day3 - OverKill",
+   "song": "OverKill",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 77,
+   "views": 100,
+   "likes": 1,
+   "date": "2023-09-03",
+   "source": "release"
+  },
+  {
+   "id": "GU6hXQuI-8A",
+   "title": "Day3 - Knocc Em Down (Official Music Video)",
+   "song": "Knocc Em Down",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 163,
+   "views": 266420,
+   "likes": 2983,
+   "date": "2023-09-02",
+   "source": "channel"
+  },
+  {
+   "id": "ARmHBBDKsao",
+   "title": "EB3 - Dribble Up (feat. Day3)",
+   "song": "Dribble Up",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "EB3",
+   "channelUrl": "https://www.youtube.com/channel/UCXPRWWjfiKmDFTbRE0s6cYg",
+   "kind": "audio",
+   "duration": 118,
+   "views": 10623,
+   "likes": 188,
+   "date": "2023-09-01",
+   "source": "feature"
+  },
+  {
+   "id": "WP9jstsA-g4",
+   "title": "UchieBoy - Talking Shit ft. Day3 (Official Music Video) | Shotby: @directedbyrpfilmz",
+   "song": "Talking Shit",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "UchieBoy",
+   "channelUrl": "https://www.youtube.com/channel/UCSuZhYr8cGBND1XU_xhpg4w",
+   "kind": "video",
+   "duration": 136,
+   "views": 55626,
+   "likes": 887,
+   "date": "2023-08-18",
+   "source": "feature"
+  },
+  {
+   "id": "M2SmtRVXn2A",
+   "title": "Tokeboy - Bally Kicks (feat. Playerrways & Day3)",
+   "song": "Bally Kicks",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Playerrways",
+    "Day3"
+   ],
+   "channel": "Tokeboy",
+   "channelUrl": "https://www.youtube.com/channel/UCDxdmT8obyqw5X_XCRU_Wng",
+   "kind": "audio",
+   "duration": 130,
+   "views": 284,
+   "likes": 5,
+   "date": "2023-08-12",
+   "source": "feature"
+  },
+  {
+   "id": "Z7aYHjSgG-A",
+   "title": "S5 - Reaper (Official Music Video) Dir.@shotbywyatt",
+   "song": "Reaper",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "ShotByWyatt",
+   "channelUrl": "https://www.youtube.com/channel/UCPd0qe1UyY2uQPgH9KVp4vw",
+   "kind": "video",
+   "duration": 90,
+   "views": 20377,
+   "likes": 546,
+   "date": "2023-08-08",
+   "source": "feature"
+  },
+  {
+   "id": "9W50PyAwKhE",
+   "title": "JetBkeezy - Life Of A Joint Ft. Day3 ( Official Music Video )",
+   "song": "Life Of A Joint",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 182,
+   "views": 15738,
+   "likes": 280,
+   "date": "2023-08-03",
+   "source": "channel"
+  },
+  {
+   "id": "UUwoX2GxIVw",
+   "title": "Day3 - Double Bacc Faster ( Official Music Video ) || Shot By : @directedbyrpfilmz",
+   "song": "Double Bacc Faster",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 163,
+   "views": 29375,
+   "likes": 524,
+   "date": "2023-07-06",
+   "source": "channel"
+  },
+  {
+   "id": "w9DtdTH-xHY",
+   "title": "S5 - Just Me & Poodah [Official Video]",
+   "song": "Just Me & Poodah",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 137,
+   "views": 133243,
+   "likes": 1741,
+   "date": "2023-07-02",
+   "source": "channel"
+  },
+  {
+   "id": "9tXC9ebZmqQ",
+   "title": "Day3 - Facts Spoken Ft. EB3 (Official Music Video)",
+   "song": "Facts Spoken",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "EB3"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 185,
+   "views": 1459262,
+   "likes": 9971,
+   "date": "2023-06-28",
+   "source": "channel"
+  },
+  {
+   "id": "ndOsRq_BQYw",
+   "title": "S5 - F&N [Official Video]",
+   "song": "F&N",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 121,
+   "views": 49100,
+   "likes": 1028,
+   "date": "2023-06-27",
+   "source": "channel"
+  },
+  {
+   "id": "X5cjJyg5GYE",
+   "title": "Day3, K7TheFinesser, PlayerrWays, OTM & UchieBoy - Stincmeaners Pt. 2",
+   "song": "Stincmeaners Pt. 2",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "GUAPSTAR",
+   "channelUrl": "https://www.youtube.com/channel/UCQRrMpj9GCoNfZRv0wmGdoA",
+   "kind": "video",
+   "duration": 279,
+   "views": 1449,
+   "likes": 31,
+   "date": "2023-06-27",
+   "source": "feature"
+  },
+  {
+   "id": "qlTbiB84Kc0",
+   "title": "stoneda5th - Front & Back [Official Video]",
+   "song": "Front & Back",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 105,
+   "views": 59695,
+   "likes": 1122,
+   "date": "2023-06-09",
+   "source": "channel"
+  },
+  {
+   "id": "voaml0NDNt4",
+   "title": "stoneda5th - Just Me & Poodah [Official Visualizer]",
+   "song": "Just Me & Poodah",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 136,
+   "views": 16242,
+   "likes": 371,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "iKFyia7XkuI",
+   "title": "stoneda5th - Road To Riches [Official Visualizer]",
+   "song": "Road To Riches",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 108,
+   "views": 4747,
+   "likes": 149,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "eldtKGAY-ZA",
+   "title": "stoneda5th - Anything [Official Visualizer]",
+   "song": "Anything",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 108,
+   "views": 4309,
+   "likes": 127,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "bpDq7oqhhnc",
+   "title": "stoneda5th - 5% [Official Visualizer]",
+   "song": "5%",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 131,
+   "views": 20928,
+   "likes": 426,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "VON9n3ib9nM",
+   "title": "stoneda5th - Front & Back [Official Visualizer]",
+   "song": "Front & Back",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 105,
+   "views": 4215,
+   "likes": 119,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "Qn_IQSkxoM4",
+   "title": "stoneda5th - Fully Loaded (feat. OMB Peezy) [Official Visualizer]",
+   "song": "Fully Loaded",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "OMB Peezy"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 184,
+   "views": 16529,
+   "likes": 367,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "JQIOkMNt17M",
+   "title": "S5 - Blood On My Carti [Official Video]",
+   "song": "Blood On My Carti",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 142,
+   "views": 56313,
+   "likes": 1063,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "Hd7RLtVAIWo",
+   "title": "stoneda5th - F&N [Official Visualizer]",
+   "song": "F&N",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 116,
+   "views": 5833,
+   "likes": 206,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "D_Ut5rELVKU",
+   "title": "stoneda5th - Anonymous [Official Visualizer]",
+   "song": "Anonymous",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 107,
+   "views": 63985,
+   "likes": 1012,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "98roQqryevs",
+   "title": "stoneda5th - Field Trip [Official Visualizer]",
+   "song": "Field Trip",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 140,
+   "views": 17622,
+   "likes": 349,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "2ul5ilKKcuM",
+   "title": "stoneda5th - Changed [Official Visualizer]",
+   "song": "Changed",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 114,
+   "views": 3158,
+   "likes": 98,
+   "date": "2023-06-08",
+   "source": "channel"
+  },
+  {
+   "id": "og4o3fwgHKg",
+   "title": "Young Bull - Closed Casket (Feat. PlayerrWays & Day3) || Shot By: @T_RoyFilms",
+   "song": "Closed Casket",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PlayerrWays",
+    "Day3"
+   ],
+   "channel": "Young Bull",
+   "channelUrl": "https://www.youtube.com/channel/UCWJme0WR9rGYm6-voj1f6yg",
+   "kind": "video",
+   "duration": 190,
+   "views": 25447,
+   "likes": 773,
+   "date": "2023-06-07",
+   "source": "feature"
+  },
+  {
+   "id": "TooshKaubKw",
+   "title": "Stoneda5th - I Wish [ Official Video ]",
+   "song": "I Wish",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Tha Camera Crew",
+   "channelUrl": "https://www.youtube.com/channel/UC_daME14mqNXOzDB4AICTRQ",
+   "kind": "video",
+   "duration": 97,
+   "views": 9899,
+   "likes": 277,
+   "date": "2023-05-24",
+   "source": "feature"
+  },
+  {
+   "id": "pOvwwiuPSnM",
+   "title": "S5 - Japan [official video ] Dir. @shotbywyatt",
+   "song": "Japan",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 117,
+   "views": 266438,
+   "likes": 3973,
+   "date": "2023-05-22",
+   "source": "channel"
+  },
+  {
+   "id": "Bku--7l_ago",
+   "title": "Day3 - Coupe ( Official Music Video ) || Dir. @akaSuaz",
+   "song": "Coupe",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 84,
+   "views": 10499,
+   "likes": 238,
+   "date": "2023-05-19",
+   "source": "channel"
+  },
+  {
+   "id": "B4aE5Qs7Uio",
+   "title": "The stoneda5th \"On The Radar\" Freestyle",
+   "song": "On The Radar Freestyle",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "On The Radar Radio",
+   "channelUrl": "https://www.youtube.com/channel/UCa8b7nZo-iPKoJxspOplnWg",
+   "kind": "live",
+   "duration": 186,
+   "views": 33911,
+   "likes": 894,
+   "date": "2023-05-18",
+   "source": "feature"
+  },
+  {
+   "id": "uyzzHib0cLc",
+   "title": "stoneda5th - Changed [Official Video]",
+   "song": "Changed",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 122,
+   "views": 73672,
+   "likes": 1565,
+   "date": "2023-05-16",
+   "source": "channel"
+  },
+  {
+   "id": "RMcM23U_z0E",
+   "title": "stoneda5th - Death Inside A Mirror [Official Visualizer]",
+   "song": "Death Inside A Mirror",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 110,
+   "views": 4478,
+   "likes": 173,
+   "date": "2023-05-05",
+   "source": "channel"
+  },
+  {
+   "id": "G2RSQYXYMvg",
+   "title": "stoneda5th - Death Inside A Mirror [Official Video]",
+   "song": "Death Inside A Mirror",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 110,
+   "views": 169650,
+   "likes": 2555,
+   "date": "2023-05-05",
+   "source": "channel"
+  },
+  {
+   "id": "zDo_k-m81bk",
+   "title": "Day3 - Raising Canes (feat. PLAYERRWAYS & Ralfy the Plug)",
+   "song": "Raising Canes",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PLAYERRWAYS",
+    "Ralfy the Plug"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 171,
+   "views": 22,
+   "likes": 0,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "pHhR6YRn3gc",
+   "title": "Day3 - Moschino With The Bape",
+   "song": "Moschino With The Bape",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 120,
+   "views": 48,
+   "likes": 0,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "j8E8_q8aAec",
+   "title": "Day3 - Rewind (Remix) (feat. T.0wee)",
+   "song": "Rewind (Remix)",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "T.0wee"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 205,
+   "views": 41,
+   "likes": 0,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "WHahPrI_8Do",
+   "title": "Day3 - MostHated (feat. Fadez Loc & PLAYERRWAYS)",
+   "song": "MostHated",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Fadez Loc",
+    "PLAYERRWAYS"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 224,
+   "views": 250,
+   "likes": 3,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "O5KxPEB4IcY",
+   "title": "Day3 - HUSTLER (feat. UchieBoy)",
+   "song": "HUSTLER",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 97,
+   "views": 140,
+   "likes": 5,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "0iEqeEYf3hI",
+   "title": "Day3 - EastSide Bastards",
+   "song": "EastSide Bastards",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 123,
+   "views": 1150,
+   "likes": 21,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "-QvPvgOmNnE",
+   "title": "Day3 - TS",
+   "song": "TS",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 94,
+   "views": 46,
+   "likes": 1,
+   "date": "2023-05-01",
+   "source": "release"
+  },
+  {
+   "id": "yFWhowaXDSE",
+   "title": "International Stoners Association 4/20 Performance: stoneda5th",
+   "song": "4/20 Performance",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "300 Entertainment",
+   "channelUrl": "https://www.youtube.com/channel/UClO3VS7C-pHAoRh6fYddbLQ",
+   "kind": "live",
+   "duration": 208,
+   "views": 8994,
+   "likes": 25,
+   "date": "2023-04-27",
+   "source": "feature"
+  },
+  {
+   "id": "4Jj5FisrJvM",
+   "title": "S5 - Future [ Official Video ]",
+   "song": "Future",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Tha Camera Crew",
+   "channelUrl": "https://www.youtube.com/channel/UC_daME14mqNXOzDB4AICTRQ",
+   "kind": "video",
+   "duration": 142,
+   "views": 27551,
+   "likes": 616,
+   "date": "2023-04-14",
+   "source": "feature"
+  },
+  {
+   "id": "EeOBNtOTs4o",
+   "title": "stoneda5th - Beat the Odds (feat. R3 Da Chilliman) [Official Video]",
+   "song": "Beat the Odds",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da Chilliman"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 196,
+   "views": 261597,
+   "likes": 4253,
+   "date": "2023-03-24",
+   "source": "channel"
+  },
+  {
+   "id": "YKl8Kr-fbh8",
+   "title": "stoneda5th - Artist [Official Video] Dir @Shotbylate",
+   "song": "Artist",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 114,
+   "views": 102270,
+   "likes": 2273,
+   "date": "2023-03-21",
+   "source": "channel"
+  },
+  {
+   "id": "U5UvJpc3eSo",
+   "title": "Day3 - Never Heard",
+   "song": "Never Heard",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 172,
+   "views": 85,
+   "likes": 1,
+   "date": "2023-03-17",
+   "source": "release"
+  },
+  {
+   "id": "bk-Jr9ZbaDw",
+   "title": "stoneda5th - Goblin [Official Video]",
+   "song": "Goblin",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 128,
+   "views": 120138,
+   "likes": 2212,
+   "date": "2023-03-15",
+   "source": "channel"
+  },
+  {
+   "id": "t0lBmN_UbXs",
+   "title": "stoneda5th - Freestyle ft Jackboy K3 & Pooda [Official Video]",
+   "song": "Freestyle",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Jackboy K3",
+    "Pooda"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 141,
+   "views": 29549,
+   "likes": 780,
+   "date": "2023-03-13",
+   "source": "channel"
+  },
+  {
+   "id": "k_Jvp3BBITY",
+   "title": "OTM - Stanky Leg (feat. Playerrways, Day3 & UchieBoy)",
+   "song": "Stanky Leg",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Playerrways",
+    "Day3",
+    "UchieBoy"
+   ],
+   "channel": "OTM",
+   "channelUrl": "https://www.youtube.com/channel/UC-7sBjEdZbE_dnYkL82PMeg",
+   "kind": "audio",
+   "duration": 290,
+   "views": 3654,
+   "likes": 91,
+   "date": "2023-03-10",
+   "source": "feature"
+  },
+  {
+   "id": "2Ds_OWRGPPQ",
+   "title": "OTM - Don't Even Take a Glance (feat. Day3)",
+   "song": "Don't Even Take a Glance",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "OTM",
+   "channelUrl": "https://www.youtube.com/channel/UC-7sBjEdZbE_dnYkL82PMeg",
+   "kind": "audio",
+   "duration": 231,
+   "views": 10989,
+   "likes": 194,
+   "date": "2023-03-10",
+   "source": "feature"
+  },
+  {
+   "id": "iOt_5pMD_Q4",
+   "title": "Day3 - Another Benz",
+   "song": "Another Benz",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 114,
+   "views": 16,
+   "likes": 0,
+   "date": "2023-03-04",
+   "source": "release"
+  },
+  {
+   "id": "aZ-FQySgPik",
+   "title": "stoneda5th - Product of da Streets [Official Video] Dir. @CaliBaset",
+   "song": "Product of da Streets",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 143,
+   "views": 47861,
+   "likes": 1392,
+   "date": "2023-03-02",
+   "source": "channel"
+  },
+  {
+   "id": "mZDOxEwIi48",
+   "title": "PlayerrWays - Not A Rapper Ft. Day3 [Official Music Video] Shot By @akaSuaz",
+   "song": "Not A Rapper",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 163,
+   "views": 44236,
+   "likes": 886,
+   "date": "2023-03-01",
+   "source": "feature"
+  },
+  {
+   "id": "LwljHf4V63w",
+   "title": "stoneda5th - Call of Duty [Official Video]",
+   "song": "Call of Duty",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 123,
+   "views": 190824,
+   "likes": 3253,
+   "date": "2023-02-21",
+   "source": "channel"
+  },
+  {
+   "id": "7j5Eo4HmU3w",
+   "title": "stoneda5th - Interception",
+   "song": "Interception",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCbaFUSZpD1Jql9h0VLMQNCA",
+   "kind": "audio",
+   "duration": 110,
+   "views": 32840,
+   "likes": 642,
+   "date": "2023-02-20",
+   "source": "release"
+  },
+  {
+   "id": "1PSUhL0S_ak",
+   "title": "stoneda5th - How I'm Livin [Official Video] Dir. @CaliBaset",
+   "song": "How I'm Livin",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 121,
+   "views": 88431,
+   "likes": 1911,
+   "date": "2023-01-31",
+   "source": "channel"
+  },
+  {
+   "id": "07D8e-6ETeI",
+   "title": "Day3 - Rewind (Official Music Video) || @ShotByManzo",
+   "song": "Rewind",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 124,
+   "views": 8649,
+   "likes": 317,
+   "date": "2023-01-31",
+   "source": "channel"
+  },
+  {
+   "id": "-G4DpZqVMS8",
+   "title": "S5 - Mission [ Official Video ]",
+   "song": "Mission",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Tha Camera Crew",
+   "channelUrl": "https://www.youtube.com/channel/UC_daME14mqNXOzDB4AICTRQ",
+   "kind": "video",
+   "duration": 106,
+   "views": 116635,
+   "likes": 2131,
+   "date": "2023-01-17",
+   "source": "feature"
+  },
+  {
+   "id": "9YEJ8vutHCw",
+   "title": "Day3 - Demons || Dir. @IMNOTEVOL",
+   "song": "Demons",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 119,
+   "views": 9473,
+   "likes": 346,
+   "date": "2023-01-16",
+   "source": "channel"
+  },
+  {
+   "id": "apTL45xy-Pg",
+   "title": "Day3 - Envious (Official Music Video) || Shot By @upgoodent",
+   "song": "Envious",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 131,
+   "views": 68384,
+   "likes": 1288,
+   "date": "2023-01-10",
+   "source": "channel"
+  },
+  {
+   "id": "nBs0VM8a7-g",
+   "title": "K7TheFinesser - Risk Takers (feat. Day3 & PLAYERRWAYS)",
+   "song": "Risk Takers",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "PLAYERRWAYS"
+   ],
+   "channel": "K7TheFinesser",
+   "channelUrl": "https://www.youtube.com/channel/UCYgjdQYFJ9TpjBEAHPGdeDw",
+   "kind": "audio",
+   "duration": 215,
+   "views": 5510,
+   "likes": 108,
+   "date": "2022-12-29",
+   "source": "feature"
+  },
+  {
+   "id": "1Aee-vZ1pxA",
+   "title": "S5 x R3 Da Chilliman - YTB (Mixtape)",
+   "song": "YTB",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "kura kanti",
+   "channelUrl": "https://www.youtube.com/channel/UCSHszLZ5dQiZsBMVm7atv6Q",
+   "kind": "mixtape",
+   "duration": 2346,
+   "views": 220935,
+   "likes": 3726,
+   "date": "2022-12-28",
+   "source": "feature"
+  },
+  {
+   "id": "XXuHUFrU0Mk",
+   "title": "stoneda5th - Famous [Official Video] Dir. @Shotbylate",
+   "song": "Famous",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 119,
+   "views": 68664,
+   "likes": 1609,
+   "date": "2022-12-25",
+   "source": "channel"
+  },
+  {
+   "id": "S3292Kon7VI",
+   "title": "Day3 - Caption (Feat. PlayerrWays) || Dir. @IMNOTEVOL",
+   "song": "Caption",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PlayerrWays"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 179,
+   "views": 63091,
+   "likes": 1002,
+   "date": "2022-12-23",
+   "source": "channel"
+  },
+  {
+   "id": "qI-uaR8IWxQ",
+   "title": "CSGX6 X Day3 X PlayerrWays - Nordstroms (Official Music Video)",
+   "song": "Nordstroms",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 183,
+   "views": 21423,
+   "likes": 420,
+   "date": "2022-12-19",
+   "source": "channel"
+  },
+  {
+   "id": "CE1Ap9-MGR4",
+   "title": "TopStar.B3 - Rotation Ft. Day3 X OTM",
+   "song": "Rotation",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "OTM"
+   ],
+   "channel": "Slap Huntr",
+   "channelUrl": "https://www.youtube.com/channel/UCBkKjMPkgGdxxVdmp3BnERQ",
+   "kind": "audio",
+   "duration": 262,
+   "views": 217,
+   "likes": 9,
+   "date": "2022-12-18",
+   "source": "feature"
+  },
+  {
+   "id": "_etZyutfhPU",
+   "title": "stoneda5th - Life Of A Joint (Feat. Jackboy K3) (Official Video) Dir. @Shotbylate",
+   "song": "Life Of A Joint",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Jackboy K3"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 195,
+   "views": 158137,
+   "likes": 2682,
+   "date": "2022-12-09",
+   "source": "channel"
+  },
+  {
+   "id": "ozlYWmmu7_8",
+   "title": "DaBoii & Stoneda5th - No Manners (Official Video) (feat. R3 DA Chilliman)",
+   "song": "No Manners",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 DA Chilliman"
+   ],
+   "channel": "DaBoii",
+   "channelUrl": "https://www.youtube.com/channel/UC6H9y5SLr1CDBRrpDXbV9cA",
+   "kind": "video",
+   "duration": 179,
+   "views": 850778,
+   "likes": 14334,
+   "date": "2022-12-08",
+   "source": "feature"
+  },
+  {
+   "id": "TL2NlxmwTj0",
+   "title": "S5 x R3 Da Chilliman - Rock & Roll [Official LIVE Performance In Santa Ana]",
+   "song": "Rock & Roll (Live in Santa Ana)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "RomanWasntBuiltInADay ⚡️",
+   "channelUrl": "https://www.youtube.com/channel/UCJls2robg1PfLx3msJOXgJA",
+   "kind": "live",
+   "duration": 97,
+   "views": 1444,
+   "likes": 17,
+   "date": "2022-12-07",
+   "source": "feature"
+  },
+  {
+   "id": "8dxpK32gESc",
+   "title": "stoneda5th - Find Myself (feat. Cash Kidd) [Official Video]",
+   "song": "Find Myself",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Cash Kidd"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 156,
+   "views": 105677,
+   "likes": 2768,
+   "date": "2022-12-05",
+   "source": "channel"
+  },
+  {
+   "id": "UhIuCydFEx4",
+   "title": "Day3 - Yellow Tape (Ft. UchieBoy, OTM & PlayerrWays) Official Music Video",
+   "song": "Yellow Tape",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy",
+    "OTM",
+    "PlayerrWays"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 154,
+   "views": 53514,
+   "likes": 1154,
+   "date": "2022-11-15",
+   "source": "channel"
+  },
+  {
+   "id": "tgnY4jCfQBk",
+   "title": "Day3 - Russian Roulette (feat. Dody6 & Kxng 4oe)",
+   "song": "Russian Roulette",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Dody6",
+    "Kxng 4oe"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 160,
+   "views": 110,
+   "likes": 2,
+   "date": "2022-11-11",
+   "source": "release"
+  },
+  {
+   "id": "mO-AjHOUvcQ",
+   "title": "Day3 - Home Wreccers (feat. Ralfy the Plug & PLAYERRWAYS)",
+   "song": "Home Wreccers",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Ralfy the Plug",
+    "PLAYERRWAYS"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 203,
+   "views": 319,
+   "likes": 6,
+   "date": "2022-11-11",
+   "source": "release"
+  },
+  {
+   "id": "5F_KoTYd7-0",
+   "title": "Dee2- No More Losin Feat. Day3 (Official Music Video) Dir. ChilliMikeVisuals",
+   "song": "No More Losin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "Dee2",
+   "channelUrl": "https://www.youtube.com/channel/UClJlFLuNGA-O3Nj1iwy7-kg",
+   "kind": "video",
+   "duration": 149,
+   "views": 1411,
+   "likes": 56,
+   "date": "2022-11-11",
+   "source": "feature"
+  },
+  {
+   "id": "1O_rZUAvCPI",
+   "title": "stoneda5th - 4PF [Official Video] Dir. @Shotbylate",
+   "song": "4PF",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 166,
+   "views": 222791,
+   "likes": 3884,
+   "date": "2022-11-11",
+   "source": "channel"
+  },
+  {
+   "id": "8nReHe3Zwtc",
+   "title": "Stoneda5th x R3 Da Chilliman ft. Peezy Rock & Roll (Remix) [Official Video]",
+   "song": "Rock & Roll (Remix)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da Chilliman",
+    "Peezy"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 225,
+   "views": 128427,
+   "likes": 2690,
+   "date": "2022-11-08",
+   "source": "channel"
+  },
+  {
+   "id": "wSWIi6wFhHA",
+   "title": "OTM - Come Correct ft Ralfy The Plug, UchieBoy, Day3 & PlayerrWays Shot By @upgoodent",
+   "song": "Come Correct",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Ralfy The Plug",
+    "UchieBoy",
+    "Day3",
+    "PlayerrWays"
+   ],
+   "channel": "Off The Mussle",
+   "channelUrl": "https://www.youtube.com/channel/UCVyI6iRwgR1T5Y0Fuxb0BzA",
+   "kind": "video",
+   "duration": 275,
+   "views": 386070,
+   "likes": 8838,
+   "date": "2022-11-05",
+   "source": "feature"
+  },
+  {
+   "id": "ehgY0yEQNvc",
+   "title": "UchieBoy - Slow Motion (feat. Day3)",
+   "song": "Slow Motion",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "UchieBoy",
+   "channelUrl": "https://www.youtube.com/channel/UCK2gmvOK10DuJQOaSIB06WQ",
+   "kind": "audio",
+   "duration": 112,
+   "views": 5493,
+   "likes": 103,
+   "date": "2022-11-03",
+   "source": "feature"
+  },
+  {
+   "id": "WmSjjzaE7Oc",
+   "title": "S5 - Murder What She Wrote / Empty [Official Video]",
+   "song": "Murder What She Wrote / Empty",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 229,
+   "views": 350346,
+   "likes": 5188,
+   "date": "2022-10-28",
+   "source": "channel"
+  },
+  {
+   "id": "qkaFR1ZY8Hs",
+   "title": "PlayerrWays - Mai Ling Callin Ft. Day3 & OTM [Official Music Video] Dir. @IMNOTEVOL",
+   "song": "Mai Ling Callin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3",
+    "OTM"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 228,
+   "views": 76995,
+   "likes": 1582,
+   "date": "2022-10-21",
+   "source": "feature"
+  },
+  {
+   "id": "K6qGVDBV9Eo",
+   "title": "Stoneda5th x R3 Da Chilliman ft. Peezy Rock & Roll (Remix) [Official Visualizer]",
+   "song": "Rock & Roll (Remix)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da Chilliman",
+    "Peezy"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "visualizer",
+   "duration": 233,
+   "views": 28033,
+   "likes": 844,
+   "date": "2022-10-20",
+   "source": "channel"
+  },
+  {
+   "id": "3vA0i3vnC6U",
+   "title": "Day3 - Sticc Or A Drum",
+   "song": "Sticc Or A Drum",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 100,
+   "views": 50,
+   "likes": 1,
+   "date": "2022-10-14",
+   "source": "release"
+  },
+  {
+   "id": "F7MB6d51BFw",
+   "title": "PlayerrWays - Cold Summer Ft. Day3 (Official Music Video) || Dir. @IMNOTEVOL",
+   "song": "Cold Summer",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 126,
+   "views": 14520,
+   "likes": 435,
+   "date": "2022-10-12",
+   "source": "feature"
+  },
+  {
+   "id": "xSUABfV7j0w",
+   "title": "S5 - Demons [Official Video] (Dir. @Shotbylate )",
+   "song": "Demons",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 148,
+   "views": 360722,
+   "likes": 4143,
+   "date": "2022-09-17",
+   "source": "channel"
+  },
+  {
+   "id": "3PPHzXOQZAk",
+   "title": "FTM - fun & games (feat. S5)",
+   "song": "fun & games",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "FTM",
+   "channelUrl": "https://www.youtube.com/channel/UC6L32Fkj0TMj4gcOztuulMg",
+   "kind": "audio",
+   "duration": 158,
+   "views": 37013,
+   "likes": 615,
+   "date": "2022-09-16",
+   "source": "feature"
+  },
+  {
+   "id": "ybdRsphELlo",
+   "title": "S5 - Industry (feat. Jackboy K3) [Official Audio]",
+   "song": "Industry",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Jackboy K3"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 164,
+   "views": 43632,
+   "likes": 905,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "tTx-9hVqQy8",
+   "title": "S5 - Murder What She Wrote [Official Audio]",
+   "song": "Murder What She Wrote",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 125,
+   "views": 45816,
+   "likes": 1208,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "n8TIscgKP-Y",
+   "title": "S5 - Empty [Official Audio]",
+   "song": "Empty",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 123,
+   "views": 107374,
+   "likes": 2386,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "YcD4deg0sgg",
+   "title": "S5 - Sheisty [Official Audio]",
+   "song": "Sheisty",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 125,
+   "views": 29422,
+   "likes": 646,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "MUfPpHjpG10",
+   "title": "S5 - Demons [Official Audio]",
+   "song": "Demons",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 153,
+   "views": 26019,
+   "likes": 789,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "19-43H2xppI",
+   "title": "S5 - Beat the Odds (feat. R3) [Official Audio]",
+   "song": "Beat the Odds",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "audio",
+   "duration": 209,
+   "views": 114822,
+   "likes": 2122,
+   "date": "2022-09-15",
+   "source": "channel"
+  },
+  {
+   "id": "0WChq7NU2CU",
+   "title": "S5 - Soul Searching [Official Video] (Dir. @Shotbylate )",
+   "song": "Soul Searching",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 138,
+   "views": 482925,
+   "likes": 6955,
+   "date": "2022-09-04",
+   "source": "channel"
+  },
+  {
+   "id": "KFuv-J0vUVc",
+   "title": "OTM - Not On Dat (Feat. S5 & R3 Da Chilliman) Official Audio",
+   "song": "Not On Dat",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5",
+    "R3 Da Chilliman"
+   ],
+   "channel": "Off The Mussle",
+   "channelUrl": "https://www.youtube.com/channel/UCVyI6iRwgR1T5Y0Fuxb0BzA",
+   "kind": "audio",
+   "duration": 226,
+   "views": 81999,
+   "likes": 2685,
+   "date": "2022-08-25",
+   "source": "feature"
+  },
+  {
+   "id": "w3uLw8XvHtQ",
+   "title": "Day3 - Movie Piece ( Official Music Video ) Dir. @IMNOTEVOL",
+   "song": "Movie Piece",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 120,
+   "views": 7139,
+   "likes": 297,
+   "date": "2022-08-19",
+   "source": "channel"
+  },
+  {
+   "id": "aYxeOLlLHEk",
+   "title": "Late Verse - S5",
+   "song": "Late Verse",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Shotbylate",
+   "channelUrl": "https://www.youtube.com/channel/UCTzY7DjUECbxslkKmQ36RNQ",
+   "kind": "live",
+   "duration": 110,
+   "views": 9438,
+   "likes": 334,
+   "date": "2022-08-07",
+   "source": "feature"
+  },
+  {
+   "id": "4Uy0VDEnS4s",
+   "title": "S5 - STFU (OFFICIAL VIDEO)",
+   "song": "STFU",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 95,
+   "views": 334159,
+   "likes": 5231,
+   "date": "2022-08-07",
+   "source": "channel"
+  },
+  {
+   "id": "OsonQviUYks",
+   "title": "PlayerrWays - Pop A Opp Ft. Day3 (Official Music Video) Shot By @dkvizuals8734",
+   "song": "Pop A Opp",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 199,
+   "views": 47010,
+   "likes": 929,
+   "date": "2022-07-31",
+   "source": "feature"
+  },
+  {
+   "id": "waFsilhNvH8",
+   "title": "R3 da Chilliman & S5 Torrance Ca Takeover (Rock & Roll Live performance)",
+   "song": "Rock & Roll (Torrance Takeover)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "YTB Records",
+   "channelUrl": "https://www.youtube.com/channel/UCuMlFY4ck5xy1abx9gr-dUQ",
+   "kind": "live",
+   "duration": 73,
+   "views": 1035,
+   "likes": 17,
+   "date": "2022-07-29",
+   "source": "feature"
+  },
+  {
+   "id": "pGAF0a178EA",
+   "title": "FTM - Dorner st (feat. S5)",
+   "song": "Dorner st",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "FTM",
+   "channelUrl": "https://www.youtube.com/channel/UC6L32Fkj0TMj4gcOztuulMg",
+   "kind": "audio",
+   "duration": 206,
+   "views": 865428,
+   "likes": 9026,
+   "date": "2022-07-27",
+   "source": "feature"
+  },
+  {
+   "id": "RgezRPjJnbA",
+   "title": "S5 - What They Talking Bout [Official Video] | (Dir.@Shotbylate)",
+   "song": "What They Talking Bout",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 115,
+   "views": 808069,
+   "likes": 9082,
+   "date": "2022-07-09",
+   "source": "channel"
+  },
+  {
+   "id": "FPuUQs3LF1s",
+   "title": "PlayerrWays - Bag Right Pt2 Ft. Day3 (Official Music Video) Shot By @DkVizuals",
+   "song": "Bag Right Pt2",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PlayerrWays",
+   "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
+   "kind": "video",
+   "duration": 180,
+   "views": 12192,
+   "likes": 288,
+   "date": "2022-07-09",
+   "source": "feature"
+  },
+  {
+   "id": "4pR2kJHJEHI",
+   "title": "S5 - Too Important (feat. Fendi9 & Ocho) [Official Video] | Dir. @Shotbylate",
+   "song": "Too Important",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "Fendi9",
+    "Ocho"
+   ],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 154,
+   "views": 407050,
+   "likes": 5256,
+   "date": "2022-06-24",
+   "source": "channel"
+  },
+  {
+   "id": "HVTeTmwiLRg",
+   "title": "Day3 - Cuffin",
+   "song": "Cuffin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 154,
+   "views": 12,
+   "likes": 0,
+   "date": "2022-06-13",
+   "source": "release"
+  },
+  {
+   "id": "GcXk0Yi2U68",
+   "title": "Day3 - Ballers Not Bums",
+   "song": "Ballers Not Bums",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 122,
+   "views": 149,
+   "likes": 3,
+   "date": "2022-06-13",
+   "source": "release"
+  },
+  {
+   "id": "SfOdx5RQ2oI",
+   "title": "S5 - CRIMINALS & LOCS [Official Video] | (Dir. @Shotbylate)",
+   "song": "CRIMINALS & LOCS",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 122,
+   "views": 2698420,
+   "likes": 21094,
+   "date": "2022-05-31",
+   "source": "channel"
+  },
+  {
+   "id": "2O40QdOJVJA",
+   "title": "S5 - Out Of Bounds [Official Video] | (Shot By @juddyremixdemproductions1238)",
+   "song": "Out Of Bounds",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 119,
+   "views": 565679,
+   "likes": 6634,
+   "date": "2022-05-27",
+   "source": "channel"
+  },
+  {
+   "id": "UGERGisEkoY",
+   "title": "S5 - 17 Year Old (Exclusive Music Video) || Dir. ShotByLate",
+   "song": "17 Year Old",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Thizzler On The Roof",
+   "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
+   "kind": "video",
+   "duration": 128,
+   "views": 614828,
+   "likes": 7345,
+   "date": "2022-05-03",
+   "source": "feature"
+  },
+  {
+   "id": "9B49pY1u-YA",
+   "title": "S5 x R3 Da Chilliman - Rock & Roll [Official Video] | (Shot by @juddyremixdemproductions1238)",
+   "song": "Rock & Roll",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 172,
+   "views": 7345167,
+   "likes": 53558,
+   "date": "2022-05-01",
+   "source": "channel"
+  },
+  {
+   "id": "cSxKjfcLY8Y",
+   "title": "Day3 - WYDn (feat. Wavyblanco & JuneBoy3K)",
+   "song": "WYDn",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Wavyblanco",
+    "JuneBoy3K"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 154,
+   "views": 1094,
+   "likes": 20,
+   "date": "2022-04-29",
+   "source": "release"
+  },
+  {
+   "id": "UYRcYcOa9IQ",
+   "title": "Day3 - Easty Program (feat. BlueStripChaserr & UchieBoy)",
+   "song": "Easty Program",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "BlueStripChaserr",
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 185,
+   "views": 147,
+   "likes": 1,
+   "date": "2022-04-29",
+   "source": "release"
+  },
+  {
+   "id": "GcPlP3YbIhA",
+   "title": "R3 Da Chilliman x S5 - Moon Roof [Official Video] | Dir. @CaliBaset (Prod. RunThatBackWest)",
+   "song": "Moon Roof",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "R3 Da Chilliman",
+   "channelUrl": "https://www.youtube.com/channel/UCM4A8pryYPFPxK_TAmqGdfg",
+   "kind": "video",
+   "duration": 157,
+   "views": 1565615,
+   "likes": 13784,
+   "date": "2022-04-29",
+   "source": "feature"
+  },
+  {
+   "id": "7nKjdaAF7LU",
+   "title": "Day3 - Go Off (feat. JuneBoy3K)",
+   "song": "Go Off",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "JuneBoy3K"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 101,
+   "views": 86,
+   "likes": 1,
+   "date": "2022-04-29",
+   "source": "release"
+  },
+  {
+   "id": "YEnwosWzaBY",
+   "title": "S5 - Dying To Live [Official Video] | (Dir. @Shotbylate)",
+   "song": "Dying To Live",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 97,
+   "views": 623198,
+   "likes": 6198,
+   "date": "2022-04-21",
+   "source": "channel"
+  },
+  {
+   "id": "7mOWezn6Mc8",
+   "title": "S5 - Trenches [Official Video] | (Dir.@Shotbylate)",
+   "song": "Trenches",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 129,
+   "views": 1327125,
+   "likes": 11786,
+   "date": "2022-04-12",
+   "source": "channel"
+  },
+  {
+   "id": "0ozRZnJLWwo",
+   "title": "Late Verse - S5 (Season 2 EP 3)",
+   "song": "Late Verse (Season 2, Ep. 3)",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Shotbylate",
+   "channelUrl": "https://www.youtube.com/channel/UCTzY7DjUECbxslkKmQ36RNQ",
+   "kind": "live",
+   "duration": 118,
+   "views": 51290,
+   "likes": 1077,
+   "date": "2022-04-12",
+   "source": "feature"
+  },
+  {
+   "id": "pLefoDmxMsU",
+   "title": "Day3 - Finessing (Feat. UchieBoy) Official Music Video",
+   "song": "Finessing",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 161,
+   "views": 9095,
+   "likes": 251,
+   "date": "2022-04-09",
+   "source": "channel"
+  },
+  {
+   "id": "8coERjmGhKA",
+   "title": "S5 - Revenge [Official Video] | (Dir. @Shotbylate)",
+   "song": "Revenge",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 131,
+   "views": 1258685,
+   "likes": 11744,
+   "date": "2022-04-04",
+   "source": "channel"
+  },
+  {
+   "id": "VFykJdP-F4Y",
+   "title": "S5 - Pick A Side [Official Video] | (Dir. @Shotbylate)",
+   "song": "Pick A Side",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 108,
+   "views": 938246,
+   "likes": 9295,
+   "date": "2022-03-26",
+   "source": "channel"
+  },
+  {
+   "id": "0rJ9lI1ynjo",
+   "title": "R3 Da Chilliman - Posse (feat. S5 & HBK Jachi) [Official Video] | Dir. @Shotbylate",
+   "song": "Posse",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5",
+    "HBK Jachi"
+   ],
+   "channel": "R3 Da Chilliman",
+   "channelUrl": "https://www.youtube.com/channel/UCM4A8pryYPFPxK_TAmqGdfg",
+   "kind": "video",
+   "duration": 149,
+   "views": 1958175,
+   "likes": 13347,
+   "date": "2022-03-23",
+   "source": "feature"
+  },
+  {
+   "id": "-B5-h9M8vxQ",
+   "title": "S5 - Evil [Official Video] | (Dir. @Shotbylate)",
+   "song": "Evil",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 122,
+   "views": 1350316,
+   "likes": 10919,
+   "date": "2022-03-14",
+   "source": "channel"
+  },
+  {
+   "id": "1Xi6bdrmj7c",
+   "title": "UchieBoy - Misunderstood (feat. Day3)",
+   "song": "Misunderstood",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "UchieBoy",
+   "channelUrl": "https://www.youtube.com/channel/UCK2gmvOK10DuJQOaSIB06WQ",
+   "kind": "audio",
+   "duration": 129,
+   "views": 5215,
+   "likes": 108,
+   "date": "2022-03-08",
+   "source": "feature"
+  },
+  {
+   "id": "7yidx7dqT6o",
+   "title": "YTB - WE DEM (Ft. R3 Da ChilliMan , Tru Carr , S5)",
+   "song": "WE DEM",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da ChilliMan",
+    "Tru Carr",
+    "S5"
+   ],
+   "channel": "TruCarr",
+   "channelUrl": "https://www.youtube.com/channel/UCn94AFp_Vbc_cQjUqN67IIg",
+   "kind": "video",
+   "duration": 215,
+   "views": 94525,
+   "likes": 1585,
+   "date": "2022-02-22",
+   "source": "feature"
+  },
+  {
+   "id": "Im_bC7JQNVo",
+   "title": "S5 - No Rap Cap [Official Video] | (Dir. @Shotbylate)",
+   "song": "No Rap Cap",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "stoneda5th",
+   "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
+   "kind": "video",
+   "duration": 106,
+   "views": 776780,
+   "likes": 7525,
+   "date": "2022-02-20",
+   "source": "channel"
+  },
+  {
+   "id": "fRbpKxFJukw",
+   "title": "R3 Da Chilliman Ft. S5 - Shooting Star (Official Video) Shot By @Juddyremixdem",
+   "song": "Shooting Star",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 164,
+   "views": 644538,
+   "likes": 6198,
+   "date": "2022-02-01",
+   "source": "feature"
+  },
+  {
+   "id": "Svbu7vFFifk",
+   "title": "R3 DA Chilliman - Hittin Gates (feat. S5)",
+   "song": "Hittin Gates",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "S5"
+   ],
+   "channel": "R3 DA Chilliman",
+   "channelUrl": "https://www.youtube.com/channel/UC9RxC5Tr7Ngg17CcBVtSQIQ",
+   "kind": "audio",
+   "duration": 196,
+   "views": 5657,
+   "likes": 93,
+   "date": "2022-01-27",
+   "source": "feature"
+  },
+  {
+   "id": "3T1raDL6ik4",
+   "title": "Playerrways - Designer Mixin Ft. Day3 (Official Music Video)",
+   "song": "Designer Mixin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "DkVizuals",
+   "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
+   "kind": "video",
+   "duration": 161,
+   "views": 7777,
+   "likes": 197,
+   "date": "2022-01-17",
+   "source": "feature"
+  },
+  {
+   "id": "ytSe7DIM9GI",
+   "title": "Day3 - Cash For Gold",
+   "song": "Cash For Gold",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 89,
+   "views": 111,
+   "likes": 1,
+   "date": "2021-12-31",
+   "source": "release"
+  },
+  {
+   "id": "BUTS5cm1Ris",
+   "title": "Day3 - Lay Down (feat. UchieBoy & JuneBoy3K)",
+   "song": "Lay Down",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy",
+    "JuneBoy3K"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 107,
+   "views": 82,
+   "likes": 4,
+   "date": "2021-12-31",
+   "source": "release"
+  },
+  {
+   "id": "LTzaqTiK96g",
+   "title": "Day3 - Been Doing This",
+   "song": "Been Doing This",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 114,
+   "views": 199,
+   "likes": 7,
+   "date": "2021-12-30",
+   "source": "release"
+  },
+  {
+   "id": "94gtyU7uJb8",
+   "title": "Day3 - Hashtag",
+   "song": "Hashtag",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 96,
+   "views": 402,
+   "likes": 7,
+   "date": "2021-12-30",
+   "source": "release"
+  },
+  {
+   "id": "cdVeu5cnjtk",
+   "title": "Day3 - Fools Gold FreeStyle",
+   "song": "Fools Gold FreeStyle",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 105,
+   "views": 62,
+   "likes": 2,
+   "date": "2021-12-28",
+   "source": "release"
+  },
+  {
+   "id": "k_OgODXSJoo",
+   "title": "Day3 - 1 Bkitch (feat. AsmDaBkopster & JuneBoy3K)",
+   "song": "1 Bkitch",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "AsmDaBkopster",
+    "JuneBoy3K"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 161,
+   "views": 909,
+   "likes": 12,
+   "date": "2021-12-27",
+   "source": "release"
+  },
+  {
+   "id": "PaVixfp5Cys",
+   "title": "DAY3 - Chosen One (LongLiveBuecc) (Official Music Video)",
+   "song": "Chosen One",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "DkVizuals",
+   "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
+   "kind": "video",
+   "duration": 88,
+   "views": 3884,
+   "likes": 92,
+   "date": "2021-12-21",
+   "source": "feature"
+  },
+  {
+   "id": "8Rl-hSCjd48",
+   "title": "S5 (Feat. HEEMBEEZY) - Fucc Life (Official Music Video) Dir. JoJoBuzz",
+   "song": "Fucc Life",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "HEEMBEEZY"
+   ],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 153,
+   "views": 1717688,
+   "likes": 14237,
+   "date": "2021-12-18",
+   "source": "feature"
+  },
+  {
+   "id": "olqpLyXopw4",
+   "title": "S5 - 24th to 32nd Ft. TC4 (Official Music Video)",
+   "song": "24th to 32nd",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "TC4"
+   ],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 248,
+   "views": 334117,
+   "likes": 4941,
+   "date": "2021-11-15",
+   "source": "feature"
+  },
+  {
+   "id": "MiorY2eFE58",
+   "title": "PLAYERRWAYS - It's Regular (feat. Day3)",
+   "song": "It's Regular",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PLAYERRWAYS",
+   "channelUrl": "https://www.youtube.com/channel/UCOkA0-MZH9gfx1MQ2Gu1YTA",
+   "kind": "audio",
+   "duration": 170,
+   "views": 1382,
+   "likes": 28,
+   "date": "2021-11-14",
+   "source": "feature"
+  },
+  {
+   "id": "RIsVnHY7xKc",
+   "title": "S5 - PookaVille Ft. R3 Da Chilliman (official Music Video)",
+   "song": "PookaVille",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 Da Chilliman"
+   ],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 195,
+   "views": 1045830,
+   "likes": 9408,
+   "date": "2021-11-05",
+   "source": "feature"
+  },
+  {
+   "id": "ToaETM7iWnU",
+   "title": "S5 - Hood Trophy Ft. R3 DA CHILLIMAN (Official Music Video)",
+   "song": "Hood Trophy",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [
+    "R3 DA CHILLIMAN"
+   ],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 189,
+   "views": 587833,
+   "likes": 8754,
+   "date": "2021-10-12",
+   "source": "feature"
+  },
+  {
+   "id": "ZZdxgYhpkx8",
+   "title": "S5 - Cancel Christmas (Official Music Video)",
+   "song": "Cancel Christmas",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 206,
+   "views": 327391,
+   "likes": 4783,
+   "date": "2021-09-27",
+   "source": "feature"
+  },
+  {
+   "id": "OJLgWqvdsIs",
+   "title": "PLAYERRWAYS - Where Was U At Ft. DAY3 (Official Music Video)",
+   "song": "Where Was U At",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "DAY3"
+   ],
+   "channel": "DkVizuals",
+   "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
+   "kind": "video",
+   "duration": 115,
+   "views": 17995,
+   "likes": 457,
+   "date": "2021-09-10",
+   "source": "feature"
+  },
+  {
+   "id": "ZxC-NwIuw5Q",
+   "title": "S5 - Free Grimey Dawg (Official Music Video)",
+   "song": "Free Grimey Dawg",
+   "artists": [
+    "stoneda5th"
+   ],
+   "feat": [],
+   "channel": "Strictly Legendary",
+   "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
+   "kind": "video",
+   "duration": 184,
+   "views": 404598,
+   "likes": 4589,
+   "date": "2021-09-01",
+   "source": "feature"
+  },
+  {
+   "id": "GgdDvEj7Q8k",
+   "title": "PLAYERRWAYS - WHATCHUWANT Ft. DAY3 (Official Music Video)",
+   "song": "WHATCHUWANT",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "DAY3"
+   ],
+   "channel": "DkVizuals",
+   "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
+   "kind": "video",
+   "duration": 188,
+   "views": 15862,
+   "likes": 392,
+   "date": "2021-08-01",
+   "source": "feature"
+  },
+  {
+   "id": "LW7scl4aLU0",
+   "title": "PLAYERRWAYS - Is U Gon Slide? (feat. Day3)",
+   "song": "Is U Gon Slide?",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Day3"
+   ],
+   "channel": "PLAYERRWAYS",
+   "channelUrl": "https://www.youtube.com/channel/UCOkA0-MZH9gfx1MQ2Gu1YTA",
+   "kind": "audio",
+   "duration": 181,
+   "views": 979,
+   "likes": 33,
+   "date": "2021-07-04",
+   "source": "feature"
+  },
+  {
+   "id": "YRzazhRi5p4",
+   "title": "Day3 - Beam Sliding",
+   "song": "Beam Sliding",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 98,
+   "views": 123,
+   "likes": 2,
+   "date": "2021-04-17",
+   "source": "release"
+  },
+  {
+   "id": "SlEUp7n-qIU",
+   "title": "Day3 - Pockets Empty",
+   "song": "Pockets Empty",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 104,
+   "views": 328,
+   "likes": 4,
+   "date": "2021-04-17",
+   "source": "release"
+  },
+  {
+   "id": "7qVAgU2mQzw",
+   "title": "Day3 - Guap Season (feat. UchieBoy)",
+   "song": "Guap Season",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 122,
+   "views": 33,
+   "likes": 0,
+   "date": "2021-04-17",
+   "source": "release"
+  },
+  {
+   "id": "2qvjpuG9Dc8",
+   "title": "Day3 - 32 Bars",
+   "song": "32 Bars",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 127,
+   "views": 423,
+   "likes": 11,
+   "date": "2021-04-17",
+   "source": "release"
+  },
+  {
+   "id": "2JUIYgjRzKg",
+   "title": "Day3 - SprayGround (feat. UchieBoy)",
+   "song": "SprayGround",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "UchieBoy"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 104,
+   "views": 134,
+   "likes": 3,
+   "date": "2021-04-17",
+   "source": "release"
+  },
+  {
+   "id": "UQgAw3H1v2c",
+   "title": "Day3 - June Madness (feat. TxnyNutty9)",
+   "song": "June Madness",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "TxnyNutty9"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 115,
+   "views": 2964,
+   "likes": 45,
+   "date": "2021-01-16",
+   "source": "release"
+  },
+  {
+   "id": "rsGUzGYJSY4",
+   "title": "Day3 - Loose Screw",
+   "song": "Loose Screw",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 77,
+   "views": 41,
+   "likes": 1,
+   "date": "2020-12-09",
+   "source": "release"
+  },
+  {
+   "id": "GEvMBNLdrZU",
+   "title": "Day3 - Smith & Wesson (feat. Chillimxn)",
+   "song": "Smith & Wesson",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Chillimxn"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 105,
+   "views": 478,
+   "likes": 7,
+   "date": "2020-11-30",
+   "source": "release"
+  },
+  {
+   "id": "AwB0wdA8pBY",
+   "title": "Day3 - No Sneak Dissin Feat. BlueStripChaserr (Official Music Video)",
+   "song": "No Sneak Dissin",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "BlueStripChaserr"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 109,
+   "views": 17165,
+   "likes": 368,
+   "date": "2020-11-09",
+   "source": "channel"
+  },
+  {
+   "id": "nvtytsWMwUU",
+   "title": "Day3 - Trench Lyfe (feat. Chillimxn)",
+   "song": "Trench Lyfe",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "Chillimxn"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 94,
+   "views": 165,
+   "likes": 2,
+   "date": "2020-10-23",
+   "source": "release"
+  },
+  {
+   "id": "nhkGLPs7y2w",
+   "title": "Day3 - Paper Route",
+   "song": "Paper Route",
+   "artists": [
+    "day3"
+   ],
+   "feat": [],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
+   "kind": "audio",
+   "duration": 120,
+   "views": 12,
+   "likes": 0,
+   "date": "2020-07-23",
+   "source": "release"
+  }
+ ]
+}

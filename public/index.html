@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com; frame-src https://www.youtube.com; img-src 'self' data: https://i.ytimg.com https://yt3.googleusercontent.com https://lh3.googleusercontent.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+  <!-- YouTube's embedded player refuses to play without a referrer. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>LA Trophies</title>
+  <meta name="description" content="420 Stoneda5th and Day3 songs from YouTube in one place, features included.">
+  <meta name="theme-color" content="#0f0f0f">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header id="top"></header>
+  <nav id="side" aria-label="Main"></nav>
+  <div id="scrim" hidden></div>
+  <main id="view" tabindex="-1"></main>
+  <section id="stage" aria-label="Player" hidden>
+    <div id="frame"><div id="yt"></div></div>
+    <div id="stage-error" hidden></div>
+    <div id="mini-bar"></div>
+  </section>
+  <nav id="tabs" aria-label="Main (mobile)"></nav>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <noscript>LA Trophies needs JavaScript to run.</noscript>
+</body>
+</html>
