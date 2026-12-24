@@ -12,13 +12,14 @@ const MEANS = {
   'put money on his books': 'Put money in his jail account',
   'hop out the whip': 'Hop out of the car',
   'they block': 'Their block',
-  'I’m a trophy': 'I’m a top dawg where I’m from',
-  'im a big trophy cuz': 'I’m a top dawg where I’m from cuz',
-  'you know I been a trophy': 'You know I been a top dawg where I’m from',
-  'we some trophies': 'We some top dawgs where we’re from',
+  'I’m a trophy': 'I’m a top dawg who earned respect where I’m from',
+  'im a big trophy cuz': 'I’m a top dawg who earned respect where I’m from cuz',
+  'you know I been a trophy': 'You know I been a top dawg who earned respect where I’m from',
+  'we some trophies': 'We some top dawgs who earned respect in the hood',
+  'he a trophy': 'He’s a top dawg who earned respect in the hood',
 };
 // Ordinary lines have to come back untouched.
-const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year'];
+const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case'];
 let bad = 0;
 const expect = (line, want) => { const got = decode(line).lines[0].plain; if (got !== want) { bad += 1; console.log(`${line}\n  wanted ${want}\n  got    ${got}`); } };
 Object.entries(MEANS).forEach(([line, want]) => expect(line, want));
