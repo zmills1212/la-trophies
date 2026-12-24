@@ -7,6 +7,7 @@
               alt             another thing it can mean
               means           what to show as the meaning, when the plain words don't explain it
    Spelling is loose (sticc = stick, sliding = slidin, ops = opps): see word() in decode.js.
+   Much of it is figures of speech, often from sports: dribble, then shoot, then score.
    Only add what you're sure of. A missing word is better than a wrong one. */
 export const TOPICS = { jail: 'Jail and police', attack: 'Attacks', guns: 'Guns', enemy: 'Enemies', crew: 'Friends and crew', money: 'Money and robbery', drugs: 'Drugs', cars: 'Cars', style: 'Style', talk: 'Everyday talk' };
 export const DANGER = ['attack', 'guns', 'enemy'];
@@ -26,6 +27,7 @@ export const SLANG = [
   ['jail', 'Money paid to get out of jail until trial.', { 'bail|bond out': 'pay to get out of jail', 'bailed|bonded out': 'paid to get out of jail', 'bailed|bonded _ out': 'paid to get $1 out of jail' }],
   ['jail', 'Charged with a crime.', { 'caught a case': 'got charged with a crime', 'catch a case': 'get charged with a crime', 'fightin a|that|my|the case': 'fighting criminal charges in court', 'fight a|that|my|the case': 'fight criminal charges in court', 'beat the|that|my case': 'got the charges dropped' }],
   ['jail', 'Hiding from the police.', { 'on the run': 'hiding from the police' }],
+  ['jail', 'Running from the police, over gates and fences.', { 'hittin gates|fences': 'running from the police', 'hit|hop gates|fences': 'run from the police', 'hop|hopped a|the|them gate|gates|fence|fences': 'run from the police', 'hoppin gates|fences': 'running from the police' }],
   ['jail', 'Out of jail but still watched by the court, on probation or parole.', { 'on papers|paper': 'on probation or parole' }],
   ['jail', 'Home from prison.', { 'touched down': 'got home from jail', 'first day out': 'first day out of jail', 'fresh out': 'just out of jail' }, { alt: '“Touched down” can also just mean landed somewhere' }],
   ['jail', 'A law used to charge a whole crew at once.', { 'rico': 'a case against the whole crew' }],
@@ -46,6 +48,11 @@ export const SLANG = [
   ['attack', 'Come at someone aggressively.', { 'run|runnin up on': 'rush at', 'ran up on': 'rushed at' }],
   ['attack', 'Drive up on someone to attack them.', { 'pull|pullin up on': 'drive up on', 'pulled up on': 'drove up on' }, { when: 'danger', alt: 'just visit' }],
   ['attack', 'Walk up on someone with a gun.', { 'boogie|boogiein|boogyin down on': 'walk up with a gun on', 'boogied down on': 'walked up with a gun on', 'boogie|boogiein|boogyin down !(bronx|productions)': 'walk up on them with a gun', 'boogied down': 'walked up on them with a gun' }, { alt: 'dance' }],
+  ['attack', 'Walk up on someone with a gun, ready to shoot. A basketball figure of speech: you dribble up, then you shoot.', { 'dribble|dribblin up|down on': 'walk up, gun ready to shoot, on', 'dribbled up|down on': 'walked up, gun ready to shoot, on', 'dribble|dribblin up|down': 'walk up on them with a gun, ready to shoot', 'dribbled up|down': 'walked up on them with a gun, ready to shoot', 'keep your|my|a|the dribble': 'stay ready to walk up and shoot' }, { alt: 'dribbling a real basketball' }],
+  ['attack', 'Walk up on someone with a gun, ready to shoot.', { 'dribble !(the|a)': 'walk up ready to shoot', 'dribblin !(the|a)': 'walking up ready to shoot' }, { when: 'danger' }],
+  ['attack', 'Kill a rival gang member. A figure of speech from sports, like putting points on the board.', { 'up|uppin|run|runnin up? the score': 'kill another rival', 'upped the score': 'killed another rival', '(tryin|willin|ready|finna|gon|gonna|goin|tryna|here) to? score !(a|some|points|in|tickets|goals|touchdowns)': 'to kill a rival', 'score|scorin on them|opps': 'kill rivals', 'scored on them|opps': 'killed rivals' }, { alt: 'score points in a real game' }],
+  ['attack', 'Kill a rival gang member.', { 'score': 'kill a rival', 'scored': 'killed a rival', 'scorin': 'killing rivals' }, { when: 'danger', alt: 'score points in a real game' }],
+  ['attack', 'Chase someone down with a gun.', { 'hawk _ down': 'chase $1 down with a gun', 'hawkin _ down': 'chasing $1 down with a gun', 'hawked _ down': 'chased $1 down with a gun', 'hawkdown|hawkdowns': 'chasing someone down with a gun', 'hawk down|downs': 'chase someone down with a gun' }],
   ['attack', 'Lose your nerve and freeze when it’s time to shoot.', { 'choke': 'get scared when it’s time to shoot', 'choked': 'got scared when it was time to shoot', 'chokin': 'getting scared when it’s time to shoot', 'freeze up': 'get scared when it’s time to shoot' }, { when: 'danger' }],
   ['talk', 'Get nervous and mess up at the big moment.', { 'choke !(on|him|her|them|me|you|out|hold|up)': 'get nervous and mess up', 'choked !(on|him|her|them|me|you|out|up)': 'got nervous and messed up' }],
   ['attack', 'Caught off guard, without protection.', { 'lackin': 'off guard', 'slippin': 'off guard', 'caught _ lackin|slippin': 'caught $1 off guard', 'catch _ lackin|slippin': 'catch $1 off guard' }],
@@ -75,6 +82,7 @@ export const SLANG = [
 
   /* ---------- guns ---------- */
   ['guns', 'A gun.', { 'the|my|that|a|his|your stick (up|out|on|in|with|got|and|for|when)': 'the gun', '(with|got|grab|grabbed|tote|totin|up|clutch|clutchin|bring|brought|hold|holdin) the|my|that|a stick': 'a gun', 'the|my|that|a|his pole': 'the gun', 'blick|blicky': 'gun', 'blicks|blickys': 'guns', 'the strap': 'the gun', 'the|my burner|iron|heater|hammer': 'the gun', '(got|with|bring|brought|tote|totin) the|that|my heat': 'a gun', 'the|my|them|our sticks|poles': 'the guns' }],
+  ['guns', 'Carrying a gun, tucked out of sight.', { 'known to|2 tuck': 'known to carry a gun', '(keep|got|had|keepin) it|one tucked': 'a gun hidden on me' }],
   ['guns', 'A Glock, a common handgun.', { 'glizzy': 'Glock handgun', 'glizzies': 'Glock handguns', 'glock': 'Glock handgun', 'glocks': 'Glock handguns', 'gen 5|4|five|four': 'newer Glock handgun' }],
   ['guns', 'A Smith & Wesson handgun.', { 'smith and? wesson': 'Smith & Wesson handgun', '(my|the|a) smith': 'handgun' }],
   ['guns', 'Carrying a gun.', { 'strapped up?': 'carrying a gun', 'on my hip': 'on my side, meaning a gun', 'totin': 'carrying', 'tote': 'carry', 'heated up': 'carrying guns', 'poled up': 'carrying guns' }],
@@ -92,6 +100,7 @@ export const SLANG = [
   /* ---------- enemies ---------- */
   ['enemy', 'Enemies: people from a rival crew. Short for opposition.', { 'the|them|these opps': 'the enemies', 'opps': 'enemies', 'opp': 'enemy', 'opp block|blocks|hood': 'enemy street', 'oppas': 'enemies' }],
   ['enemy', 'The street the enemy hangs out on.', { 'they|his block': 'the enemy’s block', 'they|his hood': 'the enemy’s neighborhood', 'they|his side|spot|trap|trenches': 'the enemy’s area' }, { when: 'danger', alt: 'any street' }],
+  ['enemy', 'In a rival gang’s area, where you’re not supposed to be. A figure of speech from sports.', { 'out of|outta bounds': 'in enemy territory' }, { alt: 'over the line in a real game' }],
   ['enemy', 'Someone who tells the police.', { 'snitch': 'someone who tells the police', 'snitches': 'people who tell the police', 'snitchin': 'telling the police', 'snitched': 'told the police', 'rat !(race)': 'someone who tells the police', 'rats': 'people who tell the police', 'ratted': 'told the police', 'tellin on': 'reporting', 'told on': 'reported', 'took the stand': 'testified in court', 'paperwork (on)': 'court papers proving someone talked' }],
   ['enemy', 'Someone fake or cowardly.', { 'buster': 'coward', 'busters': 'cowards', 'bitch|hoe made|ass guy|nga|ngas': 'coward' }],
   ['enemy', 'An easy target.', { 'sweet (lick|guy|nga|ngas)': 'easy', '(ain’t|not|think|look|too) sweet': 'an easy target' }, { when: 'danger' }],
@@ -120,6 +129,7 @@ export const SLANG = [
   ['money', 'New hundred-dollar bills, named for their blue strip.', { 'blue face|faces|strip|strips|cheese|hundreds|benjamins': 'hundred-dollar bills', 'hunnid|hunnids': 'hundred', 'benjamins|benjis|benji': 'hundred-dollar bills' }],
   ['money', 'Breaking into houses to steal.', { 'flock|flockin': 'break into houses', 'flocked': 'broke into houses', 'flocker': 'burglar', 'flockers': 'burglars', 'kick|kickin doors|does|door': 'break into houses', 'kick|kickin in|down doors|does': 'break into houses' }],
   ['money', 'A robbery or other fast way to get money.', { 'hit|hittin a|that|the? lick|licks': 'pull off a robbery', 'a|the|that lick': 'the robbery', 'licks': 'robberies', 'hit a|the? stain|stains': 'rob someone', 'stick up|ups !(for|to)': 'armed robbery', 'smash|smashin and grab': 'break in and steal' }],
+  ['money', 'A disrespectful name for an Asian person, usually someone picked out to rob.', { 'ling ling': 'an Asian person they plan to rob' }],
   ['money', 'Take someone’s things by force.', { 'run his|they|them|your|that pockets|chain|jewelry|shoes|watch': 'rob them', 'run that|it (or|before|boy)': 'hand it over', 'took his chain': 'robbed him', 'jack|jackin him|them|for': 'rob', 'jacked': 'robbed' }],
   ['money', 'Trick people out of money.', { 'finesse': 'trick', 'finessin': 'tricking people', 'finessed': 'tricked', 'jugg|juggin': 'hustle', 'scammin': 'stealing with fake cards or tricks', 'swipin|swipe (cards|a|the|them)': 'using stolen cards' }],
   ['money', 'Make a lot of money.', { 'run|runnin it up': 'make a lot of money', 'ran it up': 'made a lot of money', 'get|gettin to it': 'make money', 'in my bag': 'at my best', '!(slow|in|the) motion': 'money and influence', 'up a|bout|another band|bands|rack|racks': 'richer by thousands' }],
@@ -150,6 +160,8 @@ export const SLANG = [
   ['talk', 'Come over, or show up.', { 'pull|pullin up': 'come over', 'pulled up': 'showed up', 'tap in': 'get in touch', 'tapped in': 'connected', 'pop|poppin out': 'show up' }],
   ['talk', 'What’s going on?', { 'what’s poppin|crackin|brackin': 'what’s going on', 'it’s crackin|brackin|poppin|lit|up': 'it’s on', 'poppin': 'busy and exciting' }],
   ['talk', 'Attention from other people.', { 'clout': 'attention', 'clout chasin|chaser|chasers': 'doing it for attention' }],
+  ['talk', 'Short for location, usually where someone can be found.', { 'the lo': 'the location', '(his|they|your|my|that) lo': 'location' }],
+  ['talk', 'Be cool and don’t act out of character.', { 'move|act|stay|keep it? cordial|cordially': 'be cool and don’t act out of character', 'movin|actin|stayin cordial': 'being cool and not acting out of character' }],
   ['talk', 'Talk things over.', { 'chop|choppin it up': 'talk' }],
   ['talk', 'Agreed, or for sure.', { 'fasho|fashow': 'for sure', 'say less': 'I understand, no need to explain', '^ on me !(_)': 'I promise' }],
   ['talk', 'A girlfriend, or a woman he’s seeing.', { 'my bm|baby mama': 'the mother of my child', 'bm': 'mother of his child', 'thot|thots': 'woman who sleeps around', 'shawty': 'girl', 'snow bunny|bunnies': 'white woman' }],

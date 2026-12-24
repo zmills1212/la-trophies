@@ -21,6 +21,15 @@ const MEANS = {
   'pour the deuce': 'Drink two ounces of codeine syrup',
   'hit they blocc': 'Go shoot up the enemy’s block',
   'is u gon slide?': 'Is u going to go attack them?',
+  'up da score': 'Kill another rival',
+  'they tryin to score': 'They tryin to kill a rival',
+  'known 2 tucc': 'Known to carry a gun',
+  'he got caught out of bounds': 'He got caught in enemy territory',
+  'we had the lo': 'We had the location',
+  'we was hittin gates': 'We was running from the police',
+  'dribble down on the opps': 'Walk up, gun ready to shoot, on the enemies',
+  'you better move cordial': 'You better be cool and don’t act out of character',
+  'hawk him down': 'Chase him down with a gun',
   'pour a deuce': 'Drink two ounces of codeine syrup',
   'we boogied down on them': 'We walked up with a gun on them',
   'boogie down': 'Walk up on them with a gun',
@@ -30,7 +39,7 @@ const MEANS = {
   'he a trophy': 'He’s a top dawg who earned respect in the hood',
 };
 // Ordinary lines have to come back untouched.
-const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop'];
+const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop', 'Dribble the ball up the court', 'What’s the score of the game', 'Keep it on the low', 'Hit the gate button', 'I’m trying to score a touchdown'];
 let bad = 0;
 const expect = (line, want) => { const got = decode(line).lines[0].plain; if (got !== want) { bad += 1; console.log(`${line}\n  wanted ${want}\n  got    ${got}`); } };
 Object.entries(MEANS).forEach(([line, want]) => expect(line, want));
