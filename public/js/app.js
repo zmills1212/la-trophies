@@ -5,6 +5,7 @@ import * as views from './views.js';
 import * as player from './player.js';
 import * as act from './actions.js';
 import * as hud from './hud.js';
+import { decoderPage } from './decoder.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
@@ -30,6 +31,7 @@ function resolve() {
     case 'channel': return views.channel(arg, params, go);
     case 'album': return views.album(arg);
     case 'playlist': return views.playlist(arg);
+    case 'decoder': return decoderPage();
     case 'history': return views.history();
     case 'watch-later': return views.watchLaterPage();
     case 'library': return views.library();
@@ -151,12 +153,12 @@ const at = (path) => herePath() === path;
 const navLink = (href, name, label) => h('a', { href, 'aria-current': at(href) ? 'page' : null }, icon(name, at(href) && name === 'home'), h('span', {}, label));
 function drawSide() {
   $('side').replaceChildren(
-    h('div', { class: 'group' }, navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), h('span', { class: 'only-mini' }, navLink('/library', 'you', 'You'))),
+    h('div', { class: 'group' }, navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/decoder', 'decode', 'Decoder'), h('span', { class: 'only-mini' }, navLink('/library', 'you', 'You'))),
     h('div', { class: 'group wide' }, h('a', { class: 'heading', href: '/library' }, 'You'), navLink('/history', 'history', 'History'), navLink('/watch-later', 'clock', 'Watch later'), me.playlists.map((p) => navLink(`/playlist/${p.id}`, 'playlist', p.title))),
     h('div', { class: 'group wide' }, h('p', { class: 'heading' }, 'Artists'), db.artists.map((a) => h('a', { href: `/channel/${a.id}`, 'aria-current': at(`/channel/${a.id}`) ? 'page' : null }, h('img', { src: a.avatar, alt: '', width: 24, height: 24 }), h('span', {}, a.name)))),
     h('div', { class: 'group wide' }, h('p', { class: 'heading' }, 'Latest albums'), [...db.albums].sort((a, b) => b.year - a.year).slice(0, 5).map((a) => navLink(`/album/${a.id}`, 'album', a.title))),
     h('p', { class: 'fine wide' }, 'A fan-made player. All songs stream from YouTube and belong to their owners.'));
-  $('tabs').replaceChildren(navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/library', 'you', 'You'));
+  $('tabs').replaceChildren(navLink('/', 'home', 'Home'), navLink('/trending', 'trending', 'Trending'), navLink('/decoder', 'decode', 'Decoder'), navLink('/library', 'you', 'You'));
 }
 function toggleSide() {
   if (page.slot || innerWidth < 1200) document.body.classList.toggle('drawer');

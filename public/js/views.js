@@ -3,6 +3,7 @@ import * as store from './store.js';
 import { db, byId, artistById, albumById, albumOf, me } from './store.js';
 import * as act from './actions.js';
 import { now } from './player.js';
+import { decodeHere } from './decoder.js';
 
 /* ---------- pieces ---------- */
 const watchUrl = (id, list) => `/watch?v=${id}${list ? `&list=${encodeURIComponent(list)}` : ''}`;
@@ -374,7 +375,7 @@ export function watch(params, go, playNext) {
       return next[0] ? playNext(watchUrl(next[0].id)) : null;
     },
     node: h('div', { class: 'watch' }, slot,
-      h('div', { class: 'primary-col' }, h('h1', { class: 'watch-title' }, t.title), h('div', { class: 'watch-bar' }, owner, actions), info),
+      h('div', { class: 'primary-col' }, h('h1', { class: 'watch-title' }, t.title), h('div', { class: 'watch-bar' }, owner, actions), info, decodeHere()),
       upNext),
   };
 }

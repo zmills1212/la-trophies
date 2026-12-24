@@ -47,6 +47,7 @@ const PATHS = {
   expand: 'M5 10V5h5M19 14v5h-5M5 5l6 6M19 19l-6-6',
   keyboard: 'M3 7h18v10H3zM7 11v.01M11 11v.01M15 11v.01M8 14h8',
   back: 'M19 12H5M11 6l-6 6 6 6',
+  decode: 'M4 5h16v11h-8l-4 4v-4H4zM8 9h8M8 12h5',
 };
 const SVG = 'http://www.w3.org/2000/svg';
 export function icon(name, filled) {
