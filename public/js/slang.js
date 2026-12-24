@@ -2,7 +2,7 @@
    Patterns:  a|b  either word      word?  optional      _  any one word ($1, $2 in the plain words; $0 is the phrase as typed)
               (a|b) at either end   that word must be there, but isn't part of the phrase
               !(a|b) at either end  that word must not be there
-              ^  start of the line
+              ^  start of the line      name-k  a name with a capital K on the end, like BoogieWorldK
    Options:   when: 'danger'  only when the lines around it are about guns, attacks or enemies
               alt             another thing it can mean
               means           what to show as the meaning, when the plain words don't explain it
@@ -25,6 +25,7 @@ export const SLANG = [
   ['jail', 'The outdoor area of a prison.', { 'on the yard': 'in the prison yard' }],
   ['jail', 'The account a prisoner buys food and supplies from.', { 'on his books': 'in his jail account', 'on my books': 'in my jail account', 'on bro books': 'in my friend’s jail account' }],
   ['jail', 'Money paid to get out of jail until trial.', { 'bail|bond out': 'pay to get out of jail', 'bailed|bonded out': 'paid to get out of jail', 'bailed|bonded _ out': 'paid to get $1 out of jail' }],
+  ['jail', 'Say nothing to the police. It comes from the Fifth Amendment, the right to stay silent.', { 'play|plead|take the fifth|5th': 'stay quiet with the police', 'playin|pleadin|takin the fifth|5th': 'staying quiet with the police', 'pled|pleaded|took|played the fifth|5th': 'stayed quiet with the police' }],
   ['jail', 'Charged with a crime.', { 'caught a case': 'got charged with a crime', 'catch a case': 'get charged with a crime', 'fightin a|that|my|the case': 'fighting criminal charges in court', 'fight a|that|my|the case': 'fight criminal charges in court', 'beat the|that|my case': 'got the charges dropped' }],
   ['jail', 'Hiding from the police.', { 'on the run': 'hiding from the police' }],
   ['jail', 'Running from the police, over gates and fences.', { 'hittin gates|fences': 'running from the police', 'hit|hop gates|fences': 'run from the police', 'hop|hopped a|the|them gate|gates|fence|fences': 'run from the police', 'hoppin gates|fences': 'running from the police' }],
@@ -52,6 +53,11 @@ export const SLANG = [
   ['attack', 'Walk up on someone with a gun, ready to shoot.', { 'dribble !(the|a)': 'walk up ready to shoot', 'dribblin !(the|a)': 'walking up ready to shoot' }, { when: 'danger' }],
   ['attack', 'Kill a rival gang member. A figure of speech from sports, like putting points on the board.', { 'up|uppin|run|runnin up? the score': 'kill another rival', 'upped the score': 'killed another rival', '(tryin|willin|ready|finna|gon|gonna|goin|tryna|here) to? score !(a|some|points|in|tickets|goals|touchdowns)': 'to kill a rival', 'score|scorin on them|opps': 'kill rivals', 'scored on them|opps': 'killed rivals' }, { alt: 'score points in a real game' }],
   ['attack', 'Kill a rival gang member.', { 'score': 'kill a rival', 'scored': 'killed a rival', 'scorin': 'killing rivals' }, { when: 'danger', alt: 'score points in a real game' }],
+  ['attack', 'Shoot or kill someone.', { 'spank|smack him|them|opps': 'shoot them', 'spanked|smacked him|them|opps': 'shot them', '(get|got|gettin) spanked|smacked': 'shot' }, { alt: 'just hit someone' }],
+  ['attack', 'Shoot or kill someone.', { 'spank': 'shoot', 'spanked': 'shot', 'spankin': 'shooting', 'smack': 'shoot', 'smacked': 'shot', 'smackin': 'shooting' }, { when: 'danger', alt: 'just hit someone' }],
+  ['attack', 'Always putting pressure on a rival who comes into their territory, and never letting it slide.', { 'never|not|ain’t givin|give no|out? passes': 'never letting a rival slide', 'don’t give no|out? passes': 'never let a rival slide', 'no passes': 'no rival gets let off', 'give|gave him|them a pass': 'let them off the hook' }],
+  ['attack', 'A trip into enemy territory.', { 'field trip': 'trip into enemy territory', 'field trips': 'trips into enemy territory' }, { alt: 'a school trip' }],
+  ['attack', 'Go back around to attack again.', { 'double|doublin back': 'go back around to attack again', 'doubled back': 'went back around to attack again' }, { alt: 'just turn around' }],
   ['attack', 'Chase someone down with a gun.', { 'hawk _ down': 'chase $1 down with a gun', 'hawkin _ down': 'chasing $1 down with a gun', 'hawked _ down': 'chased $1 down with a gun', 'hawkdown|hawkdowns': 'chasing someone down with a gun', 'hawk down|downs': 'chase someone down with a gun' }],
   ['attack', 'Lose your nerve and freeze when it’s time to shoot.', { 'choke': 'get scared when it’s time to shoot', 'choked': 'got scared when it was time to shoot', 'chokin': 'getting scared when it’s time to shoot', 'freeze up': 'get scared when it’s time to shoot' }, { when: 'danger' }],
   ['talk', 'Get nervous and mess up at the big moment.', { 'choke !(on|him|her|them|me|you|out|hold|up)': 'get nervous and mess up', 'choked !(on|him|her|them|me|you|out|up)': 'got nervous and messed up' }],
@@ -102,12 +108,17 @@ export const SLANG = [
   ['enemy', 'The street the enemy hangs out on.', { 'they|his block': 'the enemy’s block', 'they|his hood': 'the enemy’s neighborhood', 'they|his side|spot|trap|trenches': 'the enemy’s area' }, { when: 'danger', alt: 'any street' }],
   ['enemy', 'In a rival gang’s area, where you’re not supposed to be. A figure of speech from sports.', { 'out of|outta bounds': 'in enemy territory' }, { alt: 'over the line in a real game' }],
   ['enemy', 'Someone who tells the police.', { 'snitch': 'someone who tells the police', 'snitches': 'people who tell the police', 'snitchin': 'telling the police', 'snitched': 'told the police', 'rat !(race)': 'someone who tells the police', 'rats': 'people who tell the police', 'ratted': 'told the police', 'tellin on': 'reporting', 'told on': 'reported', 'took the stand': 'testified in court', 'paperwork (on)': 'court papers proving someone talked' }],
+  ['enemy', 'A K on the end of a name is for “killer”: they’re against that group, or have killed someone from it.', { 'name-k': '$0', 'boogieworldk': '$0' }, { means: 'against that group, or has killed someone from it' }],
   ['enemy', 'Someone fake or cowardly.', { 'buster': 'coward', 'busters': 'cowards', 'bitch|hoe made|ass guy|nga|ngas': 'coward' }],
   ['enemy', 'An easy target.', { 'sweet (lick|guy|nga|ngas)': 'easy', '(ain’t|not|think|look|too) sweet': 'an easy target' }, { when: 'danger' }],
   ['enemy', 'Pretending to be friendly.', { 'snake': 'fake friend', 'snakes': 'fake friends', 'switched up': 'turned on us', 'switch up': 'turn on us', 'switched sides': 'joined the other side' }],
 
   /* ---------- friends and crew ---------- */
   ['crew', 'A set of the East Coast Crips in Los Angeles, from 62nd Street. “Deuce” is the two in six-two.', { '!(pour|pourin|poured|sip|sippin|drink|drinkin) the deuce': 'the 62nd Street East Coast Crips', 'six deuce': '62nd Street East Coast Crips', '(the|from|on) six two': '62nd Street East Coast Crips', '(the|from|on) 62|62nd': '62nd Street East Coast Crips' }, { alt: 'two ounces of codeine syrup, in a line about drinking' }],
+  ['crew', 'The late LA rapper Drakeo the Ruler’s rap group. He got the name from Stinkmeaner, a character in the cartoon The Boondocks.', { 'the? stinc team|teams': 'Drakeo the Ruler’s rap group', 'stincteam': 'Drakeo the Ruler’s rap group' }],
+  ['crew', 'Stinkmeaner is a mean old man in the cartoon The Boondocks. Drakeo the Ruler got the name of his rap group, the Stinc Team, from him.', { 'stincmeaner|stinkmeaner|stincmeaners|stinkmeaners': '$0' }, { means: 'the Boondocks character behind the name Stinc Team' }],
+  ['crew', 'Making an E with your hand for the East Coast Crips.', { 'e’s|es|ez up': 'throw up an E for East Coast' }],
+  ['crew', 'A well-known gang territory in Moreno Valley, California.', { 'dorner st|street|block': 'the Dorner area in Moreno Valley' }],
   ['crew', 'Short for “promote the violence”.', { 'ptv': 'promote the violence' }],
   ['crew', 'A label you earn. They’ve done things people in their hood or city respect enough to call them a trophy, so they’re a top dawg there.', { '(i’m|i|me|am|been|myself) a|the? big|real|certified? trophy !(wife|case|room|shop)': 'a top dawg who earned respect where I’m from', '(he|he’s|she|she’s|you|you’re|bro|homie|cuz) a|the big|real|certified? trophy !(wife|case|room|shop)': 'a top dawg who earned respect in the hood', '(we|we’re|us|are|they|they’re|some) big|real? trophies': 'top dawgs who earned respect in the hood' }, { alt: 'they’ve killed someone from a rival gang, when it’s about being a trophy for a specific gang' }],
   ['crew', 'Tied to a specific gang, it often means they’ve killed someone from the other side for it.', { 'a|the? trophy from|for the|my|our|that|his set|gang|hood|turf|deuce|block': 'a top dawg in the gang, often for killing a rival' }],

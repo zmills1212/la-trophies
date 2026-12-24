@@ -30,6 +30,16 @@ const MEANS = {
   'dribble down on the opps': 'Walk up, gun ready to shoot, on the enemies',
   'you better move cordial': 'You better be cool and don’t act out of character',
   'hawk him down': 'Chase him down with a gun',
+  'smack them': 'Shoot them',
+  'never giving passes': 'Never letting a rival slide',
+  'we took a field trip': 'We took a trip into enemy territory',
+  'we doubled bacc': 'We went back around to attack again',
+  'E’z up': 'Throw up an E for East Coast',
+  'BoogieWorldK': 'BoogieWorldK',
+  'I play the fifth': 'I stay quiet with the police',
+  'Dorner st': 'The Dorner area in Moreno Valley',
+  'Stincmeaners': 'Stincmeaners',
+  'free the stinc team': 'Free Drakeo the Ruler’s rap group',
   'pour a deuce': 'Drink two ounces of codeine syrup',
   'we boogied down on them': 'We walked up with a gun on them',
   'boogie down': 'Walk up on them with a gun',
@@ -39,7 +49,7 @@ const MEANS = {
   'he a trophy': 'He’s a top dawg who earned respect in the hood',
 };
 // Ordinary lines have to come back untouched.
-const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop', 'Dribble the ball up the court', 'What’s the score of the game', 'Keep it on the low', 'Hit the gate button', 'I’m trying to score a touchdown'];
+const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop', 'Dribble the ball up the court', 'What’s the score of the game', 'Keep it on the low', 'Hit the gate button', 'Smack your lips', 'He was fifth in line', 'OK then', 'I’m trying to score a touchdown'];
 let bad = 0;
 const expect = (line, want) => { const got = decode(line).lines[0].plain; if (got !== want) { bad += 1; console.log(`${line}\n  wanted ${want}\n  got    ${got}`); } };
 Object.entries(MEANS).forEach(([line, want]) => expect(line, want));
