@@ -47,6 +47,14 @@ const MEANS = {
   'he got stretched': 'He got killed',
   'free the PTVz': 'Free the PTV members',
   'like John Wall': 'Like John Wall',
+  'they tried to score with their eyes closed and threw an interception': 'They tried to kill a rival with their eyes closed from fear and got shot at instead',
+  'they poke and fall in': 'They break in through a window and rob the house',
+  'internet sliding': 'Acting tough online but never showing up',
+  'he a goblin': 'He’s a shooter with no mercy',
+  'I got a loose screw': 'I got a mind crazy enough to do anything',
+  'facetime for the opps': 'A shot to the face for the enemies',
+  'Rewind': 'Go back and attack again',
+  'GrandPedro Gang': 'The Grand Pedro gang',
   'pour a deuce': 'Drink two ounces of codeine syrup',
   'we boogied down on them': 'We walked up with a gun on them',
   'boogie down': 'Walk up on them with a gun',
@@ -56,7 +64,7 @@ const MEANS = {
   'he a trophy': 'He’s a top dawg who earned respect in the hood',
 };
 // Ordinary lines have to come back untouched.
-const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop', 'Dribble the ball up the court', 'What’s the score of the game', 'Keep it on the low', 'Hit the gate button', 'I’m fighting my demons', 'Stretch before you run', 'Smack your lips', 'He was fifth in line', 'OK then', 'I’m trying to score a touchdown'];
+const PLAIN = ['I can go to the store', 'Kick the can down the road', 'I choked on my food', 'He slid down the hill', 'Feel free to stop by', 'Stick to the plan', 'Four more years', 'Cuz I said so', 'Flip the light switch off', 'My cousin got a new case for his phone', 'She got the bag from the store', 'Stick up for yourself', 'Slow motion', 'Whip it up in the kitchen', 'We won a trophy last year', 'Put it in the trophy case', 'Boogie down on the dance floor', 'I’m six two and I hoop', 'Dribble the ball up the court', 'What’s the score of the game', 'Keep it on the low', 'Hit the gate button', 'Rewind the song', 'Let’s FaceTime later', 'He caught an interception in the game', 'I’m fighting my demons', 'Stretch before you run', 'Smack your lips', 'He was fifth in line', 'OK then', 'I’m trying to score a touchdown'];
 let bad = 0;
 const expect = (line, want) => { const got = decode(line).lines[0].plain; if (got !== want) { bad += 1; console.log(`${line}\n  wanted ${want}\n  got    ${got}`); } };
 Object.entries(MEANS).forEach(([line, want]) => expect(line, want));
