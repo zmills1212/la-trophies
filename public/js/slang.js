@@ -1,5 +1,5 @@
 /* The slang dictionary. Each entry is [topic, what it means, { pattern: plain words }, options].
-   Patterns:  a|b  either word      word?  optional      _  any one word ($1, $2 in the plain words)
+   Patterns:  a|b  either word      word?  optional      _  any one word ($1, $2 in the plain words; $0 is the phrase as typed)
               (a|b) at either end   that word must be there, but isn't part of the phrase
               !(a|b) at either end  that word must not be there
               ^  start of the line
@@ -90,6 +90,8 @@ export const SLANG = [
   ['enemy', 'Pretending to be friendly.', { 'snake': 'fake friend', 'snakes': 'fake friends', 'switched up': 'turned on us', 'switch up': 'turn on us', 'switched sides': 'joined the other side' }],
 
   /* ---------- friends and crew ---------- */
+  ['crew', 'Said about himself, it means he’s a top dawg where he’s from: his gang or his city.', { '(i’m|i|me|am|been|myself) a|the? big|real|certified? trophy': 'a top dawg where I’m from', '(we|we’re|us|are|some) big|real? trophies': 'top dawgs where we’re from' }, { alt: 'other things, depending on the line' }],
+  ['crew', 'When a rapper says it about himself, it means he’s a top dawg where he’s from. Said about anything else, it depends on the line.', { '!(won|win|winnin|wins|gold|championship|participation) trophy': 'trophy', '!(won|win|winnin|wins|gold|championship|participation) trophies': 'trophies' }, { means: 'has more than one meaning' }],
   ['crew', 'Close friends.', { 'the homies': 'my friends', 'homies': 'friends', 'the homie': 'my friend', 'homie': 'friend', 'the bros': 'my friends', 'the guys': 'my friends', 'the gang': 'my crew', 'my gang': 'my crew', 'gang gang': 'my crew', 'day ones|one': 'oldest friends' }],
   ['crew', 'Not one of our crew.', { 'ain’t|not gang': 'not one of us', 'gang line': 'the crew’s line' }],
   ['crew', 'What Crips call each other. It can also just mean friend, and in most lines “cuz” is short for “because”.', { 'what’s|wassup|sup|what’s up cuz': 'what’s up, friend', 'my|big|lil|dead cuz': 'my friend' }],
@@ -144,5 +146,6 @@ export const SLANG = [
 export const SMALL = {
   'finna': 'about to', 'bouta|boutta': 'about to', 'tryna': 'trying to', 'gon': 'going to', 'gonna': 'going to', 'i’mma|imma|ima': 'I’m going to', 'ion': 'I don’t', 'wanna': 'want to', 'gotta': 'have to', 'lil': 'little',
   'they (block|hood|set|homie|homies|friend|friends|crew|gang|mama|house|car|whip|street|side|own|money|chain|heads|head|face|faces|guns|gun)': 'their',
+  'won|win|winnin|wins a|the|that|another|some trophy|trophies': '$0', // a real trophy
   'he (a)': 'he’s', 'she (a)': 'she’s', 'my nga': 'my friend', 'my ngas': 'my friends', 'nga': 'guy', 'ngas': 'guys', 'out the (car|house|window|cut|trunk|way)': 'out of the',
 };

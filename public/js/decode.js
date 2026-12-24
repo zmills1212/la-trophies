@@ -1,7 +1,7 @@
 /* Turns a line of lyrics into plain English. No page code in here, so it can also run from the command line. */
 import { SLANG, SMALL, DANGER } from './slang.js';
 
-const SOUNDS_LIKE = { tha: 'the', da: 'the', dat: 'that', dis: 'this', dem: 'them', em: 'them', dey: 'they', wit: 'with', thru: 'through', ya: 'your', yo: 'your', op: 'opp', ops: 'opps', opts: 'opps', cuzz: 'cuz', cuh: 'cuz', homey: 'homie', homeboy: 'homie', homeboys: 'homies', homeys: 'homies', blicker: 'blicky', glizz: 'glizzy', wok: 'wock', wocc: 'wock', whats: 'what’s', wats: 'what’s', its: 'it’s', thats: 'that’s', aint: 'ain’t', dont: 'don’t', lit: 'lit' };
+const SOUNDS_LIKE = { tha: 'the', da: 'the', dat: 'that', dis: 'this', dem: 'them', em: 'them', dey: 'they', wit: 'with', im: 'i’m', thru: 'through', ya: 'your', yo: 'your', op: 'opp', ops: 'opps', opts: 'opps', cuzz: 'cuz', cuh: 'cuz', homey: 'homie', homeboy: 'homie', homeboys: 'homies', homeys: 'homies', blicker: 'blicky', glizz: 'glizzy', wok: 'wock', wocc: 'wock', whats: 'what’s', wats: 'what’s', its: 'it’s', thats: 'that’s', aint: 'ain’t', dont: 'don’t', lit: 'lit' };
 const KEEP_Z = new Set(['benz', 'blitz', 'jazz', 'spazz', 'spaz', 'cuz', 'quiz', 'buzz']);
 
 /* One spelling for every way a word gets written: Sticc, stick; slidin', sliding; homiez, homies. */
@@ -67,7 +67,7 @@ function scan(words, danger) {
       if (!m) continue;
       // The longest phrase wins, then the one that fits the mood, then the one with the stricter rule.
       const score = (m.end - i) * 100 + (p.entry?.when ? 10 : 0) + (p.before || p.after || p.start ? 1 : 0);
-      if (!best || score > best.score) best = { ...m, start: i, score, entry: p.entry, plain: p.plain.replace(/\$(\d)/g, (_, n) => m.blanks[n - 1]) };
+      if (!best || score > best.score) best = { ...m, start: i, score, entry: p.entry, plain: p.plain.replace(/\$(\d)/g, (_, n) => (n === '0' ? words.slice(i, m.end).map((x) => x.raw).join(' ') : m.blanks[n - 1])) };
     }
     if (best) { found.push(best); i = best.end; } else i += 1;
   }
@@ -75,7 +75,7 @@ function scan(words, danger) {
 }
 
 const tidy = (s) => {
-  const t = s.replace(/\s+/g, ' ').replace(/\b(a|an) (?=(the|my|an?) )/gi, '').replace(/\b(a|an|the) (?=someone)/gi, '').replace(/\bsome (?=thousands)/gi, '').replace(/\b(the|my) (?=\1 )/gi, '').replace(/\ba (?=[aeiou])/gi, (m) => (m === 'A ' ? 'An ' : 'an ')).replace(/\b(i)ts (?=(time|a|the|on|up|not|about|going)\b)/gi, '$1t’s ').replace(/\bi\b(?!\.)/g, 'I').trim();
+  const t = s.replace(/\s+/g, ' ').replace(/\b(a|an) (?=(the|my|an?) )/gi, '').replace(/\b(a|an|the) (?=someone)/gi, '').replace(/\bsome (?=thousands)/gi, '').replace(/\b(the|my) (?=\1 )/gi, '').replace(/\ba (?=[aeiou])/gi, (m) => (m === 'A ' ? 'An ' : 'an ')).replace(/\bim\b/gi, 'I’m').replace(/\b(i)ts (?=(time|a|the|on|up|not|about|going)\b)/gi, '$1t’s ').replace(/\bi\b(?!\.)/g, 'I').trim();
   return t.charAt(0).toUpperCase() + t.slice(1);
 };
 
