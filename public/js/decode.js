@@ -1,7 +1,7 @@
 /* Turns a line of lyrics into plain English. No page code in here, so it can also run from the command line. */
 import { SLANG, SMALL, DANGER } from './slang.js';
 
-const SOUNDS_LIKE = { tha: 'the', da: 'the', dat: 'that', dis: 'this', dem: 'them', em: 'them', dey: 'they', wit: 'with', im: 'i’m', thru: 'through', ya: 'your', yo: 'your', op: 'opp', ops: 'opps', opts: 'opps', cuzz: 'cuz', cuh: 'cuz', homey: 'homie', homeboy: 'homie', homeboys: 'homies', homeys: 'homies', blicker: 'blicky', glizz: 'glizzy', wok: 'wock', wocc: 'wock', whats: 'what’s', wats: 'what’s', its: 'it’s', thats: 'that’s', aint: 'ain’t', dont: 'don’t', lit: 'lit' };
+const SOUNDS_LIKE = { tha: 'the', da: 'the', dat: 'that', dis: 'this', dem: 'them', em: 'them', dey: 'they', wit: 'with', im: 'i’m', duece: 'deuce', dueces: 'deuces', thru: 'through', ya: 'your', yo: 'your', op: 'opp', ops: 'opps', opts: 'opps', cuzz: 'cuz', cuh: 'cuz', homey: 'homie', homeboy: 'homie', homeboys: 'homies', homeys: 'homies', blicker: 'blicky', glizz: 'glizzy', wok: 'wock', wocc: 'wock', whats: 'what’s', wats: 'what’s', its: 'it’s', thats: 'that’s', aint: 'ain’t', dont: 'don’t', lit: 'lit' };
 const KEEP_Z = new Set(['benz', 'blitz', 'jazz', 'spazz', 'spaz', 'cuz', 'quiz', 'buzz']);
 
 /* One spelling for every way a word gets written: Sticc, stick; slidin', sliding; homiez, homies. */
