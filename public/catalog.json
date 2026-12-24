@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "artists": [
   {
    "id": "stoneda5th",
@@ -328,6 +328,24 @@
  ],
  "tracks": [
   {
+   "id": "8ci5KPbqna4",
+   "title": "Day3 - Sticc Ups ( Ft. PlayerrWays ) Official Music Video",
+   "song": "Sticc Ups",
+   "artists": [
+    "day3"
+   ],
+   "feat": [
+    "PlayerrWays"
+   ],
+   "channel": "Day3",
+   "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
+   "kind": "video",
+   "duration": 136,
+   "views": 2788,
+   "date": "2026-12-23",
+   "source": "channel"
+  },
+  {
    "id": "OPvejBa7GUU",
    "title": "Day3 - Safe Craccers (Official Music Video) || Dir. @IMNOTEVOL",
    "song": "Safe Craccers",
@@ -339,7 +357,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 96,
-   "views": 4010,
+   "views": 4666,
    "date": "2026-12-21",
    "source": "channel"
   },
@@ -357,7 +375,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 109,
-   "views": 8701,
+   "views": 9581,
    "date": "2026-12-17",
    "source": "feature"
   },
@@ -377,7 +395,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 242,
-   "views": 20423,
+   "views": 21509,
    "date": "2026-12-15",
    "source": "channel"
   },
@@ -395,7 +413,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 130,
-   "views": 3242,
+   "views": 3394,
    "date": "2026-12-11",
    "source": "channel"
   },
@@ -414,7 +432,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 140,
-   "views": 32743,
+   "views": 33818,
    "date": "2026-12-10",
    "source": "channel"
   },
@@ -430,7 +448,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 95,
-   "views": 2922,
+   "views": 2964,
    "date": "2026-12-04",
    "source": "channel"
   },
@@ -448,7 +466,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 87,
-   "views": 31758,
+   "views": 32391,
    "date": "2026-12-03",
    "source": "channel"
   },
@@ -464,7 +482,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 79,
-   "views": 1341,
+   "views": 1354,
    "date": "2026-11-27",
    "source": "channel"
   },
@@ -480,7 +498,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 90,
-   "views": 6688,
+   "views": 6830,
    "date": "2026-11-24",
    "source": "channel"
   },
@@ -496,7 +514,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 107,
-   "views": 16372,
+   "views": 16616,
    "date": "2026-11-21",
    "source": "channel"
   },
@@ -517,7 +535,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCCulp3BuFP7OSjF-B76Hnbg",
    "kind": "audio",
    "duration": 165,
-   "views": 745,
+   "views": 788,
    "date": "2026-11-20",
    "source": "feature"
   },
@@ -535,7 +553,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 133,
-   "views": 2570,
+   "views": 2589,
    "date": "2026-11-20",
    "source": "channel"
   },
@@ -554,7 +572,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 193,
-   "views": 35278,
+   "views": 35667,
    "date": "2026-11-19",
    "source": "feature"
   },
@@ -586,7 +604,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 83,
-   "views": 911,
+   "views": 912,
    "date": "2026-11-13",
    "source": "channel"
   },
@@ -605,7 +623,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "audio",
    "duration": 129,
-   "views": 1366,
+   "views": 1372,
    "date": "2026-10-25",
    "source": "feature"
   },
@@ -621,7 +639,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 89,
-   "views": 16803,
+   "views": 16898,
    "date": "2026-10-09",
    "source": "channel"
   },
@@ -640,7 +658,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCSuZhYr8cGBND1XU_xhpg4w",
    "kind": "audio",
    "duration": 106,
-   "views": 1175,
+   "views": 1178,
    "date": "2026-10-08",
    "source": "feature"
   },
@@ -674,7 +692,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 83,
-   "views": 19014,
+   "views": 19069,
    "date": "2026-09-03",
    "source": "channel"
   },
@@ -692,7 +710,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 120,
-   "views": 1628,
+   "views": 1629,
    "date": "2026-08-26",
    "source": "feature"
   },
@@ -712,7 +730,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 155,
-   "views": 3758,
+   "views": 3775,
    "date": "2026-08-26",
    "source": "feature"
   },
@@ -732,7 +750,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCH-hT3-px9DZV_zqCjzUVZw",
    "kind": "video",
    "duration": 166,
-   "views": 46332,
+   "views": 46603,
    "date": "2026-08-25",
    "source": "feature"
   },
@@ -748,7 +766,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 122,
-   "views": 32381,
+   "views": 32470,
    "date": "2026-08-17",
    "source": "feature"
   },
@@ -764,7 +782,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 90,
-   "views": 98667,
+   "views": 99178,
    "date": "2026-08-06",
    "source": "channel"
   },
@@ -782,7 +800,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 147,
-   "views": 829,
+   "views": 840,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -800,7 +818,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 197,
-   "views": 1291,
+   "views": 1307,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -820,7 +838,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 135,
-   "views": 1888,
+   "views": 1927,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -836,7 +854,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 94,
-   "views": 1440,
+   "views": 1446,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -854,7 +872,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 111,
-   "views": 49777,
+   "views": 49886,
    "date": "2026-07-24",
    "source": "channel"
   },
@@ -872,7 +890,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 126,
-   "views": 3018,
+   "views": 3042,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -888,7 +906,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 81,
-   "views": 583,
+   "views": 588,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -906,7 +924,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 111,
-   "views": 724,
+   "views": 726,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -924,7 +942,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 99,
-   "views": 10451,
+   "views": 10539,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -940,7 +958,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 105,
-   "views": 1235,
+   "views": 1241,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -958,7 +976,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 113,
-   "views": 929,
+   "views": 945,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -976,7 +994,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 125,
-   "views": 1197,
+   "views": 1211,
    "date": "2026-07-24",
    "source": "release"
   },
@@ -992,7 +1010,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 93,
-   "views": 14810,
+   "views": 14983,
    "date": "2026-07-16",
    "source": "release"
   },
@@ -1012,7 +1030,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCH-hT3-px9DZV_zqCjzUVZw",
    "kind": "video",
    "duration": 155,
-   "views": 50050,
+   "views": 50181,
    "date": "2026-07-04",
    "source": "feature"
   },
@@ -1047,7 +1065,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCXPRWWjfiKmDFTbRE0s6cYg",
    "kind": "audio",
    "duration": 125,
-   "views": 1213,
+   "views": 1215,
    "date": "2026-06-20",
    "source": "feature"
   },
@@ -1065,7 +1083,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 244,
-   "views": 5965,
+   "views": 5970,
    "date": "2026-06-12",
    "source": "feature"
   },
@@ -1083,7 +1101,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 131,
-   "views": 4282,
+   "views": 4286,
    "date": "2026-06-12",
    "source": "feature"
   },
@@ -1102,7 +1120,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 199,
-   "views": 111457,
+   "views": 112027,
    "date": "2026-06-11",
    "source": "feature"
   },
@@ -1118,7 +1136,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 111,
-   "views": 25856,
+   "views": 25899,
    "date": "2026-05-27",
    "source": "channel"
   },
@@ -1137,7 +1155,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 156,
-   "views": 59347,
+   "views": 59428,
    "date": "2026-05-13",
    "source": "channel"
   },
@@ -1153,7 +1171,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 88,
-   "views": 17324,
+   "views": 17351,
    "date": "2026-05-07",
    "source": "channel"
   },
@@ -1173,7 +1191,7 @@
    "channelUrl": "https://www.youtube.com/channel/UClJlFLuNGA-O3Nj1iwy7-kg",
    "kind": "video",
    "duration": 120,
-   "views": 3419,
+   "views": 3423,
    "date": "2026-04-30",
    "source": "feature"
   },
@@ -1193,7 +1211,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCEazsnfmlbcmVplS3hHVMWA",
    "kind": "audio",
    "duration": 133,
-   "views": 4470,
+   "views": 4482,
    "date": "2026-04-27",
    "source": "feature"
   },
@@ -1211,7 +1229,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 151,
-   "views": 89860,
+   "views": 90166,
    "date": "2026-04-20",
    "source": "channel"
   },
@@ -1245,7 +1263,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 138,
-   "views": 39466,
+   "views": 39542,
    "date": "2026-03-17",
    "source": "channel"
   },
@@ -1268,7 +1286,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 148,
-   "views": 106736,
+   "views": 106965,
    "date": "2026-03-06",
    "source": "feature"
   },
@@ -1284,7 +1302,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 93,
-   "views": 54457,
+   "views": 54512,
    "date": "2026-03-03",
    "source": "channel"
   },
@@ -1300,7 +1318,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 126,
-   "views": 144663,
+   "views": 145173,
    "date": "2026-02-06",
    "source": "channel"
   },
@@ -1318,7 +1336,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 173,
-   "views": 163,
+   "views": 166,
    "date": "2026-02-01",
    "source": "release"
   },
@@ -1334,7 +1352,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 106,
-   "views": 30882,
+   "views": 30912,
    "date": "2026-01-18",
    "source": "channel"
   },
@@ -1374,7 +1392,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC8Sf9ZsolodO0I6xV3i41ag",
    "kind": "audio",
    "duration": 120,
-   "views": 10633,
+   "views": 10667,
    "date": "2025-12-30",
    "source": "feature"
   },
@@ -1395,7 +1413,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
    "kind": "audio",
    "duration": 127,
-   "views": 16826,
+   "views": 16863,
    "date": "2025-12-27",
    "source": "feature"
   },
@@ -1414,7 +1432,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
    "kind": "audio",
    "duration": 171,
-   "views": 2807,
+   "views": 2810,
    "date": "2025-12-27",
    "source": "feature"
   },
@@ -1430,7 +1448,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "audio",
    "duration": 131,
-   "views": 7660,
+   "views": 7676,
    "date": "2025-12-21",
    "source": "channel"
   },
@@ -1448,7 +1466,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 142,
-   "views": 481,
+   "views": 482,
    "date": "2025-12-12",
    "source": "feature"
   },
@@ -1464,7 +1482,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC8a1PBdTYVUmVdc5y7zo_eQ",
    "kind": "video",
    "duration": 100,
-   "views": 8246,
+   "views": 8264,
    "date": "2025-12-03",
    "source": "feature"
   },
@@ -1482,7 +1500,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCsslpCdHrXygrV1bHyW1g-g",
    "kind": "audio",
    "duration": 132,
-   "views": 285,
+   "views": 287,
    "date": "2025-11-24",
    "source": "feature"
   },
@@ -1498,7 +1516,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 88,
-   "views": 18761,
+   "views": 18803,
    "date": "2025-11-10",
    "source": "channel"
   },
@@ -1517,7 +1535,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
    "kind": "audio",
    "duration": 137,
-   "views": 214,
+   "views": 215,
    "date": "2025-11-06",
    "source": "feature"
   },
@@ -1535,7 +1553,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 139,
-   "views": 83433,
+   "views": 83522,
    "date": "2025-10-29",
    "source": "channel"
   },
@@ -1551,7 +1569,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 80,
-   "views": 712,
+   "views": 714,
    "date": "2025-10-28",
    "source": "release"
   },
@@ -1569,7 +1587,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 114,
-   "views": 110152,
+   "views": 110437,
    "date": "2025-10-16",
    "source": "channel"
   },
@@ -1585,7 +1603,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 116,
-   "views": 32417,
+   "views": 32465,
    "date": "2025-10-11",
    "source": "channel"
   },
@@ -1603,7 +1621,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 108,
-   "views": 196,
+   "views": 198,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1622,7 +1640,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 134,
-   "views": 415,
+   "views": 424,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1641,7 +1659,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 165,
-   "views": 1794,
+   "views": 1822,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1657,7 +1675,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 78,
-   "views": 252,
+   "views": 254,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1677,7 +1695,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 210,
-   "views": 234,
+   "views": 236,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1693,7 +1711,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 77,
-   "views": 260,
+   "views": 263,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1711,7 +1729,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 81,
-   "views": 554,
+   "views": 557,
    "date": "2025-10-10",
    "source": "release"
   },
@@ -1729,7 +1747,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 155,
-   "views": 154888,
+   "views": 155096,
    "date": "2025-10-09",
    "source": "channel"
   },
@@ -1745,7 +1763,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 125,
-   "views": 64531,
+   "views": 64607,
    "date": "2025-09-19",
    "source": "channel"
   },
@@ -1761,7 +1779,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 160,
-   "views": 4891,
+   "views": 4899,
    "date": "2025-09-17",
    "source": "channel"
   },
@@ -1777,7 +1795,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
    "kind": "audio",
    "duration": 153,
-   "views": 19647,
+   "views": 19681,
    "date": "2025-09-09",
    "source": "feature"
   },
@@ -1793,7 +1811,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
    "kind": "audio",
    "duration": 148,
-   "views": 21039,
+   "views": 21069,
    "date": "2025-09-09",
    "source": "feature"
   },
@@ -1809,7 +1827,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
    "kind": "audio",
    "duration": 150,
-   "views": 17114,
+   "views": 17144,
    "date": "2025-09-09",
    "source": "feature"
   },
@@ -1825,7 +1843,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
    "kind": "audio",
    "duration": 179,
-   "views": 27117,
+   "views": 27151,
    "date": "2025-09-09",
    "source": "feature"
   },
@@ -1841,7 +1859,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtMoJhun_le2c4AL-C2UgmA",
    "kind": "audio",
    "duration": 116,
-   "views": 23079,
+   "views": 23122,
    "date": "2025-09-09",
    "source": "feature"
   },
@@ -1857,7 +1875,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 106,
-   "views": 36721,
+   "views": 36741,
    "date": "2025-09-05",
    "source": "channel"
   },
@@ -1875,7 +1893,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 95,
-   "views": 1485,
+   "views": 1487,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1891,7 +1909,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 117,
-   "views": 3149,
+   "views": 3152,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1907,7 +1925,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 133,
-   "views": 2912,
+   "views": 2916,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1925,7 +1943,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 154,
-   "views": 3705,
+   "views": 3711,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1941,7 +1959,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 95,
-   "views": 1117,
+   "views": 1118,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1959,7 +1977,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 175,
-   "views": 1533,
+   "views": 1535,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1975,7 +1993,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 100,
-   "views": 2098,
+   "views": 2100,
    "date": "2025-08-21",
    "source": "channel"
   },
@@ -1991,7 +2009,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 136,
-   "views": 2342,
+   "views": 2345,
    "date": "2025-08-20",
    "source": "channel"
   },
@@ -2007,7 +2025,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 120,
-   "views": 104575,
+   "views": 104657,
    "date": "2025-08-08",
    "source": "channel"
   },
@@ -2023,7 +2041,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCBq0oFHVzEzlbc04NdGsNVg",
    "kind": "video",
    "duration": 163,
-   "views": 73543,
+   "views": 73590,
    "date": "2025-08-07",
    "source": "feature"
   },
@@ -2057,7 +2075,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 118,
-   "views": 38597,
+   "views": 38609,
    "date": "2025-07-18",
    "source": "channel"
   },
@@ -2073,7 +2091,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 79,
-   "views": 41577,
+   "views": 41634,
    "date": "2025-07-07",
    "source": "channel"
   },
@@ -2092,7 +2110,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 129,
-   "views": 1602,
+   "views": 1605,
    "date": "2025-07-04",
    "source": "feature"
   },
@@ -2111,7 +2129,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 109,
-   "views": 4612,
+   "views": 4622,
    "date": "2025-07-04",
    "source": "feature"
   },
@@ -2130,7 +2148,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 154,
-   "views": 2104,
+   "views": 2106,
    "date": "2025-07-04",
    "source": "feature"
   },
@@ -2146,7 +2164,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 138,
-   "views": 27749,
+   "views": 27775,
    "date": "2025-07-04",
    "source": "channel"
   },
@@ -2165,7 +2183,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 170,
-   "views": 1608,
+   "views": 1611,
    "date": "2025-06-27",
    "source": "feature"
   },
@@ -2183,7 +2201,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 86,
-   "views": 72864,
+   "views": 72931,
    "date": "2025-06-10",
    "source": "channel"
   },
@@ -2201,7 +2219,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 128,
-   "views": 11087,
+   "views": 11405,
    "date": "2025-06-08",
    "source": "feature"
   },
@@ -2220,7 +2238,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtzyJ8_MPI0OKWFuBgPIFOQ",
    "kind": "audio",
    "duration": 119,
-   "views": 8640,
+   "views": 8653,
    "date": "2025-05-25",
    "source": "feature"
   },
@@ -2238,7 +2256,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 141,
-   "views": 155256,
+   "views": 155297,
    "date": "2025-05-12",
    "source": "channel"
   },
@@ -2258,7 +2276,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 148,
-   "views": 106997,
+   "views": 107097,
    "date": "2025-05-10",
    "source": "feature"
   },
@@ -2276,7 +2294,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTxVJp09AT5r3RddPFeFP1A",
    "kind": "audio",
    "duration": 179,
-   "views": 383,
+   "views": 386,
    "date": "2025-05-07",
    "source": "feature"
   },
@@ -2296,7 +2314,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 239,
-   "views": 339197,
+   "views": 339564,
    "date": "2025-04-28",
    "source": "feature"
   },
@@ -2312,7 +2330,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 111,
-   "views": 61757,
+   "views": 61777,
    "date": "2025-04-17",
    "source": "channel"
   },
@@ -2328,7 +2346,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 95,
-   "views": 301330,
+   "views": 301719,
    "date": "2025-04-14",
    "source": "channel"
   },
@@ -2347,7 +2365,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_BuAThaWEiMR-O3WhyNwrQ",
    "kind": "audio",
    "duration": 152,
-   "views": 25880,
+   "views": 25902,
    "date": "2025-04-11",
    "source": "feature"
   },
@@ -2363,7 +2381,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 129,
-   "views": 75741,
+   "views": 75773,
    "date": "2025-03-29",
    "source": "channel"
   },
@@ -2381,7 +2399,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 167,
-   "views": 157357,
+   "views": 157502,
    "date": "2025-03-28",
    "source": "feature"
   },
@@ -2397,7 +2415,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 100,
-   "views": 28312,
+   "views": 28341,
    "date": "2025-03-25",
    "source": "channel"
   },
@@ -2413,7 +2431,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCuoAu1ww_6T9w314zzanx7A",
    "kind": "live",
    "duration": 97,
-   "views": 3725,
+   "views": 3726,
    "date": "2025-03-22",
    "source": "feature"
   },
@@ -2431,7 +2449,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 122,
-   "views": 37168,
+   "views": 37202,
    "date": "2025-03-21",
    "source": "channel"
   },
@@ -2447,7 +2465,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "live",
    "duration": 84,
-   "views": 10828,
+   "views": 10836,
    "date": "2025-03-21",
    "source": "channel"
   },
@@ -2463,7 +2481,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "live",
    "duration": 122,
-   "views": 9632,
+   "views": 9633,
    "date": "2025-03-20",
    "source": "channel"
   },
@@ -2479,7 +2497,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "live",
    "duration": 85,
-   "views": 9514,
+   "views": 9523,
    "date": "2025-03-20",
    "source": "channel"
   },
@@ -2495,7 +2513,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCuJwaFzRD0IsLqsBrGJs4ag",
    "kind": "live",
    "duration": 117,
-   "views": 507,
+   "views": 510,
    "date": "2025-03-17",
    "source": "feature"
   },
@@ -2511,7 +2529,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "live",
    "duration": 133,
-   "views": 14432,
+   "views": 14440,
    "date": "2025-03-15",
    "source": "channel"
   },
@@ -2527,7 +2545,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "live",
    "duration": 65,
-   "views": 13249,
+   "views": 13254,
    "date": "2025-03-15",
    "source": "channel"
   },
@@ -2546,7 +2564,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC0ZJadt8CWXl5p2R6N0f2tA",
    "kind": "audio",
    "duration": 112,
-   "views": 606,
+   "views": 611,
    "date": "2025-03-14",
    "source": "feature"
   },
@@ -2562,7 +2580,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCao9VpX76fttX3hNEQPpa5Q",
    "kind": "video",
    "duration": 84,
-   "views": 20779,
+   "views": 20798,
    "date": "2025-03-02",
    "source": "feature"
   },
@@ -2596,7 +2614,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 152,
-   "views": 14123,
+   "views": 14135,
    "date": "2025-02-21",
    "source": "channel"
   },
@@ -2628,7 +2646,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 168,
-   "views": 2735,
+   "views": 2736,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2644,7 +2662,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 79,
-   "views": 1538,
+   "views": 1539,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2663,7 +2681,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 151,
-   "views": 2385,
+   "views": 2386,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2697,7 +2715,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 157,
-   "views": 4982,
+   "views": 4989,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2713,7 +2731,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 135,
-   "views": 5369,
+   "views": 5371,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2729,7 +2747,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 143,
-   "views": 2605,
+   "views": 2607,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2745,7 +2763,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 139,
-   "views": 1575,
+   "views": 1576,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2761,7 +2779,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 126,
-   "views": 3838,
+   "views": 3841,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2777,7 +2795,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 152,
-   "views": 2712,
+   "views": 2714,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2795,7 +2813,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 123,
-   "views": 3936,
+   "views": 3937,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2831,7 +2849,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 126,
-   "views": 4868,
+   "views": 4871,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2847,7 +2865,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 223,
-   "views": 2074,
+   "views": 2083,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2863,7 +2881,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 171,
-   "views": 2204,
+   "views": 2205,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2900,7 +2918,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 122,
-   "views": 2147,
+   "views": 2149,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2916,7 +2934,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 144,
-   "views": 4542,
+   "views": 4545,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2932,7 +2950,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 121,
-   "views": 7411,
+   "views": 7415,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2950,7 +2968,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 125,
-   "views": 6219,
+   "views": 6226,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -2966,7 +2984,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 118,
-   "views": 4430,
+   "views": 4449,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -3000,7 +3018,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 98,
-   "views": 3066,
+   "views": 3073,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -3016,7 +3034,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 123,
-   "views": 6998,
+   "views": 7001,
    "date": "2025-02-17",
    "source": "channel"
   },
@@ -3051,7 +3069,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 115,
-   "views": 267,
+   "views": 274,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3069,7 +3087,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 136,
-   "views": 906,
+   "views": 933,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3087,7 +3105,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 83,
-   "views": 597,
+   "views": 620,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3103,7 +3121,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 120,
-   "views": 903,
+   "views": 921,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3119,7 +3137,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 81,
-   "views": 2818,
+   "views": 2858,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3137,7 +3155,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 86,
-   "views": 270,
+   "views": 272,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3155,7 +3173,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 86,
-   "views": 116,
+   "views": 120,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3174,7 +3192,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 137,
-   "views": 346,
+   "views": 354,
    "date": "2025-02-14",
    "source": "release"
   },
@@ -3192,7 +3210,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCGAubYWHgUlBvX1dFPFYMAw",
    "kind": "audio",
    "duration": 99,
-   "views": 2353,
+   "views": 2355,
    "date": "2025-02-12",
    "source": "feature"
   },
@@ -3211,7 +3229,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 128,
-   "views": 676334,
+   "views": 677354,
    "date": "2025-02-12",
    "source": "channel"
   },
@@ -3248,7 +3266,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 161,
-   "views": 2176,
+   "views": 2178,
    "date": "2025-02-10",
    "source": "channel"
   },
@@ -3303,7 +3321,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 182,
-   "views": 3471,
+   "views": 3473,
    "date": "2025-02-10",
    "source": "channel"
   },
@@ -3319,7 +3337,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 194,
-   "views": 5747,
+   "views": 5749,
    "date": "2025-02-10",
    "source": "channel"
   },
@@ -3408,7 +3426,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 213,
-   "views": 2232,
+   "views": 2231,
    "date": "2025-02-10",
    "source": "channel"
   },
@@ -3427,7 +3445,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCtcVa6w923FKikvJ_Nz43Vg",
    "kind": "video",
    "duration": 100,
-   "views": 5077,
+   "views": 5081,
    "date": "2025-02-05",
    "source": "feature"
   },
@@ -3446,7 +3464,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 136,
-   "views": 238927,
+   "views": 239138,
    "date": "2025-02-01",
    "source": "channel"
   },
@@ -3462,7 +3480,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 79,
-   "views": 45891,
+   "views": 45905,
    "date": "2025-01-18",
    "source": "channel"
   },
@@ -3480,7 +3498,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCGM9mYj1x8j1zHLzP8mfMpQ",
    "kind": "audio",
    "duration": 120,
-   "views": 47240,
+   "views": 47308,
    "date": "2025-01-17",
    "source": "feature"
   },
@@ -3512,7 +3530,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 89,
-   "views": 73243,
+   "views": 73305,
    "date": "2025-01-10",
    "source": "channel"
   },
@@ -3528,7 +3546,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 165,
-   "views": 19902,
+   "views": 19912,
    "date": "2025-01-05",
    "source": "channel"
   },
@@ -3544,7 +3562,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 88,
-   "views": 181070,
+   "views": 181207,
    "date": "2025-01-04",
    "source": "channel"
   },
@@ -3562,7 +3580,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 158,
-   "views": 39515,
+   "views": 39531,
    "date": "2024-12-29",
    "source": "channel"
   },
@@ -3578,7 +3596,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 148,
-   "views": 40568,
+   "views": 40586,
    "date": "2024-12-27",
    "source": "channel"
   },
@@ -3596,7 +3614,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCr1KTHCn1mX29SB11b9N07w",
    "kind": "audio",
    "duration": 149,
-   "views": 728,
+   "views": 731,
    "date": "2024-12-27",
    "source": "feature"
   },
@@ -3612,7 +3630,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 157,
-   "views": 106101,
+   "views": 106220,
    "date": "2024-12-26",
    "source": "channel"
   },
@@ -3628,7 +3646,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 161,
-   "views": 61938,
+   "views": 61957,
    "date": "2024-12-24",
    "source": "channel"
   },
@@ -3646,7 +3664,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 132,
-   "views": 212922,
+   "views": 213104,
    "date": "2024-12-22",
    "source": "channel"
   },
@@ -3665,7 +3683,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 155,
-   "views": 63795,
+   "views": 63863,
    "date": "2024-11-29",
    "source": "channel"
   },
@@ -3681,7 +3699,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 220,
-   "views": 92597,
+   "views": 92646,
    "date": "2024-11-24",
    "source": "channel"
   },
@@ -3699,7 +3717,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 125,
-   "views": 119099,
+   "views": 119189,
    "date": "2024-11-22",
    "source": "channel"
   },
@@ -3717,7 +3735,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 117,
-   "views": 81961,
+   "views": 81982,
    "date": "2024-11-12",
    "source": "feature"
   },
@@ -3733,7 +3751,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 145,
-   "views": 124161,
+   "views": 124229,
    "date": "2024-11-12",
    "source": "channel"
   },
@@ -3767,7 +3785,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 122,
-   "views": 25577,
+   "views": 25588,
    "date": "2024-10-26",
    "source": "channel"
   },
@@ -3785,7 +3803,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCzu8EJ61upgBHcIipmIOEqQ",
    "kind": "audio",
    "duration": 140,
-   "views": 1528,
+   "views": 1530,
    "date": "2024-10-26",
    "source": "feature"
   },
@@ -3837,7 +3855,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
    "kind": "audio",
    "duration": 169,
-   "views": 278,
+   "views": 279,
    "date": "2024-10-14",
    "source": "feature"
   },
@@ -3855,7 +3873,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCN70Qmb6wjy2nwkGU5-m-lQ",
    "kind": "audio",
    "duration": 54,
-   "views": 117,
+   "views": 119,
    "date": "2024-10-14",
    "source": "feature"
   },
@@ -3891,7 +3909,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCC7XMl1iqXLbX5K2dwaeavA",
    "kind": "video",
    "duration": 124,
-   "views": 5502,
+   "views": 5514,
    "date": "2024-10-08",
    "source": "feature"
   },
@@ -3941,7 +3959,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 113,
-   "views": 3399,
+   "views": 3403,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -3957,7 +3975,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 120,
-   "views": 7652,
+   "views": 7656,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -3973,7 +3991,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 157,
-   "views": 8005,
+   "views": 8010,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -3989,7 +4007,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 147,
-   "views": 9118,
+   "views": 9120,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4005,7 +4023,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 177,
-   "views": 32033,
+   "views": 32049,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4023,7 +4041,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 167,
-   "views": 18060,
+   "views": 18068,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4041,7 +4059,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 183,
-   "views": 17453,
+   "views": 17457,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4057,7 +4075,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 147,
-   "views": 4369,
+   "views": 4373,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4073,7 +4091,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 130,
-   "views": 9816,
+   "views": 9818,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4091,7 +4109,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 110,
-   "views": 3738,
+   "views": 3747,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4107,7 +4125,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 124,
-   "views": 8272,
+   "views": 8275,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4125,7 +4143,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 144,
-   "views": 8524,
+   "views": 8536,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4141,7 +4159,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 110,
-   "views": 5917,
+   "views": 5935,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4159,7 +4177,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 119,
-   "views": 3463,
+   "views": 3465,
    "date": "2024-09-24",
    "source": "channel"
   },
@@ -4175,7 +4193,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCPd0qe1UyY2uQPgH9KVp4vw",
    "kind": "video",
    "duration": 108,
-   "views": 15847,
+   "views": 15854,
    "date": "2024-09-20",
    "source": "feature"
   },
@@ -4193,7 +4211,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
    "kind": "video",
    "duration": 137,
-   "views": 18434,
+   "views": 18437,
    "date": "2024-09-15",
    "source": "feature"
   },
@@ -4209,7 +4227,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCGAubYWHgUlBvX1dFPFYMAw",
    "kind": "audio",
    "duration": 126,
-   "views": 10599,
+   "views": 10618,
    "date": "2024-08-27",
    "source": "feature"
   },
@@ -4225,7 +4243,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 102,
-   "views": 71478,
+   "views": 71594,
    "date": "2024-08-23",
    "source": "channel"
   },
@@ -4243,7 +4261,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 169,
-   "views": 42199,
+   "views": 42217,
    "date": "2024-07-29",
    "source": "channel"
   },
@@ -4259,7 +4277,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC5NXxVSRW5JSZDSDh2-BVkg",
    "kind": "live",
    "duration": 94,
-   "views": 8273,
+   "views": 8281,
    "date": "2024-07-24",
    "source": "feature"
   },
@@ -4275,7 +4293,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 135,
-   "views": 59296,
+   "views": 59309,
    "date": "2024-07-13",
    "source": "channel"
   },
@@ -4291,7 +4309,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 109,
-   "views": 32498,
+   "views": 32500,
    "date": "2024-07-10",
    "source": "channel"
   },
@@ -4323,7 +4341,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 169,
-   "views": 117047,
+   "views": 117074,
    "date": "2024-07-02",
    "source": "channel"
   },
@@ -4339,7 +4357,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCrkklp33kT490oVcKcSlUyQ",
    "kind": "video",
    "duration": 145,
-   "views": 17535,
+   "views": 17544,
    "date": "2024-06-29",
    "source": "feature"
   },
@@ -4358,7 +4376,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC4GphXkpNHUd0mhZ7Jfkeww",
    "kind": "video",
    "duration": 255,
-   "views": 3354060,
+   "views": 3355071,
    "date": "2024-06-25",
    "source": "feature"
   },
@@ -4393,7 +4411,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 222,
-   "views": 115627,
+   "views": 115670,
    "date": "2024-06-16",
    "source": "channel"
   },
@@ -4412,7 +4430,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 163,
-   "views": 42456,
+   "views": 42481,
    "date": "2024-06-15",
    "source": "channel"
   },
@@ -4432,7 +4450,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 180,
-   "views": 232927,
+   "views": 233106,
    "date": "2024-06-11",
    "source": "channel"
   },
@@ -4448,7 +4466,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 139,
-   "views": 96331,
+   "views": 96354,
    "date": "2024-05-31",
    "source": "channel"
   },
@@ -4464,7 +4482,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 158,
-   "views": 93896,
+   "views": 93931,
    "date": "2024-05-24",
    "source": "channel"
   },
@@ -4480,7 +4498,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 137,
-   "views": 110751,
+   "views": 110770,
    "date": "2024-05-17",
    "source": "channel"
   },
@@ -4496,7 +4514,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 106,
-   "views": 161964,
+   "views": 162023,
    "date": "2024-05-10",
    "source": "channel"
   },
@@ -4512,7 +4530,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 74,
-   "views": 6316,
+   "views": 6318,
    "date": "2024-04-26",
    "source": "channel"
   },
@@ -4533,7 +4551,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCyDmLH-qao1AEVwBrIaYykQ",
    "kind": "audio",
    "duration": 178,
-   "views": 6991,
+   "views": 7024,
    "date": "2024-03-29",
    "source": "feature"
   },
@@ -4552,7 +4570,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 147,
-   "views": 349,
+   "views": 355,
    "date": "2024-03-15",
    "source": "release"
   },
@@ -4570,7 +4588,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 120,
-   "views": 567,
+   "views": 579,
    "date": "2024-03-15",
    "source": "release"
   },
@@ -4589,7 +4607,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 231,
-   "views": 302,
+   "views": 328,
    "date": "2024-03-15",
    "source": "release"
   },
@@ -4626,7 +4644,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 162,
-   "views": 203,
+   "views": 207,
    "date": "2024-03-15",
    "source": "release"
   },
@@ -4644,7 +4662,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 152,
-   "views": 52,
+   "views": 54,
    "date": "2024-03-15",
    "source": "release"
   },
@@ -4664,7 +4682,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCabGBNue0KvVnnIjWDwDgTA",
    "kind": "video",
    "duration": 194,
-   "views": 197423,
+   "views": 197523,
    "date": "2024-03-04",
    "source": "feature"
   },
@@ -4680,7 +4698,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 125,
-   "views": 41910,
+   "views": 41931,
    "date": "2024-02-29",
    "source": "channel"
   },
@@ -4698,7 +4716,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 98,
-   "views": 139061,
+   "views": 139128,
    "date": "2024-02-09",
    "source": "channel"
   },
@@ -4714,7 +4732,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 137,
-   "views": 133280,
+   "views": 133323,
    "date": "2024-01-16",
    "source": "channel"
   },
@@ -4730,7 +4748,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 147,
-   "views": 25041,
+   "views": 25046,
    "date": "2024-01-08",
    "source": "channel"
   },
@@ -4746,7 +4764,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCpttmBXLMGw2DQ2jgjg9O-Q",
    "kind": "audio",
    "duration": 91,
-   "views": 7429,
+   "views": 7430,
    "date": "2023-12-29",
    "source": "feature"
   },
@@ -4762,7 +4780,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCRrEjqGT4yHdr6d8grPfzCQ",
    "kind": "audio",
    "duration": 160,
-   "views": 13564,
+   "views": 13567,
    "date": "2023-12-24",
    "source": "feature"
   },
@@ -4780,7 +4798,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 159,
-   "views": 213238,
+   "views": 213426,
    "date": "2023-12-04",
    "source": "channel"
   },
@@ -4798,7 +4816,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCDxdmT8obyqw5X_XCRU_Wng",
    "kind": "audio",
    "duration": 106,
-   "views": 654,
+   "views": 656,
    "date": "2023-11-18",
    "source": "feature"
   },
@@ -4817,7 +4835,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 104,
-   "views": 68964,
+   "views": 68993,
    "date": "2023-10-30",
    "source": "feature"
   },
@@ -4835,7 +4853,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTRuRiOrP_9dnkyATVfA-Gg",
    "kind": "audio",
    "duration": 111,
-   "views": 7218,
+   "views": 7220,
    "date": "2023-10-30",
    "source": "feature"
   },
@@ -4851,7 +4869,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 124,
-   "views": 88770,
+   "views": 88784,
    "date": "2023-10-23",
    "source": "channel"
   },
@@ -4867,7 +4885,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCif6FJjCHoIGCiV4qCayEJg",
    "kind": "video",
    "duration": 139,
-   "views": 15661,
+   "views": 15662,
    "date": "2023-10-20",
    "source": "feature"
   },
@@ -4885,7 +4903,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "audio",
    "duration": 164,
-   "views": 2096,
+   "views": 2099,
    "date": "2023-10-18",
    "source": "feature"
   },
@@ -4901,7 +4919,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 120,
-   "views": 131990,
+   "views": 132016,
    "date": "2023-10-16",
    "source": "channel"
   },
@@ -4917,7 +4935,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 95,
-   "views": 11078,
+   "views": 11082,
    "date": "2023-10-14",
    "source": "channel"
   },
@@ -4935,7 +4953,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 198,
-   "views": 342,
+   "views": 346,
    "date": "2023-10-08",
    "source": "release"
   },
@@ -4951,7 +4969,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 136,
-   "views": 411187,
+   "views": 411337,
    "date": "2023-10-04",
    "source": "channel"
   },
@@ -4967,7 +4985,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 124,
-   "views": 197387,
+   "views": 197471,
    "date": "2023-09-25",
    "source": "channel"
   },
@@ -4983,7 +5001,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 77,
-   "views": 101,
+   "views": 105,
    "date": "2023-09-03",
    "source": "release"
   },
@@ -4999,7 +5017,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 163,
-   "views": 266423,
+   "views": 266543,
    "date": "2023-09-02",
    "source": "channel"
   },
@@ -5017,7 +5035,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCXPRWWjfiKmDFTbRE0s6cYg",
    "kind": "audio",
    "duration": 118,
-   "views": 10623,
+   "views": 10642,
    "date": "2023-09-01",
    "source": "feature"
   },
@@ -5035,7 +5053,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCSuZhYr8cGBND1XU_xhpg4w",
    "kind": "video",
    "duration": 136,
-   "views": 55627,
+   "views": 55643,
    "date": "2023-08-18",
    "source": "feature"
   },
@@ -5070,7 +5088,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCPd0qe1UyY2uQPgH9KVp4vw",
    "kind": "video",
    "duration": 90,
-   "views": 20377,
+   "views": 20381,
    "date": "2023-08-08",
    "source": "feature"
   },
@@ -5088,7 +5106,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 182,
-   "views": 15739,
+   "views": 15741,
    "date": "2023-08-03",
    "source": "channel"
   },
@@ -5104,7 +5122,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 163,
-   "views": 29374,
+   "views": 29385,
    "date": "2023-07-06",
    "source": "channel"
   },
@@ -5120,7 +5138,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 137,
-   "views": 133246,
+   "views": 133269,
    "date": "2023-07-02",
    "source": "channel"
   },
@@ -5138,7 +5156,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 185,
-   "views": 1459241,
+   "views": 1461154,
    "date": "2023-06-28",
    "source": "channel"
   },
@@ -5154,7 +5172,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 121,
-   "views": 49101,
+   "views": 49118,
    "date": "2023-06-27",
    "source": "channel"
   },
@@ -5170,7 +5188,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCQRrMpj9GCoNfZRv0wmGdoA",
    "kind": "video",
    "duration": 279,
-   "views": 1449,
+   "views": 1450,
    "date": "2023-06-27",
    "source": "feature"
   },
@@ -5186,7 +5204,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 105,
-   "views": 59695,
+   "views": 59726,
    "date": "2023-06-09",
    "source": "channel"
   },
@@ -5218,7 +5236,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 108,
-   "views": 4747,
+   "views": 4748,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5234,7 +5252,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 108,
-   "views": 4309,
+   "views": 4310,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5250,7 +5268,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 131,
-   "views": 20928,
+   "views": 20933,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5284,7 +5302,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 184,
-   "views": 16529,
+   "views": 16534,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5300,7 +5318,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 142,
-   "views": 56313,
+   "views": 56320,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5332,7 +5350,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 107,
-   "views": 63985,
+   "views": 64030,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5348,7 +5366,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 140,
-   "views": 17624,
+   "views": 17626,
    "date": "2023-06-08",
    "source": "channel"
   },
@@ -5383,7 +5401,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCWJme0WR9rGYm6-voj1f6yg",
    "kind": "video",
    "duration": 190,
-   "views": 25447,
+   "views": 25469,
    "date": "2023-06-07",
    "source": "feature"
   },
@@ -5415,7 +5433,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 117,
-   "views": 266438,
+   "views": 266506,
    "date": "2023-05-22",
    "source": "channel"
   },
@@ -5431,7 +5449,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 84,
-   "views": 10499,
+   "views": 10500,
    "date": "2023-05-19",
    "source": "channel"
   },
@@ -5447,7 +5465,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCa8b7nZo-iPKoJxspOplnWg",
    "kind": "live",
    "duration": 186,
-   "views": 33911,
+   "views": 33913,
    "date": "2023-05-18",
    "source": "feature"
   },
@@ -5463,7 +5481,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 122,
-   "views": 73673,
+   "views": 73684,
    "date": "2023-05-16",
    "source": "channel"
   },
@@ -5495,7 +5513,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 110,
-   "views": 169661,
+   "views": 169679,
    "date": "2023-05-05",
    "source": "channel"
   },
@@ -5514,7 +5532,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 171,
-   "views": 22,
+   "views": 24,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5530,7 +5548,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 120,
-   "views": 48,
+   "views": 50,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5548,7 +5566,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 205,
-   "views": 41,
+   "views": 43,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5567,7 +5585,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 224,
-   "views": 251,
+   "views": 253,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5601,7 +5619,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 123,
-   "views": 1150,
+   "views": 1168,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5617,7 +5635,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 94,
-   "views": 46,
+   "views": 48,
    "date": "2023-05-01",
    "source": "release"
   },
@@ -5649,7 +5667,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_daME14mqNXOzDB4AICTRQ",
    "kind": "video",
    "duration": 142,
-   "views": 27551,
+   "views": 27556,
    "date": "2023-04-14",
    "source": "feature"
   },
@@ -5667,7 +5685,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 196,
-   "views": 261615,
+   "views": 261672,
    "date": "2023-03-24",
    "source": "channel"
   },
@@ -5683,7 +5701,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 114,
-   "views": 102270,
+   "views": 102324,
    "date": "2023-03-21",
    "source": "channel"
   },
@@ -5715,7 +5733,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 128,
-   "views": 120140,
+   "views": 120163,
    "date": "2023-03-15",
    "source": "channel"
   },
@@ -5734,7 +5752,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 141,
-   "views": 29549,
+   "views": 29556,
    "date": "2023-03-13",
    "source": "channel"
   },
@@ -5754,7 +5772,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC-7sBjEdZbE_dnYkL82PMeg",
    "kind": "audio",
    "duration": 290,
-   "views": 3654,
+   "views": 3663,
    "date": "2023-03-10",
    "source": "feature"
   },
@@ -5772,7 +5790,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC-7sBjEdZbE_dnYkL82PMeg",
    "kind": "audio",
    "duration": 231,
-   "views": 10989,
+   "views": 10990,
    "date": "2023-03-10",
    "source": "feature"
   },
@@ -5804,7 +5822,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 143,
-   "views": 47861,
+   "views": 47865,
    "date": "2023-03-02",
    "source": "channel"
   },
@@ -5822,7 +5840,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 163,
-   "views": 44238,
+   "views": 44260,
    "date": "2023-03-01",
    "source": "feature"
   },
@@ -5838,7 +5856,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 123,
-   "views": 190826,
+   "views": 190852,
    "date": "2023-02-21",
    "source": "channel"
   },
@@ -5854,7 +5872,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCbaFUSZpD1Jql9h0VLMQNCA",
    "kind": "audio",
    "duration": 110,
-   "views": 32845,
+   "views": 32869,
    "date": "2023-02-20",
    "source": "release"
   },
@@ -5870,7 +5888,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 121,
-   "views": 88432,
+   "views": 88450,
    "date": "2023-01-31",
    "source": "channel"
   },
@@ -5902,7 +5920,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC_daME14mqNXOzDB4AICTRQ",
    "kind": "video",
    "duration": 106,
-   "views": 116635,
+   "views": 116651,
    "date": "2023-01-17",
    "source": "feature"
   },
@@ -5918,7 +5936,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 119,
-   "views": 9473,
+   "views": 9476,
    "date": "2023-01-16",
    "source": "channel"
   },
@@ -5934,7 +5952,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 131,
-   "views": 68393,
+   "views": 68422,
    "date": "2023-01-10",
    "source": "channel"
   },
@@ -5953,7 +5971,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCYgjdQYFJ9TpjBEAHPGdeDw",
    "kind": "audio",
    "duration": 215,
-   "views": 5510,
+   "views": 5511,
    "date": "2022-12-29",
    "source": "feature"
   },
@@ -5969,7 +5987,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCSHszLZ5dQiZsBMVm7atv6Q",
    "kind": "mixtape",
    "duration": 2346,
-   "views": 220935,
+   "views": 220947,
    "date": "2022-12-28",
    "source": "feature"
   },
@@ -5985,7 +6003,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 119,
-   "views": 68666,
+   "views": 68670,
    "date": "2022-12-25",
    "source": "channel"
   },
@@ -6003,7 +6021,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 179,
-   "views": 63092,
+   "views": 63143,
    "date": "2022-12-23",
    "source": "channel"
   },
@@ -6019,7 +6037,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 183,
-   "views": 21424,
+   "views": 21435,
    "date": "2022-12-19",
    "source": "channel"
   },
@@ -6056,7 +6074,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 195,
-   "views": 158138,
+   "views": 158174,
    "date": "2022-12-09",
    "source": "channel"
   },
@@ -6074,7 +6092,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6H9y5SLr1CDBRrpDXbV9cA",
    "kind": "video",
    "duration": 179,
-   "views": 850805,
+   "views": 851130,
    "date": "2022-12-08",
    "source": "feature"
   },
@@ -6108,7 +6126,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 156,
-   "views": 105678,
+   "views": 105703,
    "date": "2022-12-05",
    "source": "channel"
   },
@@ -6128,7 +6146,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 154,
-   "views": 53513,
+   "views": 53526,
    "date": "2022-11-15",
    "source": "channel"
   },
@@ -6147,7 +6165,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 160,
-   "views": 110,
+   "views": 112,
    "date": "2022-11-11",
    "source": "release"
   },
@@ -6166,7 +6184,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 203,
-   "views": 319,
+   "views": 320,
    "date": "2022-11-11",
    "source": "release"
   },
@@ -6184,7 +6202,7 @@
    "channelUrl": "https://www.youtube.com/channel/UClJlFLuNGA-O3Nj1iwy7-kg",
    "kind": "video",
    "duration": 149,
-   "views": 1411,
+   "views": 1419,
    "date": "2022-11-11",
    "source": "feature"
   },
@@ -6200,7 +6218,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 166,
-   "views": 222799,
+   "views": 222811,
    "date": "2022-11-11",
    "source": "channel"
   },
@@ -6219,7 +6237,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 225,
-   "views": 128429,
+   "views": 128438,
    "date": "2022-11-08",
    "source": "channel"
   },
@@ -6240,7 +6258,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCVyI6iRwgR1T5Y0Fuxb0BzA",
    "kind": "video",
    "duration": 275,
-   "views": 386074,
+   "views": 386162,
    "date": "2022-11-05",
    "source": "feature"
   },
@@ -6258,7 +6276,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCK2gmvOK10DuJQOaSIB06WQ",
    "kind": "audio",
    "duration": 112,
-   "views": 5493,
+   "views": 5494,
    "date": "2022-11-03",
    "source": "feature"
   },
@@ -6274,7 +6292,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 229,
-   "views": 350362,
+   "views": 350423,
    "date": "2022-10-28",
    "source": "channel"
   },
@@ -6293,7 +6311,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 228,
-   "views": 76996,
+   "views": 77021,
    "date": "2022-10-21",
    "source": "feature"
   },
@@ -6312,7 +6330,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "visualizer",
    "duration": 233,
-   "views": 28033,
+   "views": 28035,
    "date": "2022-10-20",
    "source": "channel"
   },
@@ -6346,7 +6364,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 126,
-   "views": 14520,
+   "views": 14523,
    "date": "2022-10-12",
    "source": "feature"
   },
@@ -6362,7 +6380,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 148,
-   "views": 360724,
+   "views": 360741,
    "date": "2022-09-17",
    "source": "channel"
   },
@@ -6380,7 +6398,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6L32Fkj0TMj4gcOztuulMg",
    "kind": "audio",
    "duration": 158,
-   "views": 37013,
+   "views": 37021,
    "date": "2022-09-16",
    "source": "feature"
   },
@@ -6398,7 +6416,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 164,
-   "views": 43632,
+   "views": 43646,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6414,7 +6432,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 125,
-   "views": 45816,
+   "views": 45822,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6430,7 +6448,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 123,
-   "views": 107375,
+   "views": 107393,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6446,7 +6464,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 125,
-   "views": 29422,
+   "views": 29426,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6462,7 +6480,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 153,
-   "views": 26019,
+   "views": 26023,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6480,7 +6498,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "audio",
    "duration": 209,
-   "views": 114822,
+   "views": 114842,
    "date": "2022-09-15",
    "source": "channel"
   },
@@ -6496,7 +6514,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 138,
-   "views": 482930,
+   "views": 483150,
    "date": "2022-09-04",
    "source": "channel"
   },
@@ -6515,7 +6533,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCVyI6iRwgR1T5Y0Fuxb0BzA",
    "kind": "audio",
    "duration": 226,
-   "views": 81999,
+   "views": 82006,
    "date": "2022-08-25",
    "source": "feature"
   },
@@ -6531,7 +6549,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 120,
-   "views": 7139,
+   "views": 7145,
    "date": "2022-08-19",
    "source": "channel"
   },
@@ -6563,7 +6581,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 95,
-   "views": 334162,
+   "views": 334208,
    "date": "2022-08-07",
    "source": "channel"
   },
@@ -6581,7 +6599,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 199,
-   "views": 47012,
+   "views": 47030,
    "date": "2022-07-31",
    "source": "feature"
   },
@@ -6615,7 +6633,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6L32Fkj0TMj4gcOztuulMg",
    "kind": "audio",
    "duration": 206,
-   "views": 865391,
+   "views": 865605,
    "date": "2022-07-27",
    "source": "feature"
   },
@@ -6631,7 +6649,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 115,
-   "views": 808048,
+   "views": 808338,
    "date": "2022-07-09",
    "source": "channel"
   },
@@ -6649,7 +6667,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCFBMI8L7pEONYjUaXtL9UTA",
    "kind": "video",
    "duration": 180,
-   "views": 12192,
+   "views": 12198,
    "date": "2022-07-09",
    "source": "feature"
   },
@@ -6668,7 +6686,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 154,
-   "views": 407034,
+   "views": 407162,
    "date": "2022-06-24",
    "source": "channel"
   },
@@ -6684,7 +6702,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 154,
-   "views": 12,
+   "views": 13,
    "date": "2022-06-13",
    "source": "release"
   },
@@ -6700,7 +6718,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 122,
-   "views": 150,
+   "views": 154,
    "date": "2022-06-13",
    "source": "release"
   },
@@ -6716,7 +6734,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 122,
-   "views": 2698468,
+   "views": 2699489,
    "date": "2022-05-31",
    "source": "channel"
   },
@@ -6732,7 +6750,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 119,
-   "views": 565679,
+   "views": 565785,
    "date": "2022-05-27",
    "source": "channel"
   },
@@ -6748,7 +6766,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCmFp3gyBXLirYZRCfDh6PjQ",
    "kind": "video",
    "duration": 128,
-   "views": 614828,
+   "views": 615108,
    "date": "2022-05-03",
    "source": "feature"
   },
@@ -6764,7 +6782,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 172,
-   "views": 7345286,
+   "views": 7347134,
    "date": "2022-05-01",
    "source": "channel"
   },
@@ -6783,7 +6801,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 154,
-   "views": 1093,
+   "views": 1126,
    "date": "2022-04-29",
    "source": "release"
   },
@@ -6802,7 +6820,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 185,
-   "views": 147,
+   "views": 152,
    "date": "2022-04-29",
    "source": "release"
   },
@@ -6818,7 +6836,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCM4A8pryYPFPxK_TAmqGdfg",
    "kind": "video",
    "duration": 157,
-   "views": 1565630,
+   "views": 1566150,
    "date": "2022-04-29",
    "source": "feature"
   },
@@ -6836,7 +6854,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 101,
-   "views": 87,
+   "views": 90,
    "date": "2022-04-29",
    "source": "release"
   },
@@ -6852,7 +6870,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 97,
-   "views": 623172,
+   "views": 623422,
    "date": "2022-04-21",
    "source": "channel"
   },
@@ -6868,7 +6886,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 129,
-   "views": 1327144,
+   "views": 1327526,
    "date": "2022-04-12",
    "source": "channel"
   },
@@ -6884,7 +6902,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCTzY7DjUECbxslkKmQ36RNQ",
    "kind": "live",
    "duration": 118,
-   "views": 51290,
+   "views": 51292,
    "date": "2022-04-12",
    "source": "feature"
   },
@@ -6902,7 +6920,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 161,
-   "views": 9095,
+   "views": 9096,
    "date": "2022-04-09",
    "source": "channel"
   },
@@ -6918,7 +6936,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 131,
-   "views": 1258703,
+   "views": 1259127,
    "date": "2022-04-04",
    "source": "channel"
   },
@@ -6934,7 +6952,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 108,
-   "views": 938242,
+   "views": 938691,
    "date": "2022-03-26",
    "source": "channel"
   },
@@ -6953,7 +6971,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCM4A8pryYPFPxK_TAmqGdfg",
    "kind": "video",
    "duration": 149,
-   "views": 1958206,
+   "views": 1959269,
    "date": "2022-03-23",
    "source": "feature"
   },
@@ -6969,7 +6987,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 122,
-   "views": 1350381,
+   "views": 1351579,
    "date": "2022-03-14",
    "source": "channel"
   },
@@ -7023,7 +7041,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCL77gwWgiUgsYX3PG7RNgyw",
    "kind": "video",
    "duration": 106,
-   "views": 776802,
+   "views": 777195,
    "date": "2022-02-20",
    "source": "channel"
   },
@@ -7041,7 +7059,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 164,
-   "views": 644532,
+   "views": 644636,
    "date": "2022-02-01",
    "source": "feature"
   },
@@ -7059,7 +7077,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC9RxC5Tr7Ngg17CcBVtSQIQ",
    "kind": "audio",
    "duration": 196,
-   "views": 5657,
+   "views": 5688,
    "date": "2022-01-27",
    "source": "feature"
   },
@@ -7077,7 +7095,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
    "kind": "video",
    "duration": 161,
-   "views": 7777,
+   "views": 7787,
    "date": "2022-01-17",
    "source": "feature"
   },
@@ -7093,7 +7111,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 89,
-   "views": 111,
+   "views": 114,
    "date": "2021-12-31",
    "source": "release"
   },
@@ -7112,7 +7130,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 107,
-   "views": 82,
+   "views": 85,
    "date": "2021-12-31",
    "source": "release"
   },
@@ -7128,7 +7146,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 114,
-   "views": 199,
+   "views": 202,
    "date": "2021-12-30",
    "source": "release"
   },
@@ -7144,7 +7162,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 96,
-   "views": 402,
+   "views": 409,
    "date": "2021-12-30",
    "source": "release"
   },
@@ -7179,7 +7197,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 161,
-   "views": 909,
+   "views": 920,
    "date": "2021-12-27",
    "source": "release"
   },
@@ -7195,7 +7213,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
    "kind": "video",
    "duration": 88,
-   "views": 3884,
+   "views": 3885,
    "date": "2021-12-21",
    "source": "feature"
   },
@@ -7213,7 +7231,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 153,
-   "views": 1717743,
+   "views": 1718105,
    "date": "2021-12-18",
    "source": "feature"
   },
@@ -7231,7 +7249,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 248,
-   "views": 334112,
+   "views": 334182,
    "date": "2021-11-15",
    "source": "feature"
   },
@@ -7249,7 +7267,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOkA0-MZH9gfx1MQ2Gu1YTA",
    "kind": "audio",
    "duration": 170,
-   "views": 1382,
+   "views": 1404,
    "date": "2021-11-14",
    "source": "feature"
   },
@@ -7267,7 +7285,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 195,
-   "views": 1045808,
+   "views": 1046335,
    "date": "2021-11-05",
    "source": "feature"
   },
@@ -7285,7 +7303,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 189,
-   "views": 587861,
+   "views": 588145,
    "date": "2021-10-12",
    "source": "feature"
   },
@@ -7301,7 +7319,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 206,
-   "views": 327389,
+   "views": 327496,
    "date": "2021-09-27",
    "source": "feature"
   },
@@ -7319,7 +7337,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
    "kind": "video",
    "duration": 115,
-   "views": 17995,
+   "views": 18004,
    "date": "2021-09-10",
    "source": "feature"
   },
@@ -7335,7 +7353,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOCrHxdf85--4HHDc5juV5g",
    "kind": "video",
    "duration": 184,
-   "views": 404548,
+   "views": 404829,
    "date": "2021-09-01",
    "source": "feature"
   },
@@ -7353,7 +7371,7 @@
    "channelUrl": "https://www.youtube.com/channel/UC6U4EYvQMS1rDk6crIz6_9w",
    "kind": "video",
    "duration": 188,
-   "views": 15862,
+   "views": 15882,
    "date": "2021-08-01",
    "source": "feature"
   },
@@ -7371,7 +7389,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCOkA0-MZH9gfx1MQ2Gu1YTA",
    "kind": "audio",
    "duration": 181,
-   "views": 979,
+   "views": 982,
    "date": "2021-07-04",
    "source": "feature"
   },
@@ -7387,7 +7405,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 98,
-   "views": 123,
+   "views": 125,
    "date": "2021-04-17",
    "source": "release"
   },
@@ -7403,7 +7421,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 104,
-   "views": 328,
+   "views": 332,
    "date": "2021-04-17",
    "source": "release"
   },
@@ -7437,7 +7455,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 127,
-   "views": 423,
+   "views": 428,
    "date": "2021-04-17",
    "source": "release"
   },
@@ -7455,7 +7473,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 104,
-   "views": 134,
+   "views": 135,
    "date": "2021-04-17",
    "source": "release"
   },
@@ -7473,7 +7491,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 115,
-   "views": 2965,
+   "views": 3000,
    "date": "2021-01-16",
    "source": "release"
   },
@@ -7489,7 +7507,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 77,
-   "views": 41,
+   "views": 42,
    "date": "2020-12-09",
    "source": "release"
   },
@@ -7507,7 +7525,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 105,
-   "views": 478,
+   "views": 481,
    "date": "2020-11-30",
    "source": "release"
   },
@@ -7525,7 +7543,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCy1qUI8wZIZH9hwxHtNXYng",
    "kind": "video",
    "duration": 109,
-   "views": 17165,
+   "views": 17169,
    "date": "2020-11-09",
    "source": "channel"
   },
@@ -7543,7 +7561,7 @@
    "channelUrl": "https://www.youtube.com/channel/UCeRwgcI5YyzdbBH3y4y46jA",
    "kind": "audio",
    "duration": 94,
-   "views": 165,
+   "views": 166,
    "date": "2020-10-23",
    "source": "release"
   },
