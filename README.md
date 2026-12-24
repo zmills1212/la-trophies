@@ -1,4 +1,4 @@
-# LA Trophies
+# Trophy Talk
 
 A fan-made player for Stoneda5th and Day3 songs, features included. Songs stream from YouTube through its own embedded player, and belong to their owners.
 

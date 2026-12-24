@@ -21,5 +21,5 @@ app.listen(PORT, HOST, (err) => {
     console.error(err.code === 'EADDRINUSE' ? `Port ${PORT} is already in use. Try: PORT=4231 node server.js` : err);
     process.exit(1);
   }
-  console.log(`LA Trophies is running at http://localhost:${PORT}`);
+  console.log(`Trophy Talk is running at http://localhost:${PORT}`);
 });

@@ -45,7 +45,7 @@ function render({ from, focus = false } = {}) {
   document.body.classList.toggle('on-watch', !!page.track);
   document.body.classList.remove('drawer');
   $('view').replaceChildren(...[page.node].flat(Infinity).filter(Boolean));
-  document.title = page.title ? `${page.title} - LA Trophies` : 'LA Trophies';
+  document.title = page.title ? `${page.title} - Trophy Talk` : 'Trophy Talk';
   drawSide();
   drawTop.query(page.query);
   player.dock(page.slot || null);
@@ -128,7 +128,7 @@ function drawTop() {
 
   $('top').replaceChildren(
     h('div', { class: 'top-left' }, iconButton('menu', 'Menu', toggleSide, { class: 'icon-btn desktop' }),
-      h('a', { class: 'logo', href: '/', 'aria-label': 'LA Trophies home' }, h('img', { src: 'icon.svg', alt: '', width: 30, height: 30 }), h('span', {}, h('b', {}, 'LA'), ' Trophies'))),
+      h('a', { class: 'logo', href: '/', 'aria-label': 'Trophy Talk home' }, h('img', { src: 'icon.svg', alt: '', width: 30, height: 30 }), h('span', {}, h('b', {}, 'Trophy'), ' Talk'))),
     h('form', { class: 'search', role: 'search', onsubmit: (e) => { e.preventDefault(); submit(); } },
       iconButton('back', 'Close search', () => $('top').classList.remove('searching'), { class: 'icon-btn search-back' }), h('div', { class: 'search-field' }, input, box), h('button', { type: 'submit', 'aria-label': 'Search' }, icon('search'))),
     h('div', { class: 'top-right' }, iconButton('search', 'Search', () => drawTop.focus(), { class: 'icon-btn search-open' }), settings));
