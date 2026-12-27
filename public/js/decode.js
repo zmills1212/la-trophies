@@ -1,5 +1,5 @@
 /* Turns a line of lyrics into plain English. No page code in here, so it can also run from the command line. */
-import { SLANG, SMALL, DANGER } from './slang.js';
+import { SLANG, SMALL, EVERYDAY, DANGER } from './slang.js';
 
 const SOUNDS_LIKE = { tha: 'the', da: 'the', dat: 'that', dis: 'this', dem: 'them', em: 'them', dey: 'they', wit: 'with', im: 'i’m', 'e’z': 'e’s', duece: 'deuce', dueces: 'deuces', thru: 'through', ya: 'your', yo: 'your', op: 'opp', ops: 'opps', opts: 'opps', cuzz: 'cuz', cuh: 'cuz', homey: 'homie', homeboy: 'homie', homeboys: 'homies', homeys: 'homies', blicker: 'blicky', glizz: 'glizzy', wok: 'wock', wocc: 'wock', whats: 'what’s', wats: 'what’s', its: 'it’s', thats: 'that’s', aint: 'ain’t', dont: 'don’t', lit: 'lit' };
 const KEEP_Z = new Set(['benz', 'blitz', 'jazz', 'spazz', 'spaz', 'cuz', 'quiz', 'buzz']);
@@ -22,7 +22,7 @@ function compile(pattern, plain, entry) {
     const guard = bit.match(/^(!?)\((.+)\)$/);
     if (bit === '^') p.start = true;
     else if (guard) p[(guard[1] ? 'not' : '') + (p.steps.length ? (guard[1] ? 'After' : 'after') : (guard[1] ? 'Before' : 'before'))] = guard[2] === '_' ? 'any' : options(guard[2]);
-    else p.steps.push({ any: bit === '_', maybe: bit.endsWith('?'), words: options(bit.replace(/\?$/, '')) });
+    else p.steps.push({ any: /^_\??$/.test(bit), maybe: bit.endsWith('?'), words: options(bit.replace(/\?$/, '')) });
   }
   return p;
 }
@@ -33,6 +33,7 @@ const forms = [
   }),
   ...Object.entries(SMALL).map(([pattern, plain]) => compile(pattern, plain, null)),
 ];
+const everyday = EVERYDAY.map((pattern) => compile(pattern, '', null));
 
 const fits = (guard, w) => (guard === 'any' ? !!w : guard.has(w));
 /* Where the pattern ends if it starts at word i, plus the words its blanks stood for. */
@@ -59,12 +60,15 @@ function match(p, words, i) {
 
 function scan(words, danger) {
   const found = [];
+  const plainly = words.flatMap((_, i) => everyday.flatMap((p) => { const m = match(p, words, i); return m ? [{ from: i, to: m.end }] : []; }));
+  // Slang can't use a word from an everyday phrase, unless the slang is the longer phrase and holds all of it.
+  const ordinary = (from, to) => plainly.some((e) => from < e.to && to > e.from && !(from <= e.from && to >= e.to && to - from > e.to - e.from));
   for (let i = 0; i < words.length;) {
     let best = null;
     for (const p of forms) {
       if (p.entry?.when === 'danger' && !danger) continue;
       const m = match(p, words, i);
-      if (!m) continue;
+      if (!m || (p.entry && ordinary(i, m.end))) continue;
       // The longest phrase wins, then the one that fits the mood, then the one with the stricter rule.
       const score = (m.end - i) * 100 + (p.entry?.when ? 10 : 0) + (p.before || p.after || p.start ? 1 : 0);
       if (!best || score > best.score) best = { ...m, start: i, score, entry: p.entry, plain: p.plain.replace(/\$(\d)/g, (_, n) => (n === '0' ? words.slice(i, m.end).map((x) => x.raw).join(' ') : m.blanks[n - 1])) };
@@ -75,7 +79,7 @@ function scan(words, danger) {
 }
 
 const tidy = (s) => {
-  const t = s.replace(/\s+/g, ' ').replace(/\b(a|an) (?=(the|my|an?) )/gi, '').replace(/\b(a|an|the) (?=someone)/gi, '').replace(/\bsome (?=thousands)/gi, '').replace(/\b(the|my) (?=\1 )/gi, '').replace(/\ba (?=[aeiou])/gi, (m) => (m === 'A ' ? 'An ' : 'an ')).replace(/\bim\b/gi, 'I’m').replace(/\b(i)ts (?=(time|a|the|on|up|not|about|going)\b)/gi, '$1t’s ').replace(/\bi\b(?!\.)/g, 'I').trim();
+  const t = s.replace(/\s+/g, ' ').replace(/\b(a|an) (?=(the|my|an?) )/gi, '').replace(/\b(a|an|the) (?=someone)/gi, '').replace(/\bsome (?=thousands)/gi, '').replace(/\b(the|my) (?=\1 )/gi, '').replace(/\ba (?=[aeiou])(?!us[eu]|uni(?!n)|eu|one\b|once\b)/gi, (m) => (m === 'A ' ? 'An ' : 'an ')).replace(/\bim\b/gi, 'I’m').replace(/\b(i)ts (?=(time|a|the|on|up|not|about|going)\b)/gi, '$1t’s ').replace(/\bi\b(?!\.)/g, 'I').trim();
   return t.charAt(0).toUpperCase() + t.slice(1);
 };
 
